@@ -80,7 +80,7 @@ export default function RelatedSites({ links, className = '' }: { links?: Relate
           <h2 className="font-heading text-4xl sm:text-5xl text-white tracking-wide mb-3 text-balance text-center lg:text-left [&:lang(ko)]:[word-break:keep-all]">{t('home.related.title')}</h2>
           <p className="text-white/70 leading-relaxed max-w-2xl mb-10 mx-auto w-fit lg:mx-0 lg:w-auto">{t('home.related.sub')}</p>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 sm:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 sm:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center sm:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_0.75rem)]">
             {items.map((link) => {
               const word = brandWord(link.href);
               return (
