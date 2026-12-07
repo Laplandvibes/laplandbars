@@ -25,8 +25,9 @@ export interface Kyla {
   /**
    * Tunteeko Workerin Trip.com-taulu (affiliate-redirect-worker TRIP_CITY) paikan. Ei ⇒ Trip.com-kielillä (fr, it, es, pt-BR,
    * nl, ja, ko, zh-CN) majoitusnappi veisi Trip.comin etusivulle, joten kortti jättää napin pois (CLAUDE.md: kumppanin
-   * yleiselle etusivulle ei linkitetä). Mitattu 7.12.2026: Syöte, Iso-Syöte ja Pudasjärvi → trip.com/hotels/; Sembo ratkaisee
-   * Syötteen alueeksi (polygon 360045), joten fi/sv/de/en saavat napin.
+   * yleiselle etusivulle ei linkitetä). Iso-Syöte oli tällainen 7.12.2026 asti (Syöte → trip.com/hotels/); samana päivänä
+   * Workeriin lisättiin Syöte ja Pudasjärvi → Trip.comin Syöte-lista city=38212 (lv-ops dee659b5, LV-TRIPCITY-SYOTE), joten
+   * yksikään kylä ei nyt tarvitse tätä. Uusi kylä: kokeile `ss` Workerista ja_JP-lokaalilla ennen kuin lisäät sen ilman lippua.
    */
   tripCom?: false;
 }
@@ -40,5 +41,5 @@ export const KYLAT: readonly Kyla[] = [
   { slug: 'pyha', city: 'Pyhä', lat: 67.019, lng: 27.252, kuvaBaari: 'Sport Bar Pyhä' },
   { slug: 'luosto', city: 'Luosto', lat: 67.1489, lng: 26.9503, kuvaBaari: 'Nightclub Karhu' },
   { slug: 'salla', city: 'Salla', lat: 66.8339, lng: 28.6664, kuvaBaari: 'Papana Pupi' },
-  { slug: 'iso-syote', city: 'Iso-Syöte', lat: 65.6243, lng: 27.6092, kuvaBaari: 'Pärjä Ski Bistro', tripCom: false },
+  { slug: 'iso-syote', city: 'Iso-Syöte', lat: 65.6243, lng: 27.6092, kuvaBaari: 'Pärjä Ski Bistro' },
 ];
