@@ -1,7 +1,7 @@
 import { ChevronDown, MapPin, ExternalLink, Snowflake, Music, Beer, Hotel, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { BARS, CARDS, isSummerSeason } from '../data/images';
+import { CARDS } from '../data/images';
 import { getFeaturedBars, cities } from '../data/bars';
 import { slugForCity } from '../data/barCities';
 import PageSeo from '../components/PageSeo';
@@ -11,10 +11,10 @@ import Newsletter from '../components/Newsletter';
 import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
 import { AD_SLOTS } from '../data/adSlots';
 import { useLocale } from '../i18n/useLocale';
-import { bebasEm, Fraasit, ilmanValeja } from '../lib/otsikkoRivit';
 import { AppPromoHero } from '../components/AppPromo';
 import BarCard from '../components/BarCard';
 import RelatedSites from '../components/RelatedSites';
+import HeroKylat from '../components/heroKylat/HeroKylat';
 
 // 🔴 Etusivulla oli 12.9.2026 asti OMA kopio tästä taulusta, ja se oli jäänyt
 // jälkeen: se näytti Teerenpesälle kuvan, jossa lukee keksitty "PUB ÄKÄS"
@@ -22,7 +22,6 @@ import RelatedSites from '../components/RelatedSites';
 // vanhenee — siksi yksi jaettu moduuli.
 import { barImages } from '../data/barCardImages';
 import ImageMark, { photoAlt } from '../components/PhotoCredit';
-import { SUMMER_HERO_ALT } from '../data/photoAlts';
 import { Erotinrivi, erotinOsat } from '../shared/Erotin';
 
 const categoryCardsMeta = [
@@ -96,63 +95,8 @@ export default function Home() {
           faqPageSchema,
         ]}
       />
-      {/* Hero */}
-      <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
-        <img
-          src={isSummerSeason() ? BARS.heroMainSummer : BARS.heroMain}
-          alt={photoAlt(isSummerSeason() ? BARS.heroMainSummer : BARS.heroMain, SUMMER_HERO_ALT, locale)}
-          className="absolute inset-0 w-full h-full object-cover"
-          loading="eager"
-          fetchPriority="high"
-          decoding="async"
-        />
-        <div className="absolute inset-0 bg-gradient-to-b from-night/80 via-night/60 to-night/95" />
-        <ImageMark src={isSummerSeason() ? BARS.heroMainSummer : BARS.heroMain} />
-
-        {/* @container + w-full: otsikon koko lasketaan palstasta (100cqi). lg+ palsta 1104 px (ennen 848): 848 px:ssä
-            "brindiamo al circolo polare" (10 em) ei mahtunut 100 px:n koolla ja otsikko oli kolmella rivillä fr/it/nl. */}
-        <div className="@container relative z-10 text-center px-4 sm:px-6 w-full max-w-4xl lg:max-w-6xl mx-auto">
-          <p className="mb-4">
-            {/* 🔴 Tumma laatta: 14 px amber-muste kesavalokuvalla oli mediaanina
-                3,40:1 ja 81 % pikseleista alle 4,5:1 rajan. Varjo ei riita
-                kirkkaalla taustalla. Sama ratkaisu kuin laplandstoren herossa. */}
-            <span className="inline-block rounded-full bg-black/45 backdrop-blur-sm px-3 py-1 text-amber text-sm font-semibold tracking-[0.3em] uppercase">{t('home.eyebrow')}</span>
-          </p>
-          {/* Kaksi riviä jokaisella kielellä: puhelin pitää koon, sm+ koko = pienempi kahdesta, suunniteltu --h1-max
-              tai koko jolla pidempi rivi mahtuu palstaan. ja/zh katkeavat vain fraasien välistä (keep-all + <wbr>). */}
-          <h1
-            className={`font-heading text-5xl sm:[--h1-max:3.75rem] md:[--h1-max:4.5rem] lg:[--h1-max:6rem] xl:[--h1-max:clamp(96px,1.5vw_+_76.8px,115.2px)] sm:[font-size:min(var(--h1-max),calc(100cqi/var(--h1-em)))] text-white tracking-wide leading-tight mb-6 text-balance drop-shadow-[0_2px_10px_rgba(0,0,0,0.5)]${ilmanValeja(locale) ? ' [word-break:keep-all] [overflow-wrap:anywhere]' : ''}`}
-            style={{ ['--h1-em' as string]: Math.max(bebasEm(t('home.hero.headlineLine1'), 0.025), bebasEm(t('home.hero.headlineLine2'), 0.025)).toFixed(2) }}
-          >
-            <Fraasit text={t('home.hero.headlineLine1')} lang={locale} /><br /><Fraasit text={t('home.hero.headlineLine2')} lang={locale} />
-          </h1>
-          <p className="text-lg sm:text-xl text-white/80 max-w-2xl xl:max-w-4xl mx-auto max-lg:w-fit max-lg:text-left mb-10 leading-relaxed text-pretty drop-shadow-[0_1px_6px_rgba(0,0,0,0.5)] xl:text-2xl">
-            {isSummerSeason() ? t('home.hero.subSummer') : t('home.hero.sub')}
-          </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4">
-            <AffiliateCTA
-              partner="hotels"
-              sid="home_hero_stay_lapland"
-              destination="Lapland, Finland"
-              className="inline-flex max-sm:w-full max-sm:max-w-[18rem] justify-center items-center gap-2 bg-amber hover:bg-amber/90 text-night px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 hover:scale-105 shadow-lg shadow-black/30 no-underline"
-            >
-              <Hotel size={20} />
-              {t('home.hero.ctaStay')}
-            </AffiliateCTA>
-            <Link
-              to={to('/bars')}
-              className="inline-flex max-sm:w-full max-sm:max-w-[18rem] justify-center items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-sm text-white px-8 py-4 rounded-full font-semibold text-lg transition-all duration-300 border border-white/20 no-underline"
-            >
-              {t('home.hero.ctaBrowse')}
-              <ChevronDown size={20} />
-            </Link>
-          </div>
-        </div>
-
-        <div className="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
-          <ChevronDown size={28} className="text-white/75" />
-        </div>
-      </section>
+      {/* Aloitus (7.12.2026): Minne iltaa istumaan? Yhdeksän paikkakuntaa, sää nyt, yksi majoitusnappi. */}
+      <HeroKylat />
 
       {/* PÄÄKUMPPANI-banneri heti heron alla — sivun paras mainospaikka,
           tyhjänä kompakti house-ad → LV Media -portaali */}

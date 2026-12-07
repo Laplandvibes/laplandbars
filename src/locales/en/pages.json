@@ -11,6 +11,16 @@
       "ctaStay": "Find a Stay Nearby",
       "ctaBrowse": "Browse Bars"
     },
+    "heroCities": {
+      "title": "Where to for a drink?",
+      "lead": "Bars in Rovaniemi and eight fell villages, the temperature now and tonight’s chance of northern lights.",
+      "listLabel": "Towns and villages",
+      "noWeather": "No weather data right now.",
+      "pictured": "Pictured: {{name}}",
+      "priceAt": "Prices and availability: {{partner}}",
+      "read": "Finnish Meteorological Institute and NOAA, read at {{d}}",
+      "disclosure": "Partner link: we may earn a small commission if you book. Your price stays the same."
+    },
     "featured": {
       "title": "Featured Venues",
       "sub": "Hand-picked bars and experiences that define Lapland nightlife.",

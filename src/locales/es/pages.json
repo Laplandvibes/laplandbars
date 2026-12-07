@@ -11,6 +11,16 @@
       "ctaStay": "Buscar alojamiento cerca",
       "ctaBrowse": "Ver los bares"
     },
+    "heroCities": {
+      "title": "¿Dónde tomamos algo?",
+      "lead": "Bares de Rovaniemi y ocho estaciones de esquí, temperatura actual y probabilidad de auroras esta noche.",
+      "listLabel": "Localidades",
+      "noWeather": "Ahora mismo no hay datos del tiempo.",
+      "pictured": "En la foto: {{name}}",
+      "priceAt": "Precios y disponibilidad: {{partner}}",
+      "read": "Instituto Meteorológico de Finlandia y NOAA, datos de las {{d}}",
+      "disclosure": "Enlace de afiliado: si reserva, recibimos una pequeña comisión. Su precio no cambia."
+    },
     "featured": {
       "title": "Lugares destacados",
       "sub": "Selección editorial de los bares y experiencias que definen la vida nocturna de Laponia.",

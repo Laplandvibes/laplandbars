@@ -11,6 +11,16 @@
       "ctaStay": "Zoek een overnachting in de buurt",
       "ctaBrowse": "Bekijk bars"
     },
+    "heroCities": {
+      "title": "Waar borrelen we vanavond?",
+      "lead": "Bars in Rovaniemi en acht fjälldorpen, plus de temperatuur nu en de kans op noorderlicht vannacht.",
+      "listLabel": "Plaatsen",
+      "noWeather": "Geen weergegevens op dit moment.",
+      "pictured": "Op de foto: {{name}}",
+      "priceAt": "Prijzen en beschikbaarheid: {{partner}}",
+      "read": "Fins Meteorologisch Instituut en NOAA, opgehaald om {{d}}",
+      "disclosure": "Affiliate-link: als u boekt, ontvangen wij een kleine commissie. U betaalt niets extra."
+    },
     "featured": {
       "title": "Uitgelicht",
       "sub": "Een redactionele selectie van bars en ervaringen die symbool staan voor het Laplandse nachtleven.",

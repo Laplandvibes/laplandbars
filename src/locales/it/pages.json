@@ -11,6 +11,16 @@
       "ctaStay": "Trovi un alloggio vicino",
       "ctaBrowse": "Sfogli i bar"
     },
+    "heroCities": {
+      "title": "Dove andiamo a bere?",
+      "lead": "Bar a Rovaniemi e in otto località sciistiche, con temperatura attuale e probabilità di aurora stanotte.",
+      "listLabel": "Località",
+      "noWeather": "Meteo non disponibile al momento.",
+      "pictured": "Nella foto: {{name}}",
+      "priceAt": "Prezzi e disponibilità: {{partner}}",
+      "read": "Istituto meteorologico finlandese e NOAA, dati aggiornati alle {{d}}",
+      "disclosure": "Link di affiliazione: se prenoti, riceviamo una piccola commissione. Il prezzo non cambia."
+    },
     "featured": {
       "title": "In evidenza",
       "sub": "Una selezione editoriale di bar ed esperienze simbolo della vita notturna in Lapponia.",

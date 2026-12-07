@@ -11,6 +11,16 @@
       "ctaStay": "查找附近住宿",
       "ctaBrowse": "浏览所有酒吧"
     },
+    "heroCities": {
+      "title": "今晚，去哪儿喝一杯？",
+      "lead": "罗瓦涅米和 8 个滑雪小镇的酒吧，还有实时气温与今晚的极光预报。",
+      "listLabel": "目的地",
+      "noWeather": "暂时无法获取天气信息。",
+      "pictured": "图为 {{name}}",
+      "priceAt": "价格与空房：{{partner}}",
+      "read": "芬兰气象研究所和 NOAA，读取于 {{d}}",
+      "disclosure": "这是联盟营销链接，您预订后我们会获得少量佣金。您无需支付额外费用。"
+    },
     "featured": {
       "title": "精选场所",
       "sub": "编辑精选，定义拉普兰夜生活的酒吧与体验。",

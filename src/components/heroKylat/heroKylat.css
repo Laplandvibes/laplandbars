@@ -1,0 +1,346 @@
+/*
+ * Front-page hero (HeroKylat.tsx, 7.12.2026). Classes are bkh- so nothing here meets another page's styles.
+ * Copied from laplandnature's heroPuistot.css (LIVE 7.12.2026), which follows the hub's approved hero and the December
+ * 2026 heroes of laplandhoteldeals, laplandweddings and laplanddeals: photograph, headline, a pickable list, one cream card.
+ * Colour line of this site (index.css RAUHALLINEN VÄRILINJA, 17.11.2026): amber only on the booking button (#F59E0B, dark
+ * text) and the logo; links warm light #F8E3B0 on dark and deep amber #92400E on cream; no coloured glows; text shadows
+ * are black. Body text on dark is at least 86 % white.
+ *
+ *  - Under 1024 px the photograph is its own clean band on top (no text on it) and fades into the page;
+ *    the parks are a swipeable row with arrows; the card puts the button before the facts.
+ *  - From 1024 px the photograph is the whole hero, headline and list left, card right.
+ */
+/* The site's navigation is fixed and solid, and <main> already carries pt-16 (App.tsx): the hero starts right under the
+   navigation and adds no offset of its own. */
+.bkh { --bkh-pohja: #0f172a; --bkh-nav: 0px; --bkh-kaista: clamp(170px, calc(34svh - 48px), 360px); position: relative; background: var(--bkh-pohja);
+  overflow: hidden; padding: var(--bkh-nav) 0 28px; }
+
+/* ── Photograph ───────────────────────────────────────────────────────── */
+/* The band gives way on short phones so the button stays on the first screen (measured at 360 x 700). */
+.bkh-kehys { position: relative; height: var(--bkh-kaista); }
+.bkh-media { position: absolute; inset: 0; overflow: hidden; background: #1e293b;
+  -webkit-mask-image: linear-gradient(to bottom, #000 68%, transparent); mask-image: linear-gradient(to bottom, #000 68%, transparent); }
+.bkh-kuva { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 32%; }
+.bkh-liuku { display: none; }
+/* CC BY asks for author and licence on the page with the photo: the last plain line of the hero on narrow
+   screens, a small plate in the photo's lower right corner on desktop. */
+.bkh-krediitti { margin: 14px 2px 0; text-align: right; font-size: 11px; line-height: 1.5; color: rgb(255 255 255 / .72); }
+.bkh-krediitti a { color: inherit; text-decoration: underline; text-decoration-color: rgb(255 255 255 / .4); text-underline-offset: 2px; }
+
+/* ── Headline ─────────────────────────────────────────────────────────── */
+.bkh-in { position: relative; z-index: 2; padding: 0 16px 28px; }
+.bkh-h1 { margin: 0 0 10px; font-weight: 400; text-align: center; hyphens: manual; overflow-wrap: normal; }
+.bkh-yla { display: block; margin: 0 0 6px; font-family: var(--font-body, 'DM Sans'), sans-serif; font-size: 13px; font-weight: 700;
+  line-height: 1.3; letter-spacing: .14em; text-transform: uppercase; color: rgb(255 255 255 / .86); }
+/* The headline is the largest that fits: the smaller of --h1-max and (column width / widest line in em). */
+.bkh-iso { --h1-max: 52px; --h1-w: calc(100vw - 32px); display: block; font-family: var(--font-heading, 'Bebas Neue'), sans-serif;
+  font-weight: 400; font-synthesis: none; font-size: min(var(--h1-max), calc(var(--h1-w) / var(--h1-em, 6))); line-height: .92;
+  letter-spacing: .01em; color: #fff; }
+.bkh-iso[data-rivit="1"] { --h1-max: 60px; }
+.bkh-rivi-o { display: block; }
+/* Phones: no lead. The question and the row say it, and the card comes closer to the first screen. */
+.bkh-lead { display: none; }
+
+/* ── Places: a swipeable row (picked = light pill, never amber) ─────── */
+.bkh-karuselli { position: relative; margin: 0 -16px; }
+.bkh-nuoli { position: absolute; top: 1px; z-index: 2; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0;
+  background: none; color: #fff; cursor: pointer; }
+.bkh-nuoli::before { content: ''; position: absolute; inset: 4px; border-radius: 999px; background: #1e293b; border: 1px solid rgb(255 255 255 / .32); }
+.bkh-nuoli svg { position: relative; width: 18px; height: 18px; }
+.bkh-nuoli-e { left: 12px; }
+.bkh-nuoli-s { right: 12px; }
+.bkh-nuoli:disabled { opacity: .32; cursor: default; }
+.bkh-nuoli:focus-visible { outline: 2px solid #fff; outline-offset: -2px; border-radius: 999px; }
+.bkh-lista { --va: 0px; --oi: 24px; position: relative; display: flex; gap: 8px; margin: 0 58px 0 56px; padding: 2px 4px 4px 6px;
+  list-style: none; overflow-x: auto; scrollbar-width: none; scroll-padding: 0 4px 0 6px; scroll-snap-type: x proximity;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 var(--va), #000 calc(100% - var(--oi)), transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 var(--va), #000 calc(100% - var(--oi)), transparent); }
+.bkh-lista[data-alku-ohi] { --va: 20px; }
+.bkh-lista[data-lopussa] { --oi: 0px; }
+.bkh-lista::-webkit-scrollbar { display: none; }
+.bkh-lista li { flex: none; scroll-snap-align: start; }
+.bkh-lista button { display: inline-flex; align-items: center; gap: 10px; height: 42px; padding: 0 16px; border: 1px solid rgb(255 255 255 / .26);
+  border-radius: 999px; background: rgb(255 255 255 / .06); color: #fff; cursor: pointer; white-space: nowrap;
+  font-family: var(--font-body, 'DM Sans'), sans-serif; font-size: 15px; font-weight: 600; line-height: 1;
+  transition: background-color .2s, color .2s, border-color .2s; }
+.bkh-lista button.bkh-on { border-color: #f9fafb; background: #f9fafb; color: #0f172a; }
+.bkh-lista button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+/* Today's datum of the place: the temperature now. */
+.bkh-arvo { display: inline-flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 600; color: rgb(255 255 255 / .86);
+  font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bkh-arvo svg { width: 15px; height: 15px; flex: none; }
+.bkh-arvo[aria-busy] { min-width: 2.4em; }
+.bkh-lista button.bkh-on .bkh-arvo { color: #334155; }
+/* Pyyhkäistävä rivi (alle 1024 px): nappi on enintään näkyvän rivin levyinen, ja pitkä nimi jakautuu riveille
+   (weddingsin 6.12. korjaus: ilman tätä nimi leikkautui 360 px:n puhelimella 11 kielellä 12:sta). */
+@media (max-width: 1023.98px) {
+  .bkh-nuoli { top: calc(50% - 23px); }
+  .bkh-lista li { display: flex; max-width: calc(100% - 22px); }
+  .bkh-lista button { height: auto; min-height: 42px; max-width: 100%; padding: 5px 16px; white-space: normal; text-align: left; }
+  .bkh-nimi { min-width: 0; line-height: 1.15; text-wrap: balance; }
+  .bkh-arvo { flex: none; }
+}
+
+/* ── The card (all widths) ─────────────────────────────────────────────
+   Cream, opaque. Contrast on #FBF7F0: ink 17:1, #334155 10:1, #526073 6.0:1, teal #0E7490 5.0:1; pink button with white 4.6:1. */
+.bkh-tieto { display: flex; flex-direction: column; margin: 10px 0 0; padding: 14px 16px 16px; background: #fbf7f0; color: #0f172a;
+  border-radius: 20px; box-shadow: 0 18px 44px rgb(0 0 0 / .32), 0 2px 6px rgb(0 0 0 / .16); }
+.bkh-paa { display: grid; grid-template-columns: minmax(0, 40%) minmax(0, 1fr); gap: 12px; align-items: center; }
+/* One of the place's bars in its own picture, and the picture's source. On phones the box is small (about 130 px
+   wide), so the source is a line under it; from tablets up it sits in the photo's corner. */
+.bkh-foto-s { position: relative; min-width: 0; }
+.bkh-foto-k { position: relative; height: 92px; border-radius: 12px; overflow: hidden; background: #e9e1d3; }
+.bkh-foto { position: absolute; inset: 0 0 auto 0; display: block; width: 100%; height: 100%; object-fit: cover; }
+.bkh-kuvaaja { margin: 4px 0 0; font-size: 10px; line-height: 1.3; color: #475569; overflow-wrap: anywhere; }
+.bkh-kuvaaja a { color: inherit; text-decoration: underline; text-decoration-color: rgb(71 85 105 / .45); text-underline-offset: 2px; }
+@media (min-width: 640px) {
+  .bkh-kuvaaja { position: absolute; right: 4px; bottom: 4px; max-width: calc(100% - 8px); margin: 0; padding: 1px 5px; border-radius: 4px;
+    background: rgb(0 0 0 / .6); line-height: 1.35; color: #fff; text-align: right; }
+  .bkh-kuvaaja a { text-decoration-color: rgb(255 255 255 / .45); }
+}
+.bkh-paa-t { min-width: 0; }
+.bkh-tieto-nimi { margin: 0; font-family: var(--font-heading, 'Bebas Neue'), sans-serif; font-weight: 400; font-synthesis: none;
+  font-size: 28px; line-height: 1; letter-spacing: .01em; color: #0f172a; text-wrap: balance; overflow-wrap: anywhere; }
+.bkh-meta { display: flex; flex-wrap: wrap; gap: 2px 12px; margin: 6px 0 0; font-size: 14px; line-height: 1.4; color: #334155; }
+.bkh-paikka { display: inline-flex; align-items: center; gap: 4px; font-weight: 700; color: #0f172a; }
+/* The place's own line from its city page: tablets and desktop only (on phones it pushed the button down). */
+.bkh-kuvaus { display: none; margin: 8px 0 0; font-size: 15px; line-height: 1.45; color: #334155; text-wrap: pretty; }
+.bkh-meta { font-size: 13px; }
+.bkh-paikka svg { width: 15px; height: 15px; flex: none; }
+
+/* The facts and the button share a wrapper that only matters on tablets (heroPuistot tablet block). */
+.bkh-oikea { display: contents; }
+.bkh-faktat { order: 4; display: grid; gap: 0; margin: 14px 0 0; padding: 0 14px; list-style: none; background: #fff;
+  border: 1px solid #e9e1d3; border-radius: 14px; }
+.bkh-faktat li { display: flex; align-items: flex-start; gap: 10px; padding: 10px 0; font-size: 15px; line-height: 1.4; color: #0f172a; text-wrap: pretty; }
+.bkh-faktat li + li { border-top: 1px solid #efe8dc; }
+.bkh-faktat li > svg { width: 18px; height: 18px; flex: none; margin-top: 1px; color: #526073; }
+.bkh-faktat li > span { display: flex; flex-wrap: wrap; align-items: baseline; gap: 1px 10px; min-width: 0; }
+.bkh-faktat b { font-weight: 700; }
+.bkh-ala { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; font-size: 14px; color: #334155; }
+.bkh-opas { font-size: 14px; font-weight: 700; color: #92400e; text-decoration: none; }
+.bkh-opas:hover { text-decoration: underline; text-underline-offset: 3px; }
+.bkh-opas:focus-visible { outline: 2px solid #0f172a; outline-offset: 2px; border-radius: 4px; }
+.bkh-ikoni { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.bkh-ikoni svg { width: 15px; height: 15px; flex: none; color: #526073; }
+
+/* Phones: the price and the button before the facts (the notice still under the button). */
+.bkh-tieto-ala { order: 3; margin: 12px 0 0; }
+.bkh-rivi { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; }
+.bkh-summa { margin: 0; font-family: var(--font-heading, 'Bebas Neue'), sans-serif; font-weight: 400; font-synthesis: none; font-size: 44px;
+  line-height: .95; color: #0f172a; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.bkh-summa span { font-family: var(--font-body, 'DM Sans'), sans-serif; font-size: 15px; font-weight: 500; color: #526073; }
+/* A part with no figure says where the price is, in the place of the figure. */
+.bkh-missa { flex: 1 1 9rem; margin: 0; font-size: 16px; font-weight: 700; line-height: 1.3; color: #0f172a; text-wrap: balance; }
+.bkh-nahty { display: flex; align-items: center; gap: 7px; margin: 10px 0 0; font-size: 13px; line-height: 1.4; color: #526073; }
+.bkh-piste { width: 8px; height: 8px; flex: none; border-radius: 999px; background: #10b981; }
+/* Notes written as sentences are 16 px (network rule for fine print), as on the hub card. */
+.bkh-ilmoitus { display: flex; align-items: flex-start; gap: 6px; margin: 10px 0 0; font-size: 16px; line-height: 1.45; color: #334155; text-wrap: pretty; }
+.bkh-ilmoitus svg { width: 14px; height: 14px; margin-top: 4px; opacity: .8; }
+
+.bkh-nappi { flex: 1 1 auto; display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 12px 22px; border-radius: 999px;
+  font-family: var(--font-body, 'DM Sans'), sans-serif; font-size: 15px; font-weight: 700; line-height: 1.25; letter-spacing: .01em;
+  text-align: center; text-decoration: none; transition: background-color .2s; }
+.bkh-nappi:focus-visible { outline: 2px solid #0f172a; outline-offset: 3px; }
+.bkh-varaa { background: #f59e0b; color: #0f172a; }
+.bkh-varaa:hover { background: #fbbf24; }
+.bkh-summa + .bkh-nappi { flex: 0 1 auto; }
+
+/* Other options as text links: each opens its own search on the partner's page. */
+.bkh-muut { order: 5; margin: 14px 0 0; padding-top: 12px; border-top: 1px solid #e6dccb; }
+.bkh-muut-o { margin: 0 0 4px; font-size: 13px; font-weight: 700; line-height: 1.3; color: #526073; }
+.bkh-muut ul { margin: 0; padding: 0; list-style: none; }
+.bkh-muu { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; align-items: center; gap: 12px; min-height: 44px; padding: 4px 2px;
+  font-size: 15px; line-height: 1.3; color: #0f172a; text-decoration: none; }
+.bkh-muut li + li .bkh-muu { border-top: 1px solid #efe8dc; }
+.bkh-muu > span:first-child { min-width: 0; }
+.bkh-muu-p { font-weight: 700; }
+.bkh-muu b { font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bkh-muu > span:last-child { color: #0e7490; font-weight: 700; }
+.bkh-muu:hover > span:first-child { text-decoration: underline; text-underline-offset: 3px; }
+.bkh-muu:focus-visible { outline: 2px solid #0f172a; outline-offset: 2px; border-radius: 6px; }
+/* Places only (other resorts, other airports): a wrapping row of links instead of rows. */
+.bkh-muut-rivi ul { display: flex; flex-wrap: wrap; gap: 0 18px; }
+.bkh-muut-rivi .bkh-muu { display: inline-flex; gap: 6px; }
+.bkh-muut-rivi li + li .bkh-muu { border-top: 0; }
+
+/* While the weather source is still answering: one placeholder row keeps the facts box's height close. */
+.bkh-faktat li.bkh-lataa-rivi { align-items: center; }
+.bkh-viiva { display: block; width: 60%; height: 12px; border-radius: 6px; background: #e9e1d3; }
+
+.bkh-linkki { color: #f8e3b0; font-size: 15px; font-weight: 600; text-decoration: none; }
+.bkh-linkki:hover { text-decoration: underline; text-underline-offset: 3px; }
+.bkh-linkki:focus-visible { outline: 2px solid #fff; outline-offset: 3px; border-radius: 4px; }
+.bkh-linkit { display: flex; flex-wrap: wrap; gap: 6px 22px; margin: 16px 2px 0; }
+.bkh-kaikki-tk { display: none; }
+
+/* The weather source did not answer: one sentence in the card, the rest of the card stays. */
+.bkh-ei { max-width: 34rem; margin: 6px auto 0; text-align: center; }
+.bkh-ei p { margin: 0 0 14px; font-size: 16px; line-height: 1.5; color: rgb(255 255 255 / .92); }
+
+/* ── Tablet: wider photo, lead visible, the card in two columns ─────────── */
+@media (min-width: 640px) and (max-width: 1023.98px) {
+  .bkh { --bkh-kaista: clamp(260px, 34svh, 440px); }
+  .bkh-in { max-width: 760px; margin: 0 auto; padding: 0 32px 36px; }
+  .bkh-yla { font-size: 14px; }
+  .bkh-iso, .bkh-iso[data-rivit="1"] { --h1-max: 76px; --h1-w: min(696px, calc(100vw - 64px)); }
+  .bkh-lead { display: block; max-width: 36rem; margin: 0 auto 18px; font-size: 17px; line-height: 1.5; color: rgb(255 255 255 / .92);
+    text-align: center; text-wrap: balance; }
+  .bkh-lead-pitka { width: fit-content; text-align: left; text-wrap: pretty; }
+  .bkh-karuselli { margin: 0 -32px; }
+  .bkh-nuoli-e { left: 28px; }
+  .bkh-nuoli-s { right: 28px; }
+  .bkh-lista { margin: 0 74px 0 72px; }
+  /* Two columns: photo and name left, facts and button right. A floated column, not a grid: the parts are not
+     cards in a row, and the tablet gate reads a 3-part grid in 2 columns as an orphan card (weddings 6.12.). */
+  .bkh-tieto { display: flow-root; padding: 22px; }
+  .bkh-paa { float: left; width: calc(50% - 12px); grid-template-columns: 1fr; gap: 12px; align-items: start; }
+  .bkh-foto-k { height: auto; aspect-ratio: 16 / 9; border-radius: 14px; }
+  .bkh-tieto-nimi { font-size: 36px; }
+  .bkh-meta { font-size: 14px; }
+  .bkh-kuvaus { display: block; }
+  /* Right column: the button first, then the facts (with the gateway villages the facts reach four rows, and the button
+     fell under a 1024 px tall screen at 768 px, 7.12.2026). */
+  .bkh-oikea { display: flex; flex-direction: column; margin-left: calc(50% + 12px); }
+  .bkh-oikea .bkh-tieto-ala { order: 1; margin: 0; }
+  .bkh-oikea .bkh-faktat { order: 2; margin: 14px 0 0; }
+  .bkh-muut { clear: both; padding-top: 12px; }
+}
+
+/* ── Desktop: the photograph across the hero, headline and list left, the card right ── */
+@media (min-width: 1024px) {
+  .bkh { --bkh-h: clamp(560px, calc(100svh - 64px), 860px); --bkh-pad: clamp(40px, 4vw, 56px); --bkh-kortti: clamp(360px, 29vw, 420px);
+    --bkh-vali: clamp(28px, 3.5vw, 64px); min-height: calc(var(--bkh-nav) + var(--bkh-h) + 28px);
+    /* Left edge of the card: the text column ends one gap before it. */
+    --bkh-kortin-vasen: calc(min(100%, 50% + 640px) - var(--bkh-pad) - var(--bkh-kortti)); }
+  .bkh-kehys { position: absolute; inset: 0; height: auto; }
+  .bkh-media { background: var(--bkh-pohja); -webkit-mask-image: none; mask-image: none; }
+  .bkh-kuva { object-position: 50% 40%; }
+  /* One gradient, on the text side only: one strength across the text column, letting go behind the card. The photo is
+     bright pub counter, so the hand-over runs 300 px (most of it behind the card); a short one read as a seam at the card's edge. */
+  .bkh-liuku { --a: .74; display: block; position: absolute; inset: 0; background: linear-gradient(90deg,
+    rgb(15 23 42 / calc(var(--a) + .1)) 0, rgb(15 23 42 / var(--a)) calc(var(--bkh-kortin-vasen) - var(--bkh-vali) - 160px),
+    rgb(15 23 42 / var(--a)) calc(var(--bkh-kortin-vasen) - var(--bkh-vali)),
+    rgb(15 23 42 / calc(var(--a) * .62)) calc(var(--bkh-kortin-vasen) + 60px),
+    rgb(15 23 42 / calc(var(--a) * .22)) calc(var(--bkh-kortin-vasen) + 180px), rgb(15 23 42 / 0) calc(var(--bkh-kortin-vasen) + 300px)); }
+
+  /* Column and card start from the same line near the top (centred for a 600 px block), not centred on their own
+     height: picking a part with a longer card must not move the headline, the list or the card's top. */
+  .bkh-in { display: grid; grid-template-columns: minmax(0, 1fr) var(--bkh-kortti); column-gap: var(--bkh-vali); align-content: start;
+    align-items: start; min-height: var(--bkh-h); max-width: 1280px; margin: 0 auto;
+    padding: max(28px, calc((var(--bkh-h) - 620px) / 2)) var(--bkh-pad) 32px; }
+  .bkh-vasen { grid-column: 1; min-width: 0; }
+  .bkh-h1 { margin-bottom: 14px; text-align: left; container-type: inline-size; }
+  .bkh-yla { margin-bottom: 8px; font-size: 15px; letter-spacing: .16em; color: #fff; text-shadow: 0 1px 3px rgb(0 0 0 / .7); }
+  .bkh-iso, .bkh-iso[data-rivit="1"] { --h1-max: 104px; --h1-w: min(640px, 100cqi); line-height: .88;
+    font-size: min(var(--h1-max), calc(var(--h1-w) / var(--h1-em, 6)), 11.6svh); }
+  .bkh-iso[data-rivit="2"] { font-size: min(var(--h1-max), calc(var(--h1-w) / var(--h1-em, 6)), 9svh); }
+  .bkh-lead { display: block; max-width: 31rem; margin: 0 0 min(22px, 2.6svh); font-size: 18px; line-height: 1.5; color: rgb(255 255 255 / .95);
+    text-wrap: balance; }
+
+  /* The list is set as large as its longest row allows (--lista-em from the names, 64 px for the marker and gaps). */
+  /* Nine places (the nature hero has five): the rows are set smaller so the list and its links end inside the first screen. */
+  .bkh-karuselli { position: static; margin: 0; container-type: inline-size; --lista-max: min(32px, 3.7svh); }
+  .bkh-nuoli { display: none; }
+  .bkh-lista { position: static; flex-direction: column; align-items: flex-start; gap: 0; margin: 0; padding: 0; overflow: visible; scroll-snap-type: none;
+    -webkit-mask-image: none; mask-image: none; }
+  .bkh-lista button, .bkh-lista button.bkh-on { display: flex; align-items: baseline; gap: 0; height: auto; padding: 2px 0; border: 0; border-radius: 0;
+    background: none; text-align: left; font-family: var(--font-heading, 'Bebas Neue'), sans-serif; font-weight: 400; font-synthesis: none;
+    font-size: min(var(--lista-max), calc((100cqi - 64px) / var(--lista-em, 12))); line-height: 1.08; letter-spacing: .01em;
+    color: rgb(255 255 255 / .74); transition: color .25s; }
+  .bkh-lista button::before { content: ''; flex: none; align-self: center; width: 0; height: 2px; margin-right: 0; background: #fff;
+    transition: width .3s, margin-right .3s; }
+  .bkh-lista button:hover, .bkh-lista button.bkh-on { color: #fff; }
+  .bkh-lista button.bkh-on::before { width: 28px; margin-right: 14px; }
+  .bkh-lista button:focus-visible { outline-offset: 4px; border-radius: 4px; }
+  .bkh-arvo { align-self: center; margin-left: 14px; gap: 6px; font-family: var(--font-body, 'DM Sans'), sans-serif; font-size: max(15px, .5em); font-weight: 600;
+    letter-spacing: 0; color: rgb(255 255 255 / .86); transition: color .25s; }
+  .bkh-arvo svg { width: 1em; height: 1em; }
+  .bkh-lista button:hover .bkh-arvo, .bkh-lista button.bkh-on .bkh-arvo { color: #fff; }
+  .bkh-kaikki-tk { display: flex; margin: min(18px, 2.2svh) 0 0; }
+  .bkh-kaikki-tk .bkh-linkki { font-size: 16px; text-shadow: 0 1px 3px rgb(0 0 0 / .7); }
+  .bkh-kaikki-kapea { display: none; }
+  .bkh-ei { margin: 0; text-align: left; }
+  .bkh-ei p { font-size: 18px; }
+
+  /* The card on the photo: photograph → name → facts → price and button → other options. */
+  .bkh-tieto { display: block; grid-column: 2; margin: 0; padding: 18px; border-radius: 22px;
+    box-shadow: 0 24px 60px rgb(0 0 0 / .38), 0 2px 6px rgb(0 0 0 / .18); }
+  .bkh-paa { grid-template-columns: 1fr; gap: 12px; align-items: start; }
+  .bkh-foto-k { height: min(168px, 19svh); border-radius: 14px; }
+  .bkh-tieto-nimi { font-size: 36px; }
+  .bkh-meta { font-size: 14px; }
+  .bkh-kuvaus { display: block; }
+  .bkh-faktat { margin-top: 12px; }
+  .bkh-tieto-ala { margin: 14px 0 0; }
+  .bkh-summa { font-size: 48px; }
+  /* Under the card as a small plate (a grid row of its own), so the tallest card never covers it. */
+  .bkh-krediitti { grid-column: 2; grid-row: 2; justify-self: end; width: fit-content; margin: 10px 6px 0 0; padding: 2px 7px;
+    background: rgb(0 0 0 / .55); border-radius: 4px; text-align: left; font-size: 10px; line-height: 1.35; color: #fff; }
+  .bkh-tyhja .bkh-krediitti { position: absolute; right: var(--bkh-pad); bottom: 32px; margin: 0; }
+}
+@media (min-width: 1280px) and (min-height: 700px) {
+  .bkh { --bkh-kortti: clamp(400px, 31vw, 440px); }
+  .bkh-lead { max-width: 32rem; font-size: 19px; }
+  .bkh-karuselli { --lista-max: min(36px, 4.1svh); }
+  .bkh-tieto { padding: 20px; }
+  .bkh-tieto-nimi { font-size: 40px; }
+  .bkh-nappi { min-height: 52px; font-size: 16px; }
+}
+@media (min-width: 1440px) and (min-height: 780px) {
+  .bkh { --bkh-kortti: clamp(440px, 30vw, 470px); }
+  .bkh-yla { font-size: 16px; }
+  .bkh-lead { max-width: 34rem; font-size: 21px; }
+  .bkh-karuselli { --lista-max: min(40px, 4.4svh); }
+  .bkh-tieto { padding: 24px; border-radius: 24px; }
+  .bkh-foto-k { height: min(196px, 21svh); }
+  .bkh-tieto-nimi { font-size: 46px; }
+  .bkh-meta { font-size: 16px; }
+  .bkh-faktat li { font-size: 16px; }
+  .bkh-ala { font-size: 15px; }
+  .bkh-summa { font-size: 56px; }
+  .bkh-nappi { min-height: 56px; padding: 14px 28px; font-size: 17px; }
+  .bkh-muu { font-size: 16px; }
+}
+/* Short laptop screens (1366 x 650): a smaller card photo and tighter rows, so the tallest card still ends inside
+   the first screen and the hero keeps one height for every part. */
+@media (min-width: 1024px) and (max-height: 699.98px) {
+  /* 34 px on top: the network menu's first-visit hint hangs 26 px below the navigation on the left. */
+  .bkh-in { padding-top: 34px; padding-bottom: 18px; }
+  .bkh-tieto { padding: 16px 18px; }
+  .bkh-foto-k { height: 96px; }
+  .bkh-tieto-nimi { font-size: 32px; }
+  /* The place's line from its city page waits for the city page itself: here the button must stay on the first screen. */
+  .bkh-kuvaus { display: none; }
+  .bkh-faktat { margin-top: 10px; }
+  .bkh-faktat li { padding: 8px 0; }
+  .bkh-tieto-ala { margin-top: 12px; }
+  .bkh-summa { font-size: 42px; }
+  .bkh-ilmoitus { font-size: 14px; }
+  .bkh-muut { margin-top: 10px; padding-top: 8px; }
+  .bkh-muu { min-height: 36px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .bkh-lista button, .bkh-lista button::before, .bkh-arvo, .bkh-nappi { transition: none; }
+}
+
+/* CJK: headings in DM Sans 700 like the network's other CJK headings (Bebas Neue has no such glyphs). */
+:is(:lang(ja), :lang(zh), :lang(ko)) :is(.bkh-iso, .bkh-tieto-nimi, .bkh-summa) {
+  font-family: var(--font-body, 'DM Sans'), sans-serif; font-weight: 700; letter-spacing: 0;
+}
+:is(:lang(ja), :lang(zh), :lang(ko)) .bkh-iso { --h1-max: 38px; line-height: 1.15; word-break: keep-all; overflow-wrap: anywhere; }
+:is(:lang(ja), :lang(zh), :lang(ko)) .bkh-tieto-nimi { font-size: 22px; line-height: 1.2; word-break: keep-all; }
+:is(:lang(ja), :lang(zh), :lang(ko)) .bkh-summa { font-size: 34px; }
+/* Korean breaks only between words; Japanese between phrases where the browser can tell them apart. */
+:lang(ko) :is(.bkh-lead, .bkh-faktat li, .bkh-nimi, .bkh-missa, .bkh-ilmoitus) { word-break: keep-all; }
+:lang(ja) .bkh-lead { word-break: auto-phrase; }
+@media (min-width: 640px) {
+  :is(:lang(ja), :lang(zh), :lang(ko)) .bkh-iso { --h1-max: 52px; }
+  :is(:lang(ja), :lang(zh), :lang(ko)) .bkh-tieto-nimi { font-size: 28px; }
+}
+@media (min-width: 1024px) {
+  :is(:lang(ja), :lang(zh), :lang(ko)) .bkh-iso { --h1-max: 60px; }
+  :is(:lang(ja), :lang(zh), :lang(ko)) .bkh-tieto-nimi { font-size: 30px; }
+  :is(:lang(ja), :lang(zh), :lang(ko)) .bkh-summa { font-size: 40px; }
+  :is(:lang(ja), :lang(zh), :lang(ko)) .bkh-lista button { font-family: var(--font-body, 'DM Sans'), sans-serif; font-weight: 700; letter-spacing: 0; line-height: 1.25; }
+}

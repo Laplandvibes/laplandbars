@@ -11,6 +11,16 @@
       "ctaStay": "Trouver un hébergement à proximité",
       "ctaBrowse": "Voir les bars"
     },
+    "heroCities": {
+      "title": "On boit un verre où ?",
+      "lead": "Les bars de Rovaniemi et de huit stations, la température du moment et les chances d’aurores cette nuit.",
+      "listLabel": "Villes et stations",
+      "noWeather": "Météo indisponible pour le moment.",
+      "pictured": "Sur la photo : {{name}}",
+      "priceAt": "Prix et disponibilités : {{partner}}",
+      "read": "Institut météorologique finlandais et NOAA, mise à jour à {{d}}",
+      "disclosure": "Lien d'affiliation : nous percevons une commission si vous réservez. Votre prix ne change pas."
+    },
     "featured": {
       "title": "À l'affiche",
       "sub": "Une sélection éditoriale de bars et d'expériences emblématiques de la vie nocturne en Laponie.",

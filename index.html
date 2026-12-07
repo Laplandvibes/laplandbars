@@ -91,8 +91,26 @@
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="author" content="LaplandVibes editorial team" />
 
-    <!-- Preload home hero image (local WebP — matches BARS.heroMain rendered in Home.tsx) -->
-    <link rel="preload" as="image" href="/images/drive/heroMain.webp" fetchpriority="high" />
+    <!-- Home hero image, home pages only: same season rule and AVIF ladder as the hero's picture element
+         (phones 800/1200, desktop 1920/2400). Literal URLs so the build versions them like the srcset. -->
+    <script>
+      (function () {
+        var p = location.pathname.replace(/\/+$/, '');
+        if (p !== '' && !/^\/(fi|de|ja|es|br|cn|kr|fr|it|nl|sv)$/.test(p)) return;
+        var m = new Date().getMonth() + 1;
+        var h = m >= 5 && m <= 9
+          ? { phone: '/images/drive/heroMain-summer-800.avif 800w, /images/drive/heroMain-summer-1200.avif 1200w', desk: '/images/drive/heroMain-summer-1200.avif 1200w, /images/drive/heroMain-summer-1536.avif 1536w' }
+          : { phone: '/images/drive/heroMain-800.avif 800w, /images/drive/heroMain-1200.avif 1200w', desk: '/images/drive/heroMain-1920.avif 1920w, /images/drive/heroMain-2400.avif 2400w' };
+        var l = document.createElement('link');
+        l.rel = 'preload';
+        l.as = 'image';
+        l.type = 'image/avif';
+        l.fetchPriority = 'high';
+        l.setAttribute('imagesrcset', window.matchMedia('(max-width: 767px)').matches ? h.phone : h.desk);
+        l.setAttribute('imagesizes', '100vw');
+        document.head.appendChild(l);
+      })();
+    </script>
 
     <!-- DNS warmup for hot third parties -->
     <link rel="preconnect" href="https://lh3.googleusercontent.com" crossorigin />

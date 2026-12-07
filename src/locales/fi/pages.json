@@ -11,6 +11,16 @@
       "ctaStay": "Etsi majoitus läheltä",
       "ctaBrowse": "Selaa baareja"
     },
+    "heroCities": {
+      "title": "Minne iltaa istumaan?",
+      "lead": "Rovaniemen ja kahdeksan tunturikylän baarit, lämpötila nyt ja revontulten mahdollisuus tänä yönä.",
+      "listLabel": "Paikkakunnat",
+      "noWeather": "Säätietoja ei saatu juuri nyt.",
+      "pictured": "Kuvassa {{name}}",
+      "priceAt": "Hinnat ja vapaat huoneet: {{partner}}",
+      "read": "Ilmatieteen laitos ja NOAA, luettu klo {{d}}",
+      "disclosure": "Kumppanilinkki: saamme pienen palkkion, jos varaat. Hinta ei nouse sinulle."
+    },
     "featured": {
       "title": "Toimituksen poiminta",
       "sub": "Käsin valitut baarit ja kokemukset, jotka määrittävät Lapin yöelämän.",

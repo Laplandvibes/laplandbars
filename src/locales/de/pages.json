@@ -11,6 +11,16 @@
       "ctaStay": "Unterkunft in der Nähe suchen",
       "ctaBrowse": "Bars durchstöbern"
     },
+    "heroCities": {
+      "title": "Wohin heute auf ein Glas?",
+      "lead": "Bars in Rovaniemi und acht Fjälldörfern, die aktuelle Temperatur und die Polarlichtchance heute Nacht.",
+      "listLabel": "Orte",
+      "noWeather": "Wetterdaten gerade nicht verfügbar.",
+      "pictured": "Im Bild: {{name}}",
+      "priceAt": "Preise und freie Zimmer: {{partner}}",
+      "read": "Finnisches Meteorologisches Institut und NOAA, Stand {{d}} Uhr",
+      "disclosure": "Partnerlink: Wir erhalten eine kleine Provision, wenn Sie buchen. Ihr Preis bleibt gleich."
+    },
     "featured": {
       "title": "Redaktionsempfehlung",
       "sub": "Handverlesene Bars und Erlebnisse, die das Nachtleben Lapplands prägen.",

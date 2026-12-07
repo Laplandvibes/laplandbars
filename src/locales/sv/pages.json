@@ -11,6 +11,16 @@
       "ctaStay": "Hitta boende i närheten",
       "ctaBrowse": "Bläddra bland barer"
     },
+    "heroCities": {
+      "title": "Var tar vi en öl i kväll?",
+      "lead": "Barer i Rovaniemi och åtta fjällbyar, plus temperaturen just nu och chansen till norrsken i natt.",
+      "listLabel": "Orter",
+      "noWeather": "Vädret kunde inte hämtas just nu.",
+      "pictured": "På bilden: {{name}}",
+      "priceAt": "Priser och lediga rum: {{partner}}",
+      "read": "Finlands meteorologiska institut och NOAA, hämtat kl. {{d}}",
+      "disclosure": "Partnerlänk: vi får en liten provision om du bokar. Det kostar dig inget extra."
+    },
     "featured": {
       "title": "Utvalda ställen",
       "sub": "Handplockade barer och upplevelser som definierar Lapplands nattliv.",
