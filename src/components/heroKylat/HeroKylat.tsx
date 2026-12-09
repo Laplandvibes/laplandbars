@@ -49,7 +49,8 @@ interface KylaNyt {
 interface ApiVastaus { aika: string; kylat: Partial<Record<KylaSlug, KylaNyt>> }
 
 const CJK = /[぀-ヿ㐀-鿿가-힯＀-￯]/;
-const NBSP = ' ';
+/** No-break space as a code point: a pasted U+00A0 literal had turned into a plain space here, so units and arrows broke onto their own line. */
+const NBSP = String.fromCharCode(0xa0);
 /** The answer is cached 30 min at the edge; older than this is not "now". */
 const MAX_AGE = 3 * 3_600_000;
 /** Lodging partner by page language (Worker SEMBO_MARKETS; CLAUDE.md: name the partner the button reaches). */
