@@ -247,12 +247,12 @@
       },
       "Selvä Pyy": {
         "type": "Pub och restaurang",
-        "description": "Det givna valet i byn Äkäslompolo på Ylläs-sidan. Selvä Pyy serverar hantverksöl, cocktails och riktig finsk pubmat i en varm timmerstugemiljö. Efter en dag på fjället är det här lokalbor och skidåkare samlas, ingen tillgjordhet, bara goda drinkar och avslappnat sällskap.",
+        "description": "Det givna valet i byn Äkäslompolo på Ylläs-sidan, inrymt i byns gamla köpcentrum. Selvä Pyy serverar hantverksöl, cocktails och riktig finsk pubmat i en varm och trivsam miljö. Efter en dag på fjället är det här lokalbor och skidåkare samlas, ingen tillgjordhet, bara goda drinkar och avslappnat sällskap.",
         "highlights": [
           "Byn Äkäslompolo",
           "Hantverksöl",
           "Finsk pubmat",
-          "Timmerstugekänsla"
+          "Gamla köpcentret"
         ]
       },
       "Pirtukellari Night Club": {
@@ -1061,7 +1061,7 @@
       },
       "Selvä Pyy": {
         "type": "Pub och restaurang",
-        "desc": "Given afterski-plats i byn Äkäslompolo. Hantverksöl, cocktails, finsk pubmat i timmerstugemiljö. Finska lokalbor och besökare på orten delar samma rum, varmt, avslappnat, anspråkslöst."
+        "desc": "Given afterski-plats i Äkäslompolo, i byns gamla köpcentrum. Hantverksöl, cocktails och finsk pubmat i trivsam miljö. Finska lokalbor och besökare på orten delar samma rum, varmt, avslappnat, anspråkslöst."
       },
       "Pirtukellari Night Club": {
         "type": "Nattklubb",

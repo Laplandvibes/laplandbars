@@ -247,12 +247,12 @@
       },
       "Selvä Pyy": {
         "type": "Pubi ja ravintola",
-        "description": "Äkäslompolon kylän vakiopubi Ylläksen puolella. Selvä Pyy tarjoaa pienpanimo-olutta, cocktaileja ja kunnon suomalaista pubiruokaa lämpimässä hirsimökkitunnelmassa. Tuntureilla vietetyn päivän jälkeen tänne kerääntyvät paikalliset ja hiihtäjät, ei poseerausta, vain hyviä juomia ja helppoa seuraa.",
+        "description": "Äkäslompolon kylän vakiopubi vanhassa kauppakeskuksessa, Ylläksen puolella. Selvä Pyy tarjoaa pienpanimo-olutta, cocktaileja ja kunnon suomalaista pubiruokaa lämpimässä ja rennossa tunnelmassa. Tuntureilla vietetyn päivän jälkeen tänne kerääntyvät paikalliset ja hiihtäjät, ei poseerausta, vain hyviä juomia ja helppoa seuraa.",
         "highlights": [
           "Äkäslompolon kylä",
           "Pienpanimo-oluet",
           "Suomalainen pubiruoka",
-          "Hirsimökkitunnelma"
+          "Vanha kauppakeskus"
         ]
       },
       "Pirtukellari Night Club": {
@@ -1061,7 +1061,7 @@
       },
       "Selvä Pyy": {
         "type": "Pubi ja ravintola",
-        "desc": "Äkäslompolon kylän vakiopaikka après-skille. Pienpanimo-oluet, cocktailit, suomalainen pubiruoka hirsimökkitunnelmassa. Paikalliset ja keskuksen vierailijat samassa tilassa: lämmin, helppo, mutkaton."
+        "desc": "Äkäslompolon kylän vakiopaikka après-skille vanhassa kauppakeskuksessa. Pienpanimo-oluet, cocktailit ja suomalainen pubiruoka rennossa tunnelmassa. Paikalliset ja matkailijat samassa tilassa, lämmin, helppo, mutkaton."
       },
       "Pirtukellari Night Club": {
         "type": "Yökerho",

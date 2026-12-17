@@ -247,12 +247,12 @@
       },
       "Selvä Pyy": {
         "type": "Pub und Restaurant",
-        "description": "Ein Treffpunkt-Pub im Dorf Äkäslompolo auf der Ylläs-Seite. Selvä Pyy serviert Mikrobrauerei-Bier, Cocktails und ordentliches finnisches Pub-Essen in warmer Blockhausatmosphäre. Nach einem Tag in den Fjells sammeln sich hier Einheimische und Skifahrer, keine Pose, nur gute Drinks und unkomplizierte Gesellschaft.",
+        "description": "Ein Treffpunkt-Pub im alten Einkaufszentrum des Dorfes Äkäslompolo auf der Ylläs-Seite. Selvä Pyy serviert Mikrobrauerei-Bier, Cocktails und ordentliches finnisches Pub-Essen in warmer, entspannter Atmosphäre. Nach einem Tag in den Fjells sammeln sich hier Einheimische und Skifahrer, keine Pose, nur gute Drinks und unkomplizierte Gesellschaft.",
         "highlights": [
           "Dorf Äkäslompolo",
           "Mikrobrauerei-Biere",
           "Finnisches Pub-Essen",
-          "Blockhausatmosphäre"
+          "Altes Einkaufszentrum"
         ]
       },
       "Pirtukellari Night Club": {
@@ -1061,7 +1061,7 @@
       },
       "Selvä Pyy": {
         "type": "Pub und Restaurant",
-        "desc": "Der Treffpunkt-Pub im Dorf Äkäslompolo. Mikrobrauerei-Biere, Cocktails, finnisches Pub-Essen in Blockhausatmosphäre. Einheimische und Skigebiet-Gäste im selben Raum, warm, leicht, unkompliziert."
+        "desc": "Der Treffpunkt-Pub im alten Einkaufszentrum von Äkäslompolo. Mikrobrauerei-Biere, Cocktails und finnisches Pub-Essen in lockerer Atmosphäre. Einheimische und Skigebiet-Gäste im selben Raum, warm, leicht, unkompliziert."
       },
       "Pirtukellari Night Club": {
         "type": "Nachtclub",

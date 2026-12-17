@@ -623,8 +623,8 @@ export const bars: Bar[] = [
     name: 'Selvä Pyy',
     city: 'Ylläs',
     type: 'Pub & Restaurant',
-    description: 'The go-to pub in Äkäslompolo village on the Ylläs side. Selvä Pyy serves craft beers, cocktails and proper Finnish pub food in a warm, log-cabin atmosphere. After a day on the fells, this is where locals and skiers converge: no pretension, just good drinks and easy company.',
-    highlights: ['Äkäslompolo village', 'Craft beers', 'Finnish pub food', 'Log cabin vibe'],
+    description: 'The go-to pub in Äkäslompolo on the Ylläs side, found in the village\'s old shopping centre. Selvä Pyy serves craft beers, cocktails and proper Finnish pub food in a warm, relaxed atmosphere. After a day on the fells, this is where locals and skiers converge, with no pretension, just good drinks and easy company.',
+    highlights: ['Äkäslompolo village', 'Craft beers', 'Finnish pub food', 'Old shopping centre'],
     price: {
       en: 'Beer ~€6–7',
       fi: 'Olut noin 6–7 €',

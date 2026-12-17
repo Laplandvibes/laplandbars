@@ -247,12 +247,12 @@
       },
       "Selvä Pyy": {
         "type": "Pub y restaurante",
-        "description": "El pub de referencia en el pueblo de Äkäslompolo, del lado de Ylläs. Selvä Pyy sirve cervezas artesanales, cócteles y buena comida de pub finlandesa en una atmósfera cálida de cabaña de troncos. Tras un día en los fjälls, aquí confluyen locales y esquiadores: sin postureo, solo buenas bebidas y compañía fácil.",
+        "description": "El pub de referencia en Äkäslompolo, del lado de Ylläs, en el centro comercial antiguo del pueblo. Selvä Pyy sirve cervezas artesanales, cócteles y buena comida de pub finlandesa en un ambiente cálido y relajado. Tras un día en los fjälls, aquí confluyen locales y esquiadores, sin postureo, solo buenas bebidas y compañía fácil.",
         "highlights": [
           "Pueblo de Äkäslompolo",
           "Cervezas artesanales",
           "Comida de pub finlandesa",
-          "Ambiente de cabaña de troncos"
+          "Centro comercial antiguo"
         ]
       },
       "Pirtukellari Night Club": {
@@ -1061,7 +1061,7 @@
       },
       "Selvä Pyy": {
         "type": "Pub y restaurante",
-        "desc": "El après-ski de referencia en el pueblo de Äkäslompolo. Cervezas artesanales, cócteles y comida finlandesa de pub en una atmósfera de cabaña de troncos. Locales finlandeses y visitantes de la estación compartiendo espacio: cálido, fácil, sin pretensiones."
+        "desc": "El après-ski de referencia en Äkäslompolo, en el centro comercial antiguo del pueblo. Cervezas artesanales, cócteles y comida finlandesa de pub en un ambiente distendido. Locales finlandeses y visitantes de la estación compartiendo espacio, cálido, fácil, sin pretensiones."
       },
       "Pirtukellari Night Club": {
         "type": "Discoteca",

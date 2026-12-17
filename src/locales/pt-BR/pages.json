@@ -247,12 +247,12 @@
       },
       "Selvä Pyy": {
         "type": "pub e restaurante",
-        "description": "O pub favorito do vilarejo de Äkäslompolo, no lado de Ylläs. O Selvä Pyy serve cervejas artesanais, coquetéis e comida finlandesa de pub num clima acolhedor de cabana de toras. Depois de um dia nos fjälls, é aqui que locais e esquiadores se reencontram, sem pose, só bons drinques e companhia fácil.",
+        "description": "O pub favorito de Äkäslompolo, no lado de Ylläs, instalado no centro comercial antigo do vilarejo. O Selvä Pyy serve cervejas artesanais, coquetéis e comida finlandesa de pub num clima acolhedor. Depois de um dia nos fjälls, é aqui que locais e esquiadores se reencontram, sem pose, só bons drinques e companhia fácil.",
         "highlights": [
           "Vilarejo de Äkäslompolo",
           "Cervejas artesanais",
           "Comida finlandesa de pub",
-          "Clima de cabana de toras"
+          "Centro comercial antigo"
         ]
       },
       "Pirtukellari Night Club": {
@@ -1061,7 +1061,7 @@
       },
       "Selvä Pyy": {
         "type": "pub e restaurante",
-        "desc": "O point de après-ski no vilarejo de Äkäslompolo. Cervejas artesanais, coquetéis, comida finlandesa de pub em clima de cabana de toras. Locais finlandeses e visitantes do resort dividindo o mesmo espaço, acolhedor, leve, sem pose."
+        "desc": "O point de après-ski de Äkäslompolo, no centro comercial antigo do vilarejo. Cervejas artesanais, coquetéis e comida finlandesa de pub num clima descontraído. Locais finlandeses e visitantes do resort dividindo o mesmo espaço, acolhedor, leve, sem pose."
       },
       "Pirtukellari Night Club": {
         "type": "balada",

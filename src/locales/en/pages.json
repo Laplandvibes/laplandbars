@@ -247,12 +247,12 @@
       },
       "Selvä Pyy": {
         "type": "Pub & Restaurant",
-        "description": "The go-to pub in Äkäslompolo village on the Ylläs side. Selvä Pyy serves craft beers, cocktails and proper Finnish pub food in a warm, log-cabin atmosphere. After a day on the fells, this is where locals and skiers converge: no pretension, just good drinks and easy company.",
+        "description": "The go-to pub in Äkäslompolo on the Ylläs side, found in the village's old shopping centre. Selvä Pyy serves craft beers, cocktails and proper Finnish pub food in a warm, relaxed atmosphere. After a day on the fells, this is where locals and skiers converge, with no pretension, just good drinks and easy company.",
         "highlights": [
           "Äkäslompolo village",
           "Craft beers",
           "Finnish pub food",
-          "Log cabin vibe"
+          "Old shopping centre"
         ]
       },
       "Pirtukellari Night Club": {
@@ -980,7 +980,7 @@
       },
       "Selvä Pyy": {
         "type": "Pub & Restaurant",
-        "desc": "The go-to après-ski spot in Äkäslompolo village. Craft beers, cocktails, Finnish pub food in a log-cabin atmosphere. Finnish locals and resort visitors sharing the same space, warm, easy, unpretentious."
+        "desc": "The go-to après-ski spot in Äkäslompolo, in the village's old shopping centre. Craft beers, cocktails and Finnish pub food in a laid-back setting. Finnish locals and resort visitors sharing the same space, warm, easy, unpretentious."
       },
       "Pirtukellari Night Club": {
         "type": "Nightclub",

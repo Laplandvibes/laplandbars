@@ -39,7 +39,8 @@ export const barImages: Record<string, string> = {
   "V'inkkari": BARS.apresToast,
   'Restaurant Tuikku': BARS.auroraVillage,
   // Ylläs
-  'Selvä Pyy': BARS.cabinPubExterior,
+  // Selvä Pyy ilman varakuvaa: pubi on vanhassa kauppakeskuksessa, ei hirsirakennuksessa (lukijapalaute 17.12.2026).
+  // Kortti näyttää pubin oman kuvan (venue-images.runtime.json).
   // 🔴 apresSkiAerial oli pysty JA sen rakennuksessa lukee "HULLU PORO" —
   // eri yritys, eri kylä. Kuva ei saa nimeta vaaraa yritysta.
   'Pirtukellari Night Club': CARDS.auroraLounge,
