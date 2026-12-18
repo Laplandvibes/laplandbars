@@ -62,7 +62,7 @@ export default function IceBars() {
           <h1 className="font-heading text-5xl sm:text-6xl md:text-7xl text-white tracking-wide mb-5 drop-shadow-[0_2px_16px_rgba(0,0,0,0.9)]">
             {t('iceBars.hero.title')}
           </h1>
-          <p className="text-white/80 text-lg max-w-2xl mx-auto max-lg:w-fit max-lg:text-left leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)]">
+          <p className="text-white/80 text-lg max-w-2xl mx-auto max-lg:w-fit max-lg:text-left leading-relaxed drop-shadow-[0_2px_12px_rgba(0,0,0,0.9)] rounded-3xl bg-[rgba(15,23,42,0.4)] shadow-[0_0_36px_20px_rgba(15,23,42,0.4)]">
             {t('iceBars.hero.sub')}
           </p>
         </div>
