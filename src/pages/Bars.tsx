@@ -173,7 +173,8 @@ export default function Bars() {
             return (
               <div key={city} id={cityAnchor(city)} className="scroll-mt-36">
                 {/* Kaupungin otsikkokortti */}
-                <div className="bar-card relative overflow-hidden h-56 sm:h-60 mb-10">
+                {/* Vähimmäiskorkeus, ei kiinteä: pitkä kuvaus + nappi kasvattaa korttia eikä nappi osu kuvan lähdemerkintään (375 px, 18.12.2026). */}
+                <div className="bar-card relative overflow-hidden flex flex-col justify-center min-h-56 sm:min-h-60 mb-10">
                   {vibeImage ? (
                     <>
                       <img
@@ -189,7 +190,7 @@ export default function Bars() {
                   ) : (
                     <div aria-hidden="true" className="absolute inset-0 bg-night-light/50" style={{ background: 'radial-gradient(90% 130% at 88% 50%, rgba(148,163,184,0.10) 0%, rgba(15,23,42,0) 62%)' }} />
                   )}
-                  <div className="absolute inset-0 flex flex-col justify-center px-6 sm:px-10">
+                  <div className="relative flex flex-col justify-center px-6 sm:px-10 pt-5 pb-11 sm:py-5">
                     <div className="inline-flex w-fit items-center gap-2 rounded-full bg-[rgba(15,23,42,0.82)] px-2.5 py-1 text-white text-[11px] font-bold tracking-[0.25em] uppercase mb-2">
                       <MapPin size={13} />
                       {t('cities.shared.kicker', { defaultValue: 'Where to drink' })}
