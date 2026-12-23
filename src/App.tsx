@@ -4,7 +4,8 @@ import { useTranslation } from 'react-i18next';
 import Navbar from './components/Navbar';
 import SharedFooter from './components/Footer';
 import type { FooterDict } from './shared/Footer';
-import SharedCookieBanner from './shared/CookieBanner';
+import Evastelippu from './shared/evasteet/Evastelippu';
+import { EVASTEET } from './evasteasetukset';
 import NewsletterPopup from './components/NewsletterPopup';
 const Home = lazy(() => import('./pages/Home'))
 const Bars = lazy(() => import('./pages/Bars'))
@@ -164,7 +165,7 @@ for (const p of PAGES) {
 ROUTES.push({ path: '*', element: <NotFound /> });
 
 function AppLayout() {
-  const { i18n } = useTranslation('common');
+  useTranslation('common');
   const pillarLinks = useFooterPillarLinks();
   const dict = useFooterDict();
   return (
@@ -187,7 +188,7 @@ function AppLayout() {
       </MainOrDiv>
       </CreditsProvider>
       <SharedFooter pillarLinks={pillarLinks} dict={dict} />
-      <SharedCookieBanner consentKey="laplandbars_cookie_consent" lang={i18n.language} />
+      <Evastelippu asetukset={EVASTEET} />
       <NewsletterPopup />
     </div>
   );
