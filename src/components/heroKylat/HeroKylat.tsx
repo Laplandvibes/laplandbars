@@ -194,7 +194,7 @@ export default function HeroKylat() {
   };
 
   const loading = !nyt && !failed;
-  const partner = SEMBO_LANGS.includes(lang) ? 'Sembo' : 'Trip.com';
+  const partner = lang === 'en' ? 'Sembo or Trip.com' : SEMBO_LANGS.includes(lang) ? 'Sembo' : 'Trip.com';
   const name = (s: KylaSlug) => t(`cities.${s}.name`) as string;
   const at = (s: KylaSlug) => t(`cities.${s}.at`) as string;
 
