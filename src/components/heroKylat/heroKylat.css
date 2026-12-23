@@ -10,8 +10,9 @@
  *    the parks are a swipeable row with arrows; the card puts the button before the facts.
  *  - From 1024 px the photograph is the whole hero, headline and list left, card right.
  */
-/* The site's navigation is fixed and solid, and <main> already carries pt-16 (App.tsx): the hero starts right under the
-   navigation and adds no offset of its own. */
+/* The site's navigation is fixed (64 px) and <main> has no top padding here, unlike laplandnature where this file came from.
+   Under 1024 px only the photo band sits behind the bar; from 1024 px the headline does too, so --bkh-nav is 64 px there
+   (23.12.2026: at 1280 x 720 the headline was 38 px under the bar). */
 .bkh { --bkh-pohja: #0f172a; --bkh-nav: 0px; --bkh-kaista: clamp(170px, calc(34svh - 48px), 360px); position: relative; background: var(--bkh-pohja);
   overflow: hidden; padding: var(--bkh-nav) 0 28px; }
 
@@ -209,7 +210,7 @@
 
 /* ── Desktop: the photograph across the hero, headline and list left, the card right ── */
 @media (min-width: 1024px) {
-  .bkh { --bkh-h: clamp(560px, calc(100svh - 64px), 860px); --bkh-pad: clamp(40px, 4vw, 56px); --bkh-kortti: clamp(360px, 29vw, 420px);
+  .bkh { --bkh-nav: 64px; --bkh-h: clamp(560px, calc(100svh - 64px), 860px); --bkh-pad: clamp(40px, 4vw, 56px); --bkh-kortti: clamp(360px, 29vw, 420px);
     --bkh-vali: clamp(28px, 3.5vw, 64px); min-height: calc(var(--bkh-nav) + var(--bkh-h) + 28px);
     /* Left edge of the card: the text column ends one gap before it. */
     --bkh-kortin-vasen: calc(min(100%, 50% + 640px) - var(--bkh-pad) - var(--bkh-kortti)); }
