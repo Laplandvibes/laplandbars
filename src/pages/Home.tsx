@@ -229,9 +229,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Newsletter — pink gradient section, only non-dark surface on the page */}
-      <Newsletter />
-
       {/* Stay near the action — lodging-first affiliate band */}
       <section className="py-20 px-4 sm:px-6 lg:px-8 bg-night-light/40 border-t border-white/5">
         <div className="max-w-7xl mx-auto">
@@ -332,6 +329,8 @@ export default function Home() {
       <div className="bg-night pb-16 px-4 sm:px-6 lg:px-8">
         <AffiliateDisclosure variant="full" className="text-white/75 max-w-2xl mx-auto" />
       </div>
+
+      <Newsletter />
     </>
   );
 }
