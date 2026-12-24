@@ -21,7 +21,7 @@ import HeroKylat from '../components/heroKylat/HeroKylat';
 // -kyltti (poistettu /bars-sivulta jo 11.7.). Kopio ei anna virhettä, se vain
 // vanhenee — siksi yksi jaettu moduuli.
 import { barImages } from '../data/barCardImages';
-import ImageMark, { photoAlt } from '../components/PhotoCredit';
+import ImageMark, { photoAlt, PhotoCreditList } from '../components/PhotoCredit';
 import { Erotinrivi, erotinOsat } from '../shared/Erotin';
 
 const categoryCardsMeta = [
@@ -330,6 +330,7 @@ export default function Home() {
         <AffiliateDisclosure variant="full" className="text-white/75 max-w-2xl mx-auto" />
       </div>
 
+      <PhotoCreditList etusivulla />
       <Newsletter />
     </>
   );
