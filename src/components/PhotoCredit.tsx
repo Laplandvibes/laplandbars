@@ -156,7 +156,7 @@ export function PhotoCreditList({ etusivulla = false }: { etusivulla?: boolean }
   const seen = new Set<string>();
   const uniq = credits.filter((c) => (seen.has(c.sourceUrl) ? false : (seen.add(c.sourceUrl), true)));
   return (
-    <section aria-labelledby="photo-credits-h" className={`bg-night px-4 sm:px-6 lg:px-8 pt-10 ${etusivulla ? 'pb-6' : 'pb-10'} border-t border-white/10`}>
+    <section aria-labelledby="photo-credits-h" className="bg-night px-4 sm:px-6 lg:px-8 py-10 border-t border-white/10">
       <div className="max-w-5xl mx-auto">
         <h2 id="photo-credits-h" className="font-heading text-2xl text-white tracking-wide mb-2 text-center lg:text-left">{LIST_TITLE[lang]}</h2>
         <p className="text-white/80 text-base leading-relaxed mb-4 mx-auto w-fit lg:mx-0 lg:w-auto">{LIST_LEAD[lang]}</p>
