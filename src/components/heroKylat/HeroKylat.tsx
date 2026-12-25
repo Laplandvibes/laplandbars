@@ -23,10 +23,13 @@ import { HUBISANAT } from './hubisanat';
 interface KylaNyt { t: number | null; type: string | null; revontulet: number | null; pimea: boolean | null }
 interface ApiVastaus { aika: string; kylat: Partial<Record<KylaSlug, KylaNyt>> }
 
-/** Yläosan kuva: `kohta` puhelimella, `isoKohta` tietokoneella, `leveys` siirtää aiheen kortin vasemmalle puolelle. */
-const YLAKUVAT: Record<KylaSlug, { kuva: KuvaNimi; kohta?: string; isoKohta?: string; leveys?: string }> = {
-  rovaniemi: { kuva: 'etu-rovaniemi', kohta: '50% 60%', isoKohta: '50% 8%' },
-  levi: { kuva: 'levi', kohta: '52% 40%', isoKohta: '50% 34%', leveys: '118%' },
+/**
+ * Yläosan kuva: `kohta` puhelimella, `isoKohta` tietokoneella, `leveys` siirtää aiheen kortin vasemmalle puolelle. `kapea` on lähes neliön muotoinen
+ * kuva, joka ei leviä koko ruudun levyiseksi: muuten 1920 ja 2560 px:llä näkyisi vain sen yläreuna (bars.css .lb-etu-kuva--kapea).
+ */
+const YLAKUVAT: Record<KylaSlug, { kuva: KuvaNimi; kohta?: string; isoKohta?: string; leveys?: string; kapea?: boolean }> = {
+  rovaniemi: { kuva: 'etu-rovaniemi', kohta: '50% 60%', kapea: true },
+  levi: { kuva: 'levi', kohta: '52% 40%', isoKohta: '50% 0%', leveys: '118%' },
   yllas: { kuva: 'yllas', kohta: '60% 60%', isoKohta: '50% 62%', leveys: '122%' },
   saariselka: { kuva: 'saariselka', kohta: '62% 40%', isoKohta: '50% 40%', leveys: '136%' },
   ruka: { kuva: 'ruka', kohta: '40% 50%', isoKohta: '50% 48%' },
@@ -107,9 +110,9 @@ export default function HeroKylat() {
         {kuvat.map((s, i) => {
           const y = YLAKUVAT[s];
           return (
-            <div key={s} className={s === valittu ? 'lb-etu-kuva on' : 'lb-etu-kuva'} aria-hidden={s === valittu ? undefined : true}
+            <div key={s} className={`lb-etu-kuva${y.kapea ? ' lb-etu-kuva--kapea' : ''}${s === valittu ? ' on' : ''}`} aria-hidden={s === valittu ? undefined : true}
               style={{ '--kohta': y.kohta, '--kohta-iso': y.isoKohta, '--leveys': y.leveys } as CSSProperties}>
-              <Kuva nimi={y.kuva} sizes="(min-width: 1024px) 120vw, 100vw" tarkea={i === 0} />
+              <Kuva nimi={y.kuva} sizes={y.kapea ? '(min-width: 1024px) calc(400px + 57vw), 100vw' : '(min-width: 1024px) 120vw, 100vw'} tarkea={i === 0} />
             </div>
           );
         })}

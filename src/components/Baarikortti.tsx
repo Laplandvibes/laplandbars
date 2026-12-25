@@ -75,15 +75,16 @@ function Linkit({ bar, campaign, tiivis = false }: { bar: Bar; campaign: string;
   const menu = tiivis ? null : menuFor(bar);
   const kartta = findRating(bar.name)?.mapsUri
     ?? (bar.address ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${bar.name}, ${bar.address}`)}` : null);
-  const kierros = tiivis ? null : bar.tour?.gygProductPath
+  const kierros = bar.tour?.gygProductPath
     ? { href: gygDeepLink(bar.tour.gygProductPath, bar.tour.sid, locale), rel: 'sponsored nofollow noopener', teksti: t('bars.checkBook') }
-    : bar.tour?.directBookingUrl
+    : bar.tour?.directBookingUrl && !tiivis
       ? { href: withReferral(bar.tour.directBookingUrl, `${campaign}_tour`), rel: 'nofollow noopener', teksti: t(`bars.venues.${bar.name}.tour.directLabel`, { defaultValue: t('bars.bookDirect') }) }
       : null;
   return (
     <div className={tiivis ? 'lb-linkit lb-linkit--tiivis' : 'lb-linkit'}>
-      {kierros && <a className="ev-nappi ev-nappi--teko" href={kierros.href} target="_blank" rel={kierros.rel}>{kierros.teksti}</a>}
-      {bar.website && (
+      {/* Etusivun kortissa on yksi linkkirivi: kumppanin varaussivu tai baarin oma sivu, ja kartta. */}
+      {kierros && <a className={tiivis ? undefined : 'ev-nappi ev-nappi--teko'} href={kierros.href} target="_blank" rel={kierros.rel}>{kierros.teksti}{tiivis && <Nuoli suunta="ulos" />}</a>}
+      {bar.website && !(tiivis && kierros) && (
         <a className={tiivis ? undefined : 'ev-nappi ev-nappi--toinen'} href={withReferral(bar.website, campaign)} target="_blank" rel="nofollow noopener">{t('bars.venueWebsite')}<Nuoli suunta="ulos" /></a>
       )}
       {menu && (

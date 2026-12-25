@@ -35,7 +35,7 @@ export default function About() {
           <div className="ev-sisus">
             <OsionOtsikko otsikko={t('home.heroCities.listLabel')} />
             <div className="lb-paneeli">
-              <ul className="lb-rivilista lb-rivilista--kaksi">
+              <ul className="lb-rivilista lb-rivilista--kolme">
                 {KYLAT.map((k) => (
                   <li key={k.slug}>
                     <Link to={to(`/city/${k.slug}`)}>

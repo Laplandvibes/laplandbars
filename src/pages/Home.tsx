@@ -41,8 +41,8 @@ const UKK_LINKIT: (keyof typeof REITIT)[][] = [['iceBars'], ['apresSki'], ['drin
 type Kortti = { title: string; desc: string };
 type Kysymys = { q: string; a: string };
 
-/** Poiminnat: jääbaarilla on oma korttinsa heti alla, joten se ei ole tässä. Kahdeksan täyttää kaksi riviä. */
-const POIMINNAT = getFeaturedBars().filter((b) => !b.tour?.gygProductPath).slice(0, 8);
+/** Poiminnat: kahdeksan täyttää kaksi riviä. Mukana on jääbaari, jonka kortissa on GetYourGuide-linkki kuten ennen uutta ilmettä. */
+const POIMINNAT = getFeaturedBars().slice(0, 8);
 /** Pääkumppanin banneri näkyy vain myytynä: tyhjää mainospaikkaa ei näytetä kävijälle. HomeAdSlots on tyhjänä jo itse piilossa. */
 const PAAKUMPPANI = AD_SLOTS.mainPartner ?? AD_SLOTS.sponsors?.[0] ?? null;
 
