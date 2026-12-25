@@ -4,6 +4,7 @@ import { useTranslation } from 'react-i18next';
 import Navbar from './components/Navbar';
 import SharedFooter from './components/Footer';
 import type { FooterDict } from './shared/Footer';
+import OsioonVieritys from './shared/OsioonVieritys';
 import Evastelippu from './shared/evasteet/Evastelippu';
 import { EVASTEET } from './evasteasetukset';
 import NewsletterPopup from './components/NewsletterPopup';
@@ -171,6 +172,7 @@ function AppLayout() {
   return (
     <div className="min-h-screen bg-night text-white">
       <ScrollToTop />
+      <OsioonVieritys />
       <LocaleAutoRedirect />
       <LocaleSync />
       <Navbar />
