@@ -41,7 +41,7 @@
     },
     "spottedError": {
       "title": "Huomasitko virheen?",
-      "body": "Jos jokin kaipaa korjausta, kerro meille, fixaamme sen.",
+      "body": "Jos jokin kaipaa korjausta, kerro meille, niin korjaamme sen.",
       "cta": "Ilmoita virheestä →"
     },
     "partner": {
