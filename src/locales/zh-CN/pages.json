@@ -70,7 +70,7 @@
       "items": [
         {
           "q": "拉普兰的冰吧是什么？",
-          "a": "冰吧是一座用雪和湖冰块搭建的酒吧，吧台、墙体乃至酒杯都由冰雕成。室内保持在约 -5°C，因此像罗瓦涅米附近 Arctic SnowHotel 的冰吧这样的场所，会在门口借给您一件保暖披风或连体衣。每一座冰吧都在每个冬天以全新设计重建，到春天便融化消失，所以它大致只在十二月到四月之间存在。"
+          "a": "冰吧用冰和雪建成，连杯子也是冰做的。里面大约 −5 °C，请穿暖和。大多数冰吧每年冬天重建，从 12 月营业到春天。凯米有一家全年开放的室内冰吧。"
         },
         {
           "q": "莱维和于拉斯最好的滑雪后派对酒吧在哪里？",
@@ -78,7 +78,7 @@
         },
         {
           "q": "在芬兰可以在户外喝酒吗？",
-          "a": "大体上可以，但有前提。芬兰的公共秩序法禁止在公共场所饮酒，不过只要不妨碍他人、不制造滋扰，公园及类似公共区域被明确排除在外。市镇仍可对广场、儿童游乐场等具体地点作出限制，醉酒滋事属于违法行为。啤酒、葡萄酒和苹果酒的法定年龄为18岁，烈酒为20岁。"
+          "a": "在城市和村镇的街道上不能喝酒。在公园里可以，只要不打扰别人。酒吧的年龄限制是 18 岁。在 Alko，未满 20 岁不能购买烈酒。"
         },
         {
           "q": "拉普兰酒吧通常的营业时间是怎样的？",
@@ -274,18 +274,18 @@
         ]
       },
       "Lapland Brewery": {
-        "type": "酒厂品酒室",
-        "description": "罗瓦涅米本地的酒厂，位于泰奥利苏斯蒂路（Teollisuustie）上，离市中心开车不远，并不在城区里。啤酒在厂内酿造，就在酒罐旁的品酒室供应。酒厂称自己是芬兰最北的酒厂。周五的参观与品鉴需要提前预约。",
+        "type": "啤酒厂和酒馆",
+        "description": "罗瓦涅米本地的啤酒厂位于 Teollisuustie，从市中心开车很快就到。您可以在酒罐旁的酒馆里喝啤酒。公开参观在周二和周五的 17:00 和 18:30，票价 25 欧元，含品酒。",
         "highlights": [
           "自酿啤酒",
-          "酒罐旁的品酒室",
-          "酒厂参观"
+          "酒罐旁的酒馆",
+          "啤酒厂参观 25 欧元"
         ],
         "tour": {
-          "label": "酒厂参观与品鉴",
-          "schedule": "周五 17:00（12 月–3 月，每周）",
-          "hint": "请于周三 14:00 前报名，最少 3 人成团。可通过 info@lapinpanimo.fi 或 +358 45 133 4410 预订。",
-          "directLabel": "在 lapinpanimo.fi 预订"
+          "label": "啤酒厂参观和品酒，25 欧元",
+          "schedule": "周二和周五 17:00 和 18:30",
+          "hint": "请在啤酒厂的网上商店购票。",
+          "directLabel": "在啤酒厂网站预订"
         }
       },
       "Public House Sohva": {
@@ -953,7 +953,7 @@
     },
     "intro": [
       "每年秋天，冰雕艺术家与施工队伍便会进驻芬兰拉普兰的雪村。他们从冻结的湖面上切下冰块、把数吨雪压入模具，徒手雕出吧台、椅子、拱门与人像。到了十二月，成果就准备就绪：一座座在 -5°C 中完整运作的酒吧，从墙体、吧台到酒杯，所有表面都由冰雕成。",
-      "每一年都换上全新的主题。雕塑从不重复。今年所见的一切，明年都不会再有。这种短暂正是它的意义。冰吧从定义上就是临时的，正因如此，才值得在它消失之前亲眼一看。"
+      "每年冬天的冰雕都不一样。到了春天，冰吧就会融化。如果想在其他时间去冰吧，可以去凯米，那里有一家全年开放的室内冰吧。"
     ],
     "iceBarKicker": "冰吧",
     "bookKicker": "预订参观",
@@ -985,7 +985,7 @@
         },
         {
           "title": "季节",
-          "body": "大致从十二月运营到四月，具体取决于气温。有些年份会更长。夏天没有冰吧。"
+          "body": "Arctic SnowHotel 的冰吧 12 月 15 日至 3 月 31 日开放，SnowVillage 2026 年 12 月 25 日至 2027 年 4 月 4 日开放。凯米有一家全年开放的室内冰吧。"
         }
       ]
     },
@@ -1250,7 +1250,7 @@
       {
         "name": "Lapland Brewery",
         "location": "罗瓦涅米",
-        "description": "罗瓦涅米本地的酒厂，位于Teollisuustie工业区而不是市中心。啤酒在厂内酿造，就在酒罐旁的品酒室里供应。酒厂称自己是芬兰最北的酒厂。周五的参观全冬开放，需要提前预约。"
+        "description": "罗瓦涅米本地的啤酒厂，位于 Teollisuustie。酒馆就在酒罐旁，周二至周六营业。参观在周二和周五的 17:00 和 18:30，票价 25 欧元。"
       }
     ],
     "realBeers": {
@@ -1404,9 +1404,9 @@
     "sauna": {
       "title": "桑拿与 Sisu，完整图景",
       "body": [
-        "芬兰的饮酒文化无法与桑拿割裂。标准的芬兰星期六遵循精确顺序：工作、桑拿、啤酒。啤酒要么在桑拿中，要么紧接其后被喝下，此时体温尚高，冰啤酒带来的几乎是一种生理上的快感。这一组合在文化中深植到大多数芬兰夏日小屋都有专属的桑拿，啤酒仪式，通常从下午 4 点左右开始，一直持续到有人在船上睡着为止。",
-        "在拉普兰，桑拿更为核心。在 -30°C 里度过一天后，桑拿不是奢侈品，而是补水、恢复与社交合一。许多拉普兰酒店与小屋都有私人桑拿。桑拿、跳入湖中或雪中的冷浸，再加一支冰啤酒，按芬兰人的说法，胜过世界上任何水疗。他们大概是对的。",
-        "Sisu，这种独属于芬兰的概念，意指逆境中的坚毅与从容，也适用于饮酒。一个喝了七小时仍然能赶到周一上班的芬兰人，不会被认为不负责任。他被认为有 sisu。"
+        "很多芬兰人桑拿后会喝一杯啤酒或汽水。先喝水，因为蒸桑拿会出很多汗。",
+        "如果打算下湖或下冰洞，请把酒留到之后再喝。绝对不要独自下水。",
+        "Sisu 的意思是坚韧。在桑拿房里不需要证明它。觉得太热就出来。"
       ]
     },
     "cta": {
@@ -1532,9 +1532,9 @@
       "tagline": "拉普兰唯一可以步行挑选酒吧的城市。",
       "intro": "罗瓦涅米的酒吧集中在 Rovakatu、Koskikatu、Korkalonkatu 和 Maakuntakatu 之间的一小片街区，所以在这里过夜生活靠走路，不用打车。Rovakatu 的 Café & Bar 21 是全城都会提到的鸡尾酒吧，Korkalonkatu 的 Uitto Pub 是老字号，Valtakatu 的 Kauppayhtiö 把啤酒和现场音乐放在一起，Maakuntakatu 的 Roy Club 则在其他店打烊后接着营业。值得离开市中心的有两家：Lapland Brewery 在 Teollisuustie 的酒罐旁打自酿啤酒，Sinettä 的 Arctic SnowHotel 冰吧距市区约 30 分钟，每年 12 月用冰重新建造。",
       "know": [
-        "大多数酒吧都在市中心，彼此相距几百米；Lapland Brewery、Pub Sarvi 和冰吧在市中心之外，需要开车或打车。",
-        "Arctic SnowHotel 的冰吧从 12 月中旬到 3 月底每天 11–22 点营业，非住店客人需要购买 SnowHotel 门票。",
-        "Lapland Brewery 冬季每周五 17:00 举办酒厂参观与品鉴；周三前报名，最少三人。"
+        "去 Lapland Brewery、Pub Sarvi 和冰吧需要坐出租车或开车。",
+        "冰吧 12 月 15 日至 3 月 31 日开放，时间为 11:00–22:00。需要购买冰雪酒店的门票，票价 35 欧元。",
+        "啤酒厂参观在周二和周五的 17:00 和 18:30，票价 25 欧元。"
       ]
     },
     "levi": {
@@ -1546,9 +1546,9 @@
       "tagline": "芬兰的滑雪后派对之都。缆车 16:00 停运，酒吧随即坐满。",
       "intro": "莱维的酒吧挤在正面雪道脚下的村子里，村子的正式名称是 Sirkka，所以邮政地址写的是 Sirkka 或 Kittilä。Hissitie 的 Hullu Poro Areena 是大场子：两层楼、十个吧台，演出之夜最多容纳 1,700 人。Keskuskuja 的 Bar Ihku 和 Hiihtäjänkuja 的 Pub Hölmölä 负责深夜时段，Public House Sohva 和 Pub Old Mates 是啤酒配足球，Myllyjoentie 的 Bar Alakerta 每周日有开放舞台即兴演出。Restaurant Tuikku 是例外：它位于山顶，滑雪季里承办下午的滑雪后派对。",
       "know": [
-        "除 Tuikku 外，其余都在村内步行可达；上山顶可乘缆车、滑雪或走山顶公路。",
-        "Hullu Poro Areena 的演出之夜需要门票，通常在 25–30 欧元左右；普通酒馆之夜免费入场。",
-        "V’inkkari 和滑雪后派对场所只在滑雪季全时段营业，冬季以外请先确认营业情况，再围绕它安排夜晚。"
+        "Tuikku 在山丘顶上。其他几家步行可到。",
+        "在 Hullu Poro Areena 看演出需要买票。请提前查看票价。",
+        "滑雪季以外，很多酒吧不营业。出发前请先确认。"
       ]
     },
     "yllas": {
@@ -1560,9 +1560,9 @@
       "tagline": "两个酒吧村庄 Äkäslompolo 和 Ylläsjärvi，两侧都有雪道酒吧：地址决定哪一份名单属于你。",
       "intro": "Ylläs 有两个酒吧村庄，地址会告诉你自己在哪一侧。在 Äkäslompolo，Tunturintie 16 的 Selvä Pyy 是本地人和滑雪者常去的酒馆；Jakolantie 上的 Joiku Pub 有村里最大的阳光露台和一块卡拉 OK 场地；Sivulantie 上的 Los Lompolos 则是村中心的小型鸡尾酒吧。Äkäsentie 10 一个地址下有三家：Ravintola Pirtukirkko、紧挨着它的 Takka 酒吧，以及楼下的 Pirtukellari Night Club。Tunturintie 56 的 Y1 Ski Pub 也在这一侧，靠近 Aurinkokuru 的 Aurinko-Express 缆椅起点。在 Ylläsjärvi，Ski pub Ala-Asema 和 Bistro Hissi 同在 Iso-Ylläksentie 44，紧挨着缆车下站和 Ylläs Express 缆椅，Lapland Hotels Saaga 的 Bistro 则在 42 号。Bar Kaappi 和 Taiga Ylläs 共用 Vaeltajantie 2，就在 Ylläs Ski South 雪道脚下；Miilu Bar & Grill 立在 Ylläsjärvi 湖岸，属于 Miilu Resort。",
       "know": [
-        "酒吧分属两个村庄：邮编 95970 的 Äkäslompolo 和邮编 95980 的 Ylläsjärvi。Miilu Bar & Grill 在 Ylläsjärvi 湖岸的 Rantasaarentie 3-5，它的信息里列出的到达方式有汽车、步行、滑雪、自行车和雪地摩托。",
-        "有两家跟着缆车时刻表走：Aurinko 雪道上的 Aurinkoravintola 在滑雪季按缆车时刻表营业，Bistro Hissi 则在缆车运行时开门。Pirtukellari Night Club 在滑雪季的周五和周六夜里营业，Aurinkokuru 的 Y1 Ski Pub 于 2026 年 11 月开业。",
-        "Lapland Hotels Äkäshotelli 的餐饮服务涵盖 Ravintola Pirtukirkko 和 Takka 酒吧，2026 年 9 月 27 日至 11 月 20 日停业。Lapland Hotels Saaga 自家页面说法不一：Bistro 的营业时间标到 9 月 26 日，季节通知却写着餐厅从 9 月 24 日休到 11 月 14 日。Äkäslompolo 的 Cafe & Bar Routa 全年营业，但 17 点就关门，所以它是白天的一站，而不是晚上的去处。"
+        "看地址就知道酒吧在哪个村。邮编 95970 是阿卡斯隆波洛，95980 是于拉斯耶尔维。",
+        "Aurinkoravintola 和 Bistro Hissi 只在缆车运行时营业。",
+        "酒店的酒吧在深秋和春季可能不营业。Cafe & Bar Routa 17:00 关门。"
       ]
     },
     "saariselka": {
@@ -1574,9 +1574,9 @@
       "tagline": "喝酒的地方大多集中在几条村中街道上，另有一家在 Kaunispää 山顶，一家在雪道旁。",
       "intro": "Saariselkä 的酒吧大多集中在几条村中街道上。Revontulentie 上的 Gastropub Giitu 每天供应精酿啤酒到 02 点，厨房开到 22 点。Saariseläntie 上的 Teerenpesä 在同一个原木屋顶下有三家场所：一家拉普兰餐厅、一家有飞镖和台球的运动酒吧，以及一家举办双人舞会和迪斯科的夜店。沿同一条街往前走，10 号的 Local Pub Panimo 有自己的男宾和女宾桑拿，13 号的 Lobby Bar Takka 是 Lapland Hotels Riekonlinna 的壁炉酒吧。Kiveliöntie 上的 Kaunis Jorma 每周四 19:00 有卡拉 OK 和免费宾果，Raitopolku 上的 Kieppi Kitchen & Bar 的吧台角比厨房早开几个小时，Lutontie 上 Santa’s Hotel Tunturi 的餐厅楼里则是 Restaurant Pirtti 和舞会餐厅 Siula。还有两家在 Kaunispää 山上：Star Arctic Hotel 的 Restaurant Kaunis，以及会变身为 Northern Lights Lounge 的山顶餐厅。",
       "know": [
-        "这些场所分布在五条村中街道上：Saariseläntie、Revontulentie、Kiveliöntie、Raitopolku 和 Lutontie。Teerenpesä、Local Pub Panimo、Kaunis Jorma、Kieppi 以及 Bistro & Café Kuukkeli 都称自己位于 Saariselkä 中心。Mettäbaari 是例外：它在往 Laanila 方向 2 公里处，从雪道上就能直接走进去。",
-        "Northern Lights Lounge 在极夜季的每周三和周六晚上于 Kaunispää 山顶餐厅举办，门票包含入场、一杯热饮、小食和一位主持人。从 Saariselkä 出发的往返接送可以另行加进票里。",
-        "有几家没有公布每日营业时间：Santa’s Hotel Tunturi 的 Restaurant Pirtti 只在旺季开门，Star Arctic Hotel 的 Restaurant Kaunis 从 2026 年 4 月 20 日休到 10 月 29 日。Kakslauttanen 的两家酒吧 Igloo Bar 和 Piano Bar 在村外的 Kiilopääntie 上。"
+        "Mettäbaari 离村子两公里。可以步行或滑雪前往。",
+        "冬季的周三和周六晚上，可以在 Kaunispää 山顶看极光。需要买票。",
+        "Kakslauttanen 的 Igloo Bar 在村外。请预订用车，并提前问清能否进入。"
       ]
     },
     "ruka": {
@@ -1588,9 +1588,9 @@
       "tagline": "其中六家都在同一条街 Rukankyläntie 上，还有一家根本没有路能开到门口。",
       "intro": "Ruka 的酒吧街是 Kuusamo 的 Rukankyläntie，六家场所用的都是这条街的地址。6 号的 Restaurant Colorado 在步行中心区，有台球和阳光露台；11 号的 Hanki Baari 供应本地啤酒，整个冬天都安排现场艺人和 DJ；13 号的 Ravintola Zone 自称一年办 100 多个现场之夜，烧烤厨房开到 04 点；15 号的 Scandic Rukahovi 里有两个厅：Lobby Bar，以及卡拉 OK 酒吧兼夜店 Bar Ihku。17 号是 Rinneravintola Piste，就在前坡脚下。Vuosseli 是 Ruka 另一个有名字的片区，有三家把自己定位在那里：Ahon Jussintie 上的 Ski Booster、Bistrotie 上的 CAMP Kitchen & Bar 和 Jussinkuja 上的 Rukan Olkkari。还有四家两边都不属：距村中心 650 米、在 Talvijärvi 湖畔的 Rukatonttu；Pessari 雪道下方、没有道路通达的露台 Monomesta；Salongintie 上的 Rukan Salonki Ice Bar；以及 Rukatunturintie 上的 Rukan keilahalli。",
       "know": [
-        "Monomesta 没有道路可达：要凭有效缆车票滑雪抵达 Pessari 雪道脚下的这处露台，白天的演出免费，供酒区限 18 岁以上。Rukan Salonki Ice Bar 在 Salongintie 湖边的木屋区，不在村里。",
-        "有些夜晚要买票。Bar Ihku 的门票 8 欧元起，艺人之夜 10–25 欧元；Hanki Baari 的演出通常 10–15 欧元；Restaurant Colorado 的现场音乐则免费入场。",
-        "Ski Booster 和 Rukan keilahalli 周一、周二都不营业，保龄球馆周日也休息；Rukatonttu 周二至周六 17–21 点供餐。CAMP Kitchen & Bar 因厨房改造从 2026 年 10 月 19 日休到 11 月 17 日，11 月 19 日起恢复每天 11–21 点营业。"
+        "没有公路通往 Monomesta。您需要缆车票，回来时还得滑雪下山，所以请少喝酒。",
+        "有些演出需要买票。票价请看酒吧网站。",
+        "Ski Booster 和保龄球馆周一和周二不营业。"
       ]
     },
     "luosto": {
@@ -1602,9 +1602,9 @@
       "tagline": "村里只有一家夜店，现场舞会乐队则在距 Lapland Hotels Luostotunturi 约 300 米的原木餐厅里演奏。",
       "intro": "Luosto 有七个地方供应酒水。Luostontie 1 的 Lapland Hotels Luostotunturi 里有两家：酒店称为村里唯一夜店的 Nightclub Karhu，以及紧挨 Bistro 餐厅、允许带狗进入的 Rumpu Bar。可坐 220 人的原木餐厅 Keloravintola 距同一家酒店约 300 米，在有现场乐队的售票舞会之夜对公众开放。Luostontie 4 的 Restaurant Punakettu 在购物中心里，自称既是餐厅也是酒馆，设有本地精酿啤酒区，酒单上有 Teerenpeli 威士忌。Luppokeino 1 的 Restaurant Aurora 属于 Santa's Hotel Aurora，步行即可到村中心，酒店把大堂吧列在自己的餐饮服务里。Hartsutie 1 的 Restaurant Vaisko 欢迎只进来喝一杯的客人。Aarnikota 自成一处：它是 Aarniluosto 的 Kerotie 10 上的一座拉普兰式小屋，距中心约 1.5 公里，步行、滑雪、穿雪鞋或开车都能到。",
       "know": [
-        "Vaisko 在两季之间停业，2026–2027 季于 11 月 26 日开门。Aarnikota 公布的是带日期的时段，而不是固定时刻表；当前这一段是 ruska 秋色季的周三至周日 11–16 点，到 2026 年 9 月 27 日为止。",
-        "Karhu 的卡拉 OK 免费且限 18 岁以上，那里的现场乐队之夜 10 欧元，Keloravintola 面向公众的舞会之夜票价 15–20 欧元。3 欧元的存衣费不含在票价里。",
-        "七家都没有公布固定的每周营业时间：Karhu 跟着酒店的活动日历走，Keloravintola 除主题之夜和售票舞会外只接受预订，Punakettu、Rumpu Bar 和 Aarnikota 以带日期的时段公布，Restaurant Aurora 干脆不写时间。在把一整晚的安排押在其中某一家身上之前，先确认。"
+        "有些店秋季和春季不营业。出发前请先打电话。",
+        "Karhu 的卡拉 OK 免费。乐队演出和舞会需要买票。",
+        "营业时间会变，请向酒店打听今天哪里开门。"
       ]
     },
     "pyha": {
@@ -1616,9 +1616,9 @@
       "tagline": "一个雪场周边六家酒吧，其中葡萄酒吧在山顶上。",
       "intro": "Pyhä 的六家酒吧都在 Pyhätunturi。其中两家挨着酒店：Mesta 是雪道中间、紧邻 Hotel Kultakero 的酒吧和露台；Kultakeronkatu 21 的 CAMP Kitchen & Bar PYHÄ 在 Hotel Pyhätunturi 旁边，全景窗对着群山。同一条街 4 号的 Sport Bar Pyhä 在 Pyhä 购物中心里，有台球桌、卡拉 OK 和 Viaplay 体育频道。Restaurant Huttuhippu 在 Ukonhattu 1，就在家庭雪道旁，它的 Huttu-Pub 被认为拥有雪场里最多的啤酒选择。Hanki Baari Pyhä 在 Pohjoisrinteentie 1，位于北坡脚下，休业到 2026 年 12 月。第六家根本不在街面上：Pyhä Dreams Wine Bar 在 Pyhätunturi 山顶的一间小屋里，坐观景缆车上去。",
       "know": [
-        "北坡脚下的 Hanki Baari Pyhä 目前休业，2026 年 12 月重新开门。营业时，21:00 之后限 18 岁以上，除非有家长同行；活动之夜则整晚限 18 岁以上。",
-        "每日营业时间：Restaurant Huttuhippu 13–22 点，CAMP Kitchen & Bar PYHÄ 16–21 点，Sport Bar Pyhä 17–24 点，后者称自己全年营业。另外三家 Mesta、Hanki Baari Pyhä 和 Pyhä Dreams Wine Bar 没有公布固定时间，需要直接向店家确认。",
-        "Pyhä Dreams Wine Bar 在山顶，要坐观景缆车上去，夏季开一段、冬季再开一段，具体日期请向店家确认。它的导览品鉴最多八人，约两小时，不含缆车票，需要提前预订。"
+        "在 Hanki Baari，21:00 之后须年满 18 岁，有父母陪同的除外。演出一律须年满 18 岁。",
+        "Huttuhippu 13–22 点营业，CAMP 16–21 点，Sport Bar 17–24 点。其他店的时间不固定。",
+        "品酒活动请提前预订。缆车票需要另外购买。"
       ]
     },
     "iso-syote": {
@@ -1630,9 +1630,9 @@
       "tagline": "这里没有酒吧街：每一家都挂在酒店、雪道或杂货店上，五家里有两家在山顶。",
       "intro": "Iso-Syöte 的喝酒去处都挂在它的酒店、雪道和一家杂货店上，邮寄地址写的是 Syöte 或 Pudasjärvi。五家里有两家在前坡脚下的 Romekievarintie 上：1 号的 TunturiPUB 与 Tunturi Market 杂货店共用店面，角落里备着桌游；4 号的 Bistoria 是附属于 KIDE Hotel 的餐厅，杯卖葡萄酒 8.80 欧元起。TunturiPUB 距酒店只有几十米，所以这两家走几步就到。Pärjä Ski Bistro 在后坡那边的 Takarinteentie 4，紧挨缆车，露台正好晒得到春天的傍晚太阳。Ravintola Hilltop 更高：在山顶 Hilltop Hotel 顶层，200 个座位，同一个厅在 10:30 到 18:00 之间以 Cafe Hilltop 的身份营业。Restaurant Kotva 在另一座山上，在 Pikku-Syöte 山顶的 Syötekeskuksentie 126，三道菜 59 欧元。",
       "know": [
-        "五家里有一家看季节。Restaurant Kotva 只在周五和周六供应晚餐，据它自己宣布是在秋天的 ruska 季，而它页面上的日期对不上，出发前要先确认；Ravintola Hilltop 变的则是菜单而不是场所本身：它自己的网站提醒，冬季之外单点菜单可能有限，还可能要看是否提前预订。",
-        "TunturiPUB 周一和周二不营业，周三至周六厨房 21:30 就停，尽管吧台本身平日开到午夜，周五和周六开到 03:00。Pärjä Ski Bistro 只在 Facebook 上公布营业时间，网站上没有。",
-        "只有 TunturiPUB 和 Bistoria 算邻居：两家都在 KIDE Hotel 旁的 Romekievarintie 上，相距几十米。Ravintola Hilltop 在 Isosyötteentie 上的 Iso-Syöte 山顶，Restaurant Kotva 在 Pikku-Syöte 山顶，去这两家各自都是一趟上山的行程，而不是从雪道脚下走过去。"
+        "Kotva 一年中只有部分时间营业。请预订座位，并提前确认日期。",
+        "TunturiPUB 周一和周二不营业。Pärjä 在 Facebook 上公布营业时间。",
+        "去 Hilltop 和 Kotva 需要开车或坐出租车。"
       ]
     },
     "salla": {
@@ -1644,9 +1644,9 @@
       "tagline": "这里四家酒吧中有三家做卡拉 OK，而这三家里只有一家在山上。",
       "intro": "Salla 分成两边。两家在山上：Papana Pupi 是 Sallatunturin Tuvat 的自营酒馆，地址在 Sallatunturi 的 Hangasjärventie 1，与前台和 Restaurant Kiela 同在一栋楼里，墙上挂着芬兰冰球运动员的比赛球衣和球棍。原木餐厅 Keloravintola 在 Revontulentie 9，位于 Salla Ski Resort 前坡脚下，持全酒牌，有向阳露台和雪后小酌。另外两家是 Ravintola Sallan Maja 和 Evakko Pub。Hautajärventie 32 的 Sallan Maja 白天做午餐和单点，深夜则开自家的酒馆 Majan Pubi，有卡拉 OK、桌游，22:00 起限 18 岁以上。Evakko Pub 是 Vallovaara 村 Vallovaarantie 209 上 Kairalan Kievari 的酒馆，设在一栋旧小学校舍中，游戏室里有飞镖和台球。",
       "know": [
-        "Ravintola Sallan Maja 自己的页面说法不一：芬兰语首页写周一至周四 11–18 点、周五 11–18 点和 22–04 点、周六 12–18 点和 22–02 点，英文页面却说酒馆周五至周六 21–04 点营业。周日根本不在时间表里，而周一至周四的午餐自助 11–14 点供应，13.50 欧元，含沙拉自助和咖啡。",
-        "Evakko Pub 在 Vallovaara 村的 Vallovaarantie 209。它那个周五至周六 22–02 点的时间来自一个内容看上去停留在 2018 年的页面，Visit Salla 只说酒馆在周末视需要开到凌晨，所以出发前先确认；有现场音乐的夜晚开到 03 点。",
-        "Keloravintola 标的是每天 13–20 点，全年营业；Papana Pupi 挂在 Sallatunturin Tuvat 的招牌下，08:00–22:00，冬天有演出的夜晚会更晚，但没有公布打烊时间。搜索 Keloravintola 还会搜到 Lapland Hotels Luostotunturi 的另一家同名餐厅；Salla 这家在 Revontulentie 9。"
+        "Sallan Maja 的酒馆周五和周六营业。各页面写的时间不一样，请打电话确认。",
+        "去 Evakko Pub 之前请先打电话。那里不是每天都开。",
+        "卢奥斯托也有一家 Keloravintola。萨拉的那家在 Revontulentie 9 号。"
       ]
     }
   }

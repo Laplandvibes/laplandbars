@@ -44,8 +44,6 @@ const PRODUCTS = products as Record<string, Product>;
  *    sisällysrivin nimet leikataan luvun otsikosta ennen pilkkua.
  */
 const CHAPTERS = [
-  { id: 'koskenkorva', key: 'kossu', product: 'koskenkorva' },
-  { id: 'finlandia', key: 'finlandia', product: 'finlandia' },
   { id: 'lapin-kulta', key: 'lapinKulta', product: 'lapinKulta' },
   { id: 'lonkero', key: 'lonkero', product: 'lonkero' },
   { id: 'kalsarikannit', key: 'kalsarikannit', illustration: BARS.kalsarikannitSofa },
@@ -171,10 +169,6 @@ export default function DrinkingCulture() {
                         </li>
                       ))}
                     </ul>
-                  </Facts>
-                ) : c.key === 'kossu' || c.key === 'finlandia' ? (
-                  <Facts label={noColon(t(`drinkingCulture.${c.key}.factsLabel`))}>
-                    <p className="text-[15px] text-white/75 leading-relaxed">{t(`drinkingCulture.${c.key}.facts`)}</p>
                   </Facts>
                 ) : null
               }

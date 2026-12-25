@@ -70,7 +70,7 @@
       "items": [
         {
           "q": "Qu'est-ce qu'un bar de glace en Laponie ?",
-          "a": "Un bar de glace est entièrement bâti en neige et en blocs de glace de lac : le comptoir, les murs et même les verres sont taillés dans la glace. Il y fait environ −5 °C, c'est pourquoi des adresses comme l'Ice Bar de l'Arctic SnowHotel, près de Rovaniemi, vous prêtent une cape ou une combinaison thermique à l'entrée. Chacun est reconstruit chaque hiver sur un nouveau thème et fond au printemps : il n'existe donc qu'environ de décembre à avril."
+          "a": "Un bar de glace est fait de glace et de neige. Les verres aussi sont en glace. Il fait environ −5 °C à l’intérieur, habillez-vous donc chaudement. La plupart sont reconstruits chaque hiver et ouvrent de décembre au printemps. À Kemi, un bar de glace en intérieur est ouvert toute l’année."
         },
         {
           "q": "Où trouver les meilleurs bars d'après-ski à Levi et Ylläs ?",
@@ -78,7 +78,7 @@
         },
         {
           "q": "Peut-on boire de l'alcool en plein air en Finlande ?",
-          "a": "Globalement oui, avec une nuance. La loi finlandaise sur l'ordre public interdit de boire dans les lieux publics, mais elle exempte explicitement les parcs et espaces publics comparables, tant que vous ne gênez personne. Les communes peuvent encore interdire certains endroits, comme les places ou les aires de jeux, et l’ivresse accompagnée de troubles est une infraction. L’âge légal est de 18 ans pour la bière, le vin et le cidre, et de 20 ans pour les spiritueux."
+          "a": "Il est interdit de boire dans la rue en ville ou dans un village. Dans un parc, c’est permis si vous ne dérangez personne. Dans les bars, l’âge minimum est de 18 ans. Chez Alko, il faut avoir 20 ans pour acheter des spiritueux."
         },
         {
           "q": "Quels sont les horaires habituels des bars en Laponie ?",
@@ -274,18 +274,18 @@
         ]
       },
       "Lapland Brewery": {
-        "type": "Taproom de brasserie",
-        "description": "La brasserie de Rovaniemi, sur Teollisuustie, à quelques minutes en voiture du centre plutôt qu'en ville. Les bières sont brassées sur place et servies au taproom, à côté des cuves. La brasserie se présente comme la plus septentrionale de Finlande. La visite-dégustation du vendredi se réserve à l'avance.",
+        "type": "Brasserie et pub",
+        "description": "La brasserie de Rovaniemi se trouve sur Teollisuustie, à un court trajet en voiture du centre. Vous pouvez boire la bière au pub, à côté des cuves. Les visites ouvertes ont lieu le mardi et le vendredi à 17 h et 18 h 30. Elles coûtent 25 €, dégustation comprise.",
         "highlights": [
-          "Bières maison",
-          "Taproom près des cuves",
-          "Visites de la brasserie"
+          "Ses propres bières",
+          "Un pub à côté des cuves",
+          "Visite de la brasserie 25 €"
         ],
         "tour": {
-          "label": "Visite de la brasserie & dégustation",
-          "schedule": "Le vendredi à 17 h (déc.–mars, chaque semaine)",
-          "hint": "Inscription avant mer. 14 h, minimum 3 personnes. Réservation via info@lapinpanimo.fi ou +358 45 133 4410.",
-          "directLabel": "Réserver sur lapinpanimo.fi"
+          "label": "Visite de la brasserie et dégustation, 25 €",
+          "schedule": "Le mardi et le vendredi à 17 h et 18 h 30",
+          "hint": "Achetez le billet dans la boutique en ligne de la brasserie.",
+          "directLabel": "Réserver sur le site de la brasserie"
         }
       },
       "Public House Sohva": {
@@ -953,7 +953,7 @@
     },
     "intro": [
       "Chaque automne, des équipes de sculpteurs sur glace et d'ouvriers s'installent dans les villages de neige de Laponie finlandaise. Ils découpent des blocs de glace dans les lacs gelés, tassent des tonnes de neige dans des moules et sculptent à la main bars, fauteuils, arches et statues. En décembre, le résultat est prêt : des bars pleinement fonctionnels exploités à -5 °C, où chaque surface, murs, comptoir, verres, est en glace.",
-      "Chaque année apporte son nouveau thème. Les sculptures ne sont jamais les mêmes. Ce que vous vivez un hiver n'existera plus le suivant. Cette impermanence est précisément le sujet. Un bar de glace est, par définition, temporaire, c'est ce qui vaut le déplacement avant qu'il ne disparaisse."
+      "Les sculptures changent chaque hiver. Au printemps, le bar fond. Pour visiter un bar de glace à un autre moment, allez à Kemi, où il y en a un en intérieur toute l’année."
     ],
     "iceBarKicker": "Bar de glace",
     "bookKicker": "Réserver la visite",
@@ -985,7 +985,7 @@
         },
         {
           "title": "Saison",
-          "body": "Ouvert de décembre à avril environ, selon les températures. Certaines années plus longtemps. Les bars de glace n'existent pas en été."
+          "body": "Le bar de glace de l’Arctic SnowHotel est ouvert du 15 décembre au 31 mars et SnowVillage du 25 décembre 2026 au 4 avril 2027. À Kemi, un bar de glace en intérieur est ouvert toute l’année."
         }
       ]
     },
@@ -1250,7 +1250,7 @@
       {
         "name": "Lapland Brewery",
         "location": "Rovaniemi",
-        "description": "La brasserie de Rovaniemi, installée dans la zone industrielle de Teollisuustie et non au centre-ville. Les bières sont brassées sur place et servies au taproom, juste à côté des cuves. La brasserie se présente comme la plus septentrionale de Finlande. Les visites du vendredi ont lieu tout l’hiver et se réservent à l’avance."
+        "description": "La brasserie de Rovaniemi, sur Teollisuustie. Le pub est à côté des cuves et ouvre du mardi au samedi. Les visites ont lieu le mardi et le vendredi à 17 h et 18 h 30 et coûtent 25 €."
       }
     ],
     "realBeers": {
@@ -1404,9 +1404,9 @@
     "sauna": {
       "title": "Sauna & sisu, l'image complète",
       "body": [
-        "La culture finlandaise de la boisson est indissociable du sauna. Le samedi finlandais standard suit un ordre précis : travail, sauna, bière. La bière se boit dans le sauna ou juste après, quand la température du corps est encore élevée et que la bière froide produit un effet presque physiologique. Cette combinaison est si ancrée que la plupart des chalets d'été finlandais ont un rituel sauna-bière dédié, qui commence aux alentours de 16 h et se poursuit jusqu'à ce que quelqu'un s'endorme dans la barque.",
-        "En Laponie, le sauna est encore plus central. Après une journée à -30 °C, ce n'est pas un luxe, c'est de la réhydratation, de la récupération et de la sociabilité combinées. De nombreux hôtels et chalets de Laponie disposent d'un sauna privatif. La combinaison sauna, plongeon dans le lac ou la neige et bière froide vaut, selon les Finlandais, n'importe quel soin de spa au monde. Ils ont sans doute raison.",
-        "Sisu, concept finlandais unique de détermination stoïque, de résilience face à l'adversité, s'applique aussi à la boisson. Un Finlandais qui boit depuis sept heures et arrive quand même au travail le lundi n'est pas considéré comme irresponsable. Il est considéré comme ayant du sisu."
+        "Beaucoup de Finlandais boivent une bière ou une limonade après le sauna. Buvez d’abord de l’eau, car on transpire beaucoup au sauna.",
+        "Si vous comptez vous baigner dans un lac ou un trou dans la glace, gardez l’alcool pour plus tard. N’entrez jamais seul dans l’eau.",
+        "Sisu veut dire persévérance. Vous n’avez pas à la prouver au sauna. Sortez quand il fait trop chaud."
       ]
     },
     "cta": {
@@ -1532,9 +1532,9 @@
       "tagline": "La seule ville de Laponie où l’on choisit son bar à pied.",
       "intro": "Les bars de Rovaniemi tiennent dans un quadrilatère serré entre Rovakatu, Koskikatu, Korkalonkatu et Maakuntakatu : une soirée ici se fait à pied, pas en taxi. Le Café & Bar 21, sur Rovakatu, est le bar à cocktails que toute la ville cite, l’Uitto Pub, sur Korkalonkatu, l’institution d’autrefois, Kauppayhtiö, sur Valtakatu, mêle bière et concerts, et le Roy Club, sur Maakuntakatu, prend le relais quand tout le reste ferme. Deux adresses valent la sortie du centre : Lapland Brewery sert sa propre bière à côté des cuves sur Teollisuustie, et le bar de glace de l’Arctic SnowHotel à Sinettä, à environ 30 minutes, est reconstruit en glace chaque mois de décembre.",
       "know": [
-        "La plupart des bars sont dans le centre, à quelques centaines de mètres les uns des autres ; Lapland Brewery, le Pub Sarvi et le bar de glace sont en dehors et demandent une voiture ou un taxi.",
-        "Le bar de glace de l’Arctic SnowHotel est ouvert tous les jours de 11 h à 22 h de la mi-décembre à la fin mars et exige un billet d’entrée au SnowHotel, sauf si vous y dormez.",
-        "Lapland Brewery propose en hiver une visite de la brasserie avec dégustation le vendredi à 17 h ; inscription avant le mercredi, minimum trois personnes."
+        "Pour aller à la Lapland Brewery, au Pub Sarvi et au bar de glace, il faut un taxi ou une voiture.",
+        "Le bar de glace est ouvert du 15 décembre au 31 mars, de 11 h à 22 h. Il faut un billet pour l’hôtel de neige, qui coûte 35 €.",
+        "Les visites de la brasserie ont lieu le mardi et le vendredi à 17 h et 18 h 30. Elles coûtent 25 €."
       ]
     },
     "levi": {
@@ -1546,9 +1546,9 @@
       "tagline": "La capitale finlandaise de l’après-ski. Les remontées s’arrêtent à 16 h 00 et les bars se remplissent aussitôt.",
       "intro": "Les bars de Levi se serrent dans le village au pied de la piste principale, officiellement appelé Sirkka, d’où les adresses postales qui indiquent Sirkka ou Kittilä. La Hullu Poro Areena, sur Hissitie, est la grande salle : deux étages, dix bars et jusqu’à 1 700 personnes les soirs de concert. Le Bar Ihku, sur Keskuskuja, et le Pub Hölmölä, sur Hiihtäjänkuja, assurent la fin de nuit, Public House Sohva et Pub Old Mates font bière et football, et le Bar Alakerta, sur Myllyjoentie, organise des jams à scène ouverte le dimanche. Le Restaurant Tuikku est l’exception : perché au sommet, il accueille l’après-ski de l’après-midi pendant la saison de ski.",
       "know": [
-        "Tout, sauf Tuikku, est accessible à pied dans le village ; le sommet se rejoint en télécabine, à ski ou par la route du sommet.",
-        "Les soirs de concert à la Hullu Poro Areena sont payants, en général autour de 25–30 euros ; les soirées pub ordinaires sont en entrée libre.",
-        "V’inkkari et les adresses d’après-ski n’ouvrent à plein régime qu’en saison de ski : hors hiver, vérifiez l’établissement avant d’organiser la soirée autour."
+        "Tuikku est en haut du fjäll. Les autres sont accessibles à pied.",
+        "Il faut un billet pour les concerts à la Hullu Poro Areena. Vérifiez le prix à l’avance.",
+        "Hors saison de ski, beaucoup de bars sont fermés. Vérifiez avant de partir."
       ]
     },
     "yllas": {
@@ -1560,9 +1560,9 @@
       "tagline": "Deux villages de bars, Äkäslompolo et Ylläsjärvi, avec des pubs de piste de chaque côté : l’adresse vous dit quelle liste est la vôtre.",
       "intro": "Ylläs compte deux villages de bars, et l’adresse indique de quel côté vous êtes. À Äkäslompolo, le Selvä Pyy, au Tunturintie 16, est le pub des habitants et des skieurs, le Joiku Pub, sur Jakolantie, possède la plus grande terrasse ensoleillée du village et une salle de karaoké, et Los Lompolos, sur Sivulantie, est le petit bar à cocktails du centre. Trois établissements partagent une même adresse, Äkäsentie 10 : le Ravintola Pirtukirkko, le bar Takka juste à côté et le Pirtukellari Night Club au sous-sol. Le Y1 Ski Pub, au Tunturintie 56, se trouve du même côté, près du départ du télésiège Aurinko-Express à Aurinkokuru. À Ylläsjärvi, le Ski pub Ala-Asema et le Bistro Hissi occupent tous deux l’Iso-Ylläksentie 44, à côté de la gare inférieure de la télécabine et du télésiège Ylläs Express, le Bistro du Lapland Hotels Saaga étant au numéro 42. Le Bar Kaappi et le Taiga Ylläs partagent le Vaeltajantie 2, au pied de la piste Ylläs Ski South, et le Miilu Bar & Grill se dresse au bord du lac Ylläsjärvi, au sein du Miilu Resort.",
       "know": [
-        "Les bars se répartissent entre deux villages : Äkäslompolo, code postal 95970, et Ylläsjärvi, code postal 95980. Le Miilu Bar & Grill est à l’écart, au bord du lac Ylläsjärvi, au Rantasaarentie 3-5, et sa fiche cite la voiture, la marche, les skis, le vélo et la motoneige comme moyens d’y accéder.",
-        "Deux adresses vivent à l’heure des remontées : l’Aurinkoravintola, sur la piste Aurinko, ouvre pendant la saison de ski selon les horaires des remontées, et le Bistro Hissi ouvre quand les remontées tournent. Le Pirtukellari Night Club ouvre en saison de ski les vendredis et samedis soir, et le Y1 Ski Pub, à Aurinkokuru, ouvre en novembre 2026.",
-        "Les services de restauration du Lapland Hotels Äkäshotelli, qui couvrent le Ravintola Pirtukirkko et le bar Takka, sont fermés du 27 septembre au 20 novembre 2026. Au Lapland Hotels Saaga, les pages de l’hôtel se contredisent : les horaires du Bistro sont affichés jusqu’au 26 septembre, tandis que l’avis saisonnier annonce les restaurants fermés du 24 septembre au 14 novembre. Le Cafe & Bar Routa, à Äkäslompolo, est ouvert toute l’année mais ferme à 17 h : c’est une halte de journée plutôt qu’une adresse du soir."
+        "L’adresse indique dans quel village se trouve le bar. Le code postal 95970 correspond à Äkäslompolo et 95980 à Ylläsjärvi.",
+        "Aurinkoravintola et Bistro Hissi n’ouvrent que lorsque les remontées fonctionnent.",
+        "Les bars d’hôtel peuvent être fermés à la fin de l’automne et au printemps. Cafe & Bar Routa ferme à 17 h."
       ]
     },
     "saariselka": {
@@ -1574,9 +1574,9 @@
       "tagline": "L’essentiel se boit dans une poignée de rues du village, avec un bar au sommet du Kaunispää et un autre au bord de la piste de ski.",
       "intro": "Saariselkä garde la plupart de ses bars dans quelques rues du village. Le Gastropub Giitu, sur Revontulentie, sert de la bière artisanale tous les jours jusqu’à 2 h, la cuisine tenant jusqu’à 22 h. Le Teerenpesä, sur Saariseläntie, réunit trois lieux sous un même toit de rondins : un restaurant typique de Laponie, un pub sportif avec fléchettes et billard, et une boîte de nuit où se succèdent bals en couple et piste disco. Plus loin dans la même rue, le Local Pub Panimo, au numéro 10, dispose de ses propres saunas hommes et femmes, et le Lobby Bar Takka, au numéro 13, est le bar à cheminée du Lapland Hotels Riekonlinna. Le Kaunis Jorma, sur Kiveliöntie, propose karaoké et bingo gratuit le jeudi à 19 h 00, le Kieppi Kitchen & Bar, sur Raitopolku, ouvre son coin bar plusieurs heures avant la cuisine, et le Restaurant Pirtti et le restaurant dansant Siula partagent le bâtiment de restauration du Santa’s Hotel Tunturi, sur Lutontie. Deux autres se tiennent en haut du Kaunispää : le Restaurant Kaunis, au Star Arctic Hotel, et le restaurant du sommet qui devient le Northern Lights Lounge.",
       "know": [
-        "Les établissements se répartissent sur cinq rues du village : Saariseläntie, Revontulentie, Kiveliöntie, Raitopolku et Lutontie. Le Teerenpesä, le Local Pub Panimo, le Kaunis Jorma, le Kieppi et le Bistro & Café Kuukkeli se décrivent tous comme étant au centre de Saariselkä. Le Mettäbaari fait exception : il est à 2 km en direction de Laanila et l’on y entre directement depuis la piste de ski.",
-        "Le Northern Lights Lounge se tient au restaurant du sommet du Kaunispää les mercredis et samedis soir pendant la saison sombre, sur un billet qui comprend l’entrée, une boisson chaude, des collations et un hôte. Les transferts aller-retour depuis Saariselkä peuvent être ajoutés au billet.",
-        "Plusieurs adresses ne publient aucun horaire quotidien : le Restaurant Pirtti, au Santa’s Hotel Tunturi, n’ouvre qu’en haute saison, et le Restaurant Kaunis, au Star Arctic Hotel, est fermé du 20 avril au 29 octobre 2026. Les deux bars de Kakslauttanen, l’Igloo Bar et le Piano Bar, se trouvent hors du village, sur Kiilopääntie."
+        "Mettäbaari est à deux kilomètres du village. Vous pouvez y aller à pied ou à skis.",
+        "En hiver, vous pouvez observer les aurores boréales au sommet du Kaunispää le mercredi et le samedi soir. Il faut un billet.",
+        "L’Igloo Bar de Kakslauttanen est en dehors du village. Réservez un trajet et demandez à l’avance si vous pouvez entrer."
       ]
     },
     "ruka": {
@@ -1588,9 +1588,9 @@
       "tagline": "Six de ces adresses tiennent dans une seule rue, Rukankyläntie, et une autre n’a aucune route pour y accéder.",
       "intro": "La rue des bars de Ruka, c’est Rukankyläntie, à Kuusamo, et six adresses y sont installées. Le Restaurant Colorado occupe le numéro 6, dans le centre piéton, avec billard et terrasse ensoleillée, le Hanki Baari, au 11, sert des bières locales et programme artistes et DJ tout l’hiver, le Ravintola Zone, au 13, annonce plus de 100 soirées live par an et garde le grill allumé jusqu’à 4 h, et le Scandic Rukahovi, au 15, abrite deux salles : le Lobby Bar et le Bar Ihku, karaoké et boîte de nuit. Le Rinneravintola Piste se dresse au numéro 17, au pied des pistes avant. Vuosseli est l’autre secteur nommé de Ruka, et trois adresses s’y placent : le Ski Booster, sur Ahon Jussintie, le CAMP Kitchen & Bar, sur Bistrotie, et le Rukan Olkkari, sur Jussinkuja. Quatre restent à l’écart des deux : le Rukatonttu, à 650 mètres du centre du village, au bord du lac Talvijärvi ; le Monomesta, une terrasse au bas des pistes de Pessari, sans route pour y accéder ; le Rukan Salonki Ice Bar, sur Salongintie ; et le Rukan keilahalli, sur Rukatunturintie.",
       "know": [
-        "Le Monomesta n’est desservi par aucune route : on rejoint la terrasse, au pied des pistes de Pessari, à skis et avec un forfait valide, les concerts de la journée sont gratuits et l’espace de service est réservé aux plus de 18 ans. Le Rukan Salonki Ice Bar est du côté des chalets au bord du lac, sur Salongintie, et non dans le village.",
-        "Certaines soirées sont payantes. Le Bar Ihku prend une entrée à partir de 8 euros, et de 10 à 25 euros les soirs d’artistes, les concerts du Hanki Baari coûtent en général de 10 à 15 euros, et la musique live au Restaurant Colorado est en accès libre.",
-        "Le Ski Booster et le Rukan keilahalli sont tous deux fermés le lundi et le mardi, et le bowling l’est aussi le dimanche ; le Rukatonttu sert du mardi au samedi de 17 h à 21 h. Le CAMP Kitchen & Bar est fermé du 19 octobre au 17 novembre 2026 pour rénovation de la cuisine et rouvre le 19 novembre, tous les jours de 11 h à 21 h."
+        "Aucune route ne mène à Monomesta. Il faut un forfait et redescendre à skis, buvez donc avec modération.",
+        "Il faut un billet pour certains concerts. Le prix est indiqué sur le site du bar.",
+        "Ski Booster et le bowling sont fermés le lundi et le mardi."
       ]
     },
     "luosto": {
@@ -1602,9 +1602,9 @@
       "tagline": "Le village n’a qu’une boîte de nuit, et les orchestres de bal jouent dans un restaurant en rondins situé à environ 300 mètres du Lapland Hotels Luostotunturi.",
       "intro": "Sept adresses servent à boire à Luosto. Le Lapland Hotels Luostotunturi, au Luostontie 1, en abrite deux : le Nightclub Karhu, que l’hôtel présente comme la seule boîte de nuit du village, et le Rumpu Bar, voisin du restaurant Bistro et ouvert aux chiens. Le Keloravintola, restaurant en rondins de 220 couverts, se dresse à environ 300 mètres du même hôtel et ouvre au public pour des soirées dansantes payantes avec orchestres. Le Restaurant Punakettu, au Luostontie 4, est dans le centre commercial et se dit à la fois restaurant et pub, avec un rayon de brasserie artisanale locale et des whiskies Teerenpeli à la carte. Le Restaurant Aurora, au Luppokeino 1, appartient au Santa’s Hotel Aurora, à distance de marche du centre du village, et l’hôtel cite un bar de lobby parmi ses services de restauration. Le Restaurant Vaisko, au Hartsutie 1, accueille volontiers ceux qui viennent seulement pour un verre. L’Aarnikota est à part : une kota traditionnelle de Laponie au Kerotie 10, à Aarniluosto, à environ 1,5 km du centre, que l’on rejoint à pied, à skis, en raquettes ou en voiture.",
       "know": [
-        "Le Vaisko est fermé entre les saisons et rouvre pour 2026-2027 le 26 novembre. L’Aarnikota publie des périodes datées plutôt qu’un horaire fixe ; l’actuelle va du mercredi au dimanche, de 11 h à 16 h, pour la saison de la ruska, jusqu’au 27 septembre 2026.",
-        "Le karaoké du Karhu est gratuit et interdit aux moins de 18 ans, les soirées avec groupe y coûtent 10 euros, et les soirées dansantes publiques du Keloravintola sont payantes, de 15 à 20 euros. Les 3 euros de vestiaire ne sont pas compris dans le prix du billet.",
-        "Aucune des sept adresses ne publie d’horaires hebdomadaires fixes : le Karhu suit le calendrier d’événements de l’hôtel, le Keloravintola ne reçoit que sur réservation en dehors des soirées à thème et des bals payants, le Punakettu, le Rumpu Bar et l’Aarnikota annoncent les leurs sous forme de périodes datées, et le Restaurant Aurora ne publie aucun horaire. À vérifier avant de bâtir votre soirée autour de l’un d’eux."
+        "Certains établissements ferment en automne et au printemps. Appelez avant de partir.",
+        "Le karaoké au Karhu est gratuit. Il faut un billet pour les groupes et les soirées dansantes.",
+        "Les horaires varient, demandez donc à l’hôtel ce qui est ouvert aujourd’hui."
       ]
     },
     "pyha": {
@@ -1616,9 +1616,9 @@
       "tagline": "Six bars autour d’une seule station, et le bar à vin se trouve au sommet de la montagne.",
       "intro": "Les six bars de Pyhä sont à Pyhätunturi. Deux d’entre eux jouxtent des hôtels : le Mesta, bar et terrasse au milieu des pistes, à côté de l’Hotel Kultakero, et le CAMP Kitchen & Bar PYHÄ, au Kultakeronkatu 21, à côté de l’Hotel Pyhätunturi, dont les baies vitrées donnent sur les montagnes. Dans la même rue, au numéro 4, le Sport Bar Pyhä occupe le centre commercial de Pyhä, avec billard, karaoké et les chaînes sportives Viaplay. Le Restaurant Huttuhippu est à Ukonhattu 1, au bord de la piste des familles, et son Huttu-Pub passe pour avoir la plus grande sélection de bières de la station. Le Hanki Baari Pyhä est au Pohjoisrinteentie 1, au pied des pistes nord, et reste fermé jusqu’en décembre 2026. Le sixième n’est pas au niveau de la rue : le Pyhä Dreams Wine Bar occupe un chalet au sommet du Pyhätunturi, que l’on rejoint par le télésiège panoramique.",
       "know": [
-        "Le Hanki Baari Pyhä, au pied des pistes nord, est fermé et rouvre en décembre 2026. Quand il fonctionne, il est réservé aux plus de 18 ans après 21 h 00, sauf si un parent vous accompagne, et les soirées événementielles sont réservées aux plus de 18 ans toute la soirée.",
-        "Horaires quotidiens : Restaurant Huttuhippu de 13 h à 22 h, CAMP Kitchen & Bar PYHÄ de 16 h à 21 h et Sport Bar Pyhä de 17 h à 24 h, ce dernier se disant ouvert toute l’année. Les trois autres, le Mesta, le Hanki Baari Pyhä et le Pyhä Dreams Wine Bar, ne publient pas d’horaires fixes : renseignez-vous auprès de l’établissement.",
-        "Le Pyhä Dreams Wine Bar est au sommet de la montagne, en haut du télésiège panoramique, et ouvre pour une saison d’été puis pour une saison d’hiver : vérifiez les dates auprès de l’établissement. Sa dégustation guidée accueille huit personnes au maximum, dure environ deux heures et ne comprend pas le forfait du télésiège, alors réservez à l’avance."
+        "Au Hanki Baari, l’âge minimum est de 18 ans après 21 h, sauf si un parent vous accompagne. Aux concerts, il est toujours de 18 ans.",
+        "Huttuhippu est ouvert de 13 h à 22 h, CAMP de 16 h à 21 h et Sport Bar de 17 h à 24 h. Pour les autres, cela varie.",
+        "Réservez la dégustation de vin à l’avance. Le forfait de ski s’achète à part."
       ]
     },
     "iso-syote": {
@@ -1630,9 +1630,9 @@
       "tagline": "Il n’y a pas de rue des bars ici : chaque adresse est accrochée à un hôtel, à une piste ou à une épicerie, et deux des cinq sont au sommet d’une montagne.",
       "intro": "À Iso-Syöte, on boit là où il y a un hôtel, une piste ou une épicerie, et les adresses postales indiquent Syöte ou Pudasjärvi. Deux des cinq sont sur Romekievarintie, au pied des pistes avant : le TunturiPUB, au numéro 1, qui partage ses locaux avec l’épicerie Tunturi Market et garde des jeux de société dans un coin, et le Bistoria, au numéro 4, le restaurant du KIDE Hotel, avec du vin au verre à partir de 8,80 EUR. Le TunturiPUB se tient à quelques dizaines de mètres de l’hôtel : ces deux-là sont donc à deux pas l’un de l’autre. Le Pärjä Ski Bistro est de l’autre côté, sur les pistes arrière, au Takarinteentie 4, juste à côté des remontées, avec une terrasse qui prend le soleil des soirées de printemps. Le Ravintola Hilltop est plus haut encore : 200 places au dernier étage du Hilltop Hotel, au sommet, la même salle fonctionnant comme Cafe Hilltop de 10 h 30 à 18 h 00. Le Restaurant Kotva est sur une autre montagne, en haut du Pikku-Syöte, au Syötekeskuksentie 126, avec un menu en trois services à 59 EUR.",
       "know": [
-        "L’une des cinq dépend de la saison. Le Restaurant Kotva ne sert le dîner que le vendredi et le samedi, pendant la saison de la ruska qu’il annonce, et les dates de sa propre page ne concordent pas : confirmez-les avant de partir. Au Ravintola Hilltop, c’est la carte plutôt que l’établissement qui varie : son site prévient que la carte peut être réduite hors hiver et qu’elle peut dépendre d’une réservation à l’avance.",
-        "Le TunturiPUB est fermé le lundi et le mardi, et la cuisine s’arrête à 21 h 30 du mercredi au samedi, alors que le bar, lui, tient jusqu’à minuit en semaine et jusqu’à 3 h 00 le vendredi et le samedi. Le Pärjä Ski Bistro publie ses horaires uniquement sur Facebook, pas sur son site.",
-        "Seuls le TunturiPUB et le Bistoria sont voisins : tous deux sur Romekievarintie, près du KIDE Hotel, à quelques dizaines de mètres l’un de l’autre. Le Ravintola Hilltop est au sommet d’Iso-Syöte, sur Isosyötteentie, et le Restaurant Kotva en haut du Pikku-Syöte : chacun des deux est donc une montée à part entière plutôt qu’une marche depuis le bas des pistes."
+        "Kotva n’ouvre qu’une partie de l’année. Réservez une table et faites confirmer la date à l’avance.",
+        "TunturiPUB est fermé le lundi et le mardi. Pärjä annonce ses horaires sur Facebook.",
+        "Pour aller au Hilltop et au Kotva, il faut une voiture ou un taxi."
       ]
     },
     "salla": {
@@ -1644,9 +1644,9 @@
       "tagline": "Trois des quatre bars d’ici font du karaoké, et un seul de ces trois se trouve à la station.",
       "intro": "Salla se partage en deux. Deux de ses bars sont à la station : le Papana Pupi est le pub maison du Sallatunturin Tuvat, à Sallatunturi, Hangasjärventie 1, dans le même bâtiment que la réception et le Restaurant Kiela, et ses murs portent des maillots et des crosses de match de joueurs de hockey finlandais. Le Keloravintola, restaurant en rondins au Revontulentie 9, se dresse au pied des pistes avant du Salla Ski Resort, titulaire d’une licence d’alcool complète, avec une terrasse ensoleillée et de l’après-ski. Les deux autres sont le Ravintola Sallan Maja et l’Evakko Pub. Le Sallan Maja, au Hautajärventie 32, tient le jour une cuisine de midi et à la carte, et tard le soir son propre pub, le Majan Pubi, avec karaoké, jeux de société et interdiction aux moins de 18 ans à partir de 22 h 00. L’Evakko Pub est le pub du Kairalan Kievari, dans le village de Vallovaara, Vallovaarantie 209, installé dans une ancienne école primaire, avec fléchettes et billard dans la salle de jeux.",
       "know": [
-        "Les pages du Ravintola Sallan Maja se contredisent : sa page d’accueil finnoise indique du lundi au jeudi de 11 h à 18 h, le vendredi de 11 h à 18 h puis de 22 h à 4 h, et le samedi de 12 h à 18 h puis de 22 h à 2 h, tandis que sa page anglaise annonce le pub ouvert du vendredi au samedi de 21 h à 4 h. Le dimanche ne figure pas du tout dans le bloc d’horaires, et le buffet de midi du lundi au jeudi va de 11 h à 14 h, à 13,50 EUR, buffet de salades et café compris.",
-        "L’Evakko Pub est dans le village de Vallovaara, au Vallovaarantie 209. Son vendredi-samedi de 22 h à 2 h vient d’une page dont le contenu semble dater de 2018, et Visit Salla dit seulement que le pub ouvre le week-end jusqu’au petit matin quand il le faut : vérifiez avant de vous déplacer. Les soirées avec musique live vont jusqu’à 3 h.",
-        "Le Keloravintola annonce tous les jours de 13 h à 20 h et ouvre toute l’année, et le Papana Pupi suit l’enseigne du Sallatunturin Tuvat, de 8 h 00 à 22 h 00, plus tard les soirs de concert en hiver mais sans heure de fermeture publiée. En cherchant Keloravintola, on tombe aussi sur un autre établissement du même nom au Lapland Hotels Luostotunturi ; celui de Salla est au Revontulentie 9."
+        "Le pub de Sallan Maja est ouvert le vendredi et le samedi. Appelez pour vérifier l’heure, car ses pages donnent des horaires différents.",
+        "Appelez l’Evakko Pub avant de partir. Il n’est pas toujours ouvert.",
+        "Il y a aussi un Keloravintola à Luosto. Celui de Salla est au 9, Revontulentie."
       ]
     }
   }
