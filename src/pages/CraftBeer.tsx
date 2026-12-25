@@ -97,7 +97,7 @@ export default function CraftBeer() {
             <h3>{t('craftBeer.stay.title')}</h3>
             <p>{t('craftBeer.stay.body')}</p>
             <div className="lb-teko">
-              <AffiliateCTA partner="hotels" sid="craftbeer_stay_rovaniemi" destination="Rovaniemi, Finland" className="ev-nappi">{t('craftBeer.stay.ctaRovaniemi')}<Nuoli suunta="ulos" /></AffiliateCTA>
+              <AffiliateCTA partner="hotels" sid="craftbeer_stay_rovaniemi" destination="Rovaniemi, Finland" className="ev-nappi">{t('cities.rovaniemi.hotelCta')}<Nuoli suunta="ulos" /></AffiliateCTA>
               <AffiliateCTA partner="hotels" sid="craftbeer_stay_tornio" destination="Tornio, Finland" className="ev-nappi ev-nappi--toinen">{t('craftBeer.stay.ctaTornio')}<Nuoli suunta="ulos" /></AffiliateCTA>
             </div>
           </div>

@@ -5,7 +5,6 @@ import { barsForCity } from '../data/barCities';
 import { ARVIOT_LUETTU, LUETTU, pitkaPaiva } from '../data/aukiolot';
 import { AD_SLOTS } from '../data/adSlots';
 import type { KuvaNimi } from '../data/kuvat';
-import { venuePhoto } from '../lib/venueImage';
 import { useLocale } from '../i18n/useLocale';
 import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
 import PageSeo from '../components/PageSeo';
@@ -14,7 +13,7 @@ import { AppPromoHero } from '../components/AppPromo';
 import Baarikortti from '../components/Baarikortti';
 import HeroKylat from '../components/heroKylat/HeroKylat';
 import { KYLAT } from '../components/heroKylat/data';
-import Kuva, { BaarinKuva } from '../components/Kuva';
+import Kuva, { PaikanKuva } from '../components/Kuva';
 import KuvienTekijat from '../components/KuvienTekijat';
 import Newsletter from '../components/Newsletter';
 import PitkaLista from '../components/PitkaLista';
@@ -74,8 +73,8 @@ export default function Home() {
           <OsionOtsikko otsikko={t('home.featured.title')} johdanto={t('home.featured.sub')}>
             <Link to={to('/bars')} className="ev-nappi ev-nappi--toinen" data-umami-event="hero_cities_kaikki">{t('home.featured.viewAll')}<Nuoli /></Link>
           </OsionOtsikko>
-          <PitkaLista avain="etusivu-poiminnat" className="ev-kortit lb-paikat">
-            {POIMINNAT.map((bar) => <Baarikortti key={bar.name} bar={bar} campaign="home_featured" kaupunki />)}
+          <PitkaLista avain="etusivu-poiminnat" className="ev-kortit lb-paikat lb-paikat--tiivis">
+            {POIMINNAT.map((bar) => <Baarikortti key={bar.name} bar={bar} campaign="home_featured" kaupunki tiivis />)}
           </PitkaLista>
         </div>
       </section>
@@ -107,7 +106,7 @@ export default function Home() {
             {KYLAT.map((k) => (
               <li key={k.slug}>
                 <Link to={to(`/city/${k.slug}`)} className="ev-kortti">
-                  {venuePhoto(k.kuvaBaari) && <BaarinKuva nimi={k.kuvaBaari} />}
+                  <div className="ev-kortti-kuva"><PaikanKuva city={k.city} sizes="(min-width: 1024px) 470px, 33vw" etusivu /></div>
                   <div className="ev-kortti-sisus">
                     <h3>{t(`cities.${k.slug}.name`)}</h3>
                     <p>{t('cities.shared.countLabel', { count: barsForCity(k.city).length, at: t(`cities.${k.slug}.at`) })}</p>
@@ -128,7 +127,7 @@ export default function Home() {
               {MAJOITUS.map((m) => (
                 <li key={m.key}>
                   <AffiliateCTA partner="hotels" sid={`home_stay_${m.key}`} destination={m.haku}>
-                    <b>{t('bars.stayBand.cta', { city: t(`cities.${m.key}.name`) })}</b>
+                    <b>{t(`cities.${m.key}.hotelCta`)}</b>
                     <span>{t(`home.stayBand.subs.${m.key}`)}</span>
                     <Nuoli suunta="ulos" />
                   </AffiliateCTA>

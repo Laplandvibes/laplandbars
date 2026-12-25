@@ -10,8 +10,8 @@ export interface Kuvatieto {
 }
 
 export const KUVAT = {
-  // oma 20261015_183822, rajattu oikea reuna pois
-  'etu-rovaniemi': { w: 2560, h: 1533, src: '/images/uusi/etu-rovaniemi-960.webp', avif: '/images/uusi/etu-rovaniemi-640.avif 640w, /images/uusi/etu-rovaniemi-960.avif 960w, /images/uusi/etu-rovaniemi-1600.avif 1600w, /images/uusi/etu-rovaniemi-2560.avif 2560w', webp: '/images/uusi/etu-rovaniemi-640.webp 640w, /images/uusi/etu-rovaniemi-960.webp 960w, /images/uusi/etu-rovaniemi-1600.webp 1600w, /images/uusi/etu-rovaniemi-2560.webp 2560w', paikka: 'Wanha Mestari, Rovaniemi', tekija: 'LaplandVibes' },
+  // oma 20261015_191126, rajattu y 380–2020
+  'etu-rovaniemi': { w: 2252, h: 1640, src: '/images/uusi/etu-rovaniemi-960.webp', avif: '/images/uusi/etu-rovaniemi-640.avif 640w, /images/uusi/etu-rovaniemi-960.avif 960w, /images/uusi/etu-rovaniemi-1600.avif 1600w, /images/uusi/etu-rovaniemi-2560.avif 2252w', webp: '/images/uusi/etu-rovaniemi-640.webp 640w, /images/uusi/etu-rovaniemi-960.webp 960w, /images/uusi/etu-rovaniemi-1600.webp 1600w, /images/uusi/etu-rovaniemi-2560.webp 2252w', paikka: 'Rovaniemen Oluthuone, Rovaniemi', tekija: 'LaplandVibes' },
   // oma 20261015_191126, rajattu y 520–2020
   'rovaniemi': { w: 1600, h: 1066, src: '/images/uusi/rovaniemi-960.webp', avif: '/images/uusi/rovaniemi-640.avif 640w, /images/uusi/rovaniemi-960.avif 960w, /images/uusi/rovaniemi-1600.avif 1600w', webp: '/images/uusi/rovaniemi-640.webp 640w, /images/uusi/rovaniemi-960.webp 960w, /images/uusi/rovaniemi-1600.webp 1600w', paikka: 'Rovaniemen Oluthuone, Rovaniemi', tekija: 'LaplandVibes' },
   // oma 20261014_193204

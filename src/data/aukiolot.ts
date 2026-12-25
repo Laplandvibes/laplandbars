@@ -84,6 +84,9 @@ export function kellovali(aika: string, locale: Locale): string {
 /** Päivä lyhyesti ilman vuotta (6.1., 6 Jan) tai pitkänä vuoden kanssa. Päivä ei katkea riville. */
 export const lyhytPaiva = (iso: string, locale: Locale): string =>
   new Intl.DateTimeFormat(LOCALE_BCP47[locale], { day: 'numeric', month: locale === 'fi' || locale === 'de' ? 'numeric' : 'short', timeZone: 'UTC' }).format(paiva(iso)).replace(/ /g, NB);
+/** 25.–27.12. suomeksi, 25–27 Dec englanniksi. */
+const lyhytVali = (alku: string, loppu: string, locale: Locale): string =>
+  new Intl.DateTimeFormat(LOCALE_BCP47[locale], { day: 'numeric', month: locale === 'fi' || locale === 'de' ? 'numeric' : 'short', timeZone: 'UTC' }).formatRange(paiva(alku), paiva(loppu)).replace(/ /g, NB);
 export const pitkaPaiva = (iso: string, locale: Locale): string =>
   new Intl.DateTimeFormat(LOCALE_BCP47[locale], { dateStyle: 'long', timeZone: 'UTC' }).format(paiva(iso)).replace(/ /g, NB);
 export const paivavali = (alku: string, loppu: string, locale: Locale): string =>
@@ -117,6 +120,6 @@ export function aukiolo(nimi: string, locale: Locale, pvm = tanaan()): Aukioloti
     i = k + 1;
   }
   const raja = new Date(paiva(pvm).getTime() + 21 * 86_400_000).toISOString().slice(0, 10);
-  const kiinni = a.kiinni?.filter(([b, c]) => c >= pvm && b <= raja).map(([b, c]) => (b === c ? lyhytPaiva(b, locale) : `${lyhytPaiva(b, locale)}–${lyhytPaiva(c, locale)}`));
+  const kiinni = a.kiinni?.filter(([b, c]) => c >= pvm && b <= raja).map(([b, c]) => (b === c ? lyhytPaiva(b, locale) : lyhytVali(b, c, locale)));
   return { rivit, asti: j.loppu && j.loppu <= raja ? lyhytPaiva(j.loppu, locale) : undefined, kiinni: kiinni?.length ? kiinni.join(locale === 'ja' || locale === 'zh-CN' ? '、' : ', ') : undefined };
 }

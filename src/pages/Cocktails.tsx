@@ -66,7 +66,7 @@ export default function Cocktails() {
               <ul className="lb-rivilista">
                 {MAJOITUS.map((m) => (
                   <li key={m.slug}>
-                    <AffiliateCTA partner="hotels" sid={`cocktails_stay_${m.slug}`} destination={m.haku}><b>{t('bars.stayBand.cta', { city: t(`cities.${m.slug}.name`) })}</b><Nuoli suunta="ulos" /></AffiliateCTA>
+                    <AffiliateCTA partner="hotels" sid={`cocktails_stay_${m.slug}`} destination={m.haku}><b>{t(`cities.${m.slug}.hotelCta`)}</b><Nuoli suunta="ulos" /></AffiliateCTA>
                   </li>
                 ))}
               </ul>

@@ -11,7 +11,7 @@ import { venuePhoto } from '../lib/venueImage';
 import PageSeo from '../components/PageSeo';
 import AffiliateCTA from '../components/AffiliateCTA';
 import Baarikortti from '../components/Baarikortti';
-import Kuva from '../components/Kuva';
+import { PaikanKuva } from '../components/Kuva';
 import KuvienTekijat from '../components/KuvienTekijat';
 import Newsletter from '../components/Newsletter';
 import PageHero from '../components/PageHero';
@@ -24,16 +24,9 @@ const ORIGIN = 'https://laplandbars.com';
 /** Yläkuvan rajaus paikkakunnittain: aihe näkyy sekä puhelimen nauhassa että tietokoneen kortissa. */
 const KOHTA: Record<string, string> = { rovaniemi: '50% 45%', levi: '50% 45%', yllas: '55% 60%', saariselka: '62% 40%', ruka: '38% 50%', pyha: '40% 18%', luosto: '46% 55%', salla: '55% 72%', 'iso-syote': '22% 100%' };
 
-/** Vajaan rivin kortit täyttävät rivin (SAANNOT 40, 73): kolmen rivillä yksi jää koko leveyteen, kaksi puoliksi. Kahden rivillä yksi koko leveyteen. */
-const leveys = (i: number, n: number) => {
-  const yli = n % 3;
-  const iso = yli === 1 && i === n - 1 ? 'lb-k6' : yli === 2 && i >= n - 2 ? 'lb-k3' : 'lb-k2';
-  return n % 2 === 1 && i === n - 1 ? `${iso} lb-t2` : iso;
-};
-
 /**
- * Yhden paikkakunnan baarit (/city/{slug}). Kortit, luvut ja osoitteet tulevat samasta datasta kuin /bars. Kuvalliset kortit ovat ensin ja
- * kuvattomat omilla riveillään, jotta rivin kortit ovat tasaisia. Tuntematon osoite saa verkoston 404-sivun.
+ * Yhden paikkakunnan baarit (/city/{slug}). Kortit, luvut ja osoitteet tulevat samasta datasta kuin /bars. Tietokoneella baari on koko
+ * leveyden rivi (kuva, kuvaus, tiedot), joten lyhyt ja pitkä esittely ovat yhtä siistejä. Kuvalliset ovat ensin. Tuntematon osoite saa verkoston 404-sivun.
  */
 export default function CityPage() {
   const { t } = useTranslation('pages');
@@ -86,7 +79,7 @@ export default function CityPage() {
         </PageHero>
 
         <div className="ev-sisus" style={{ paddingTop: 12 }}>
-          <div className="lb-kaksi">
+          <div className="lb-kaksi lb-kaksi--venyy">
             <div className="lb-paneeli lb-teksti">
               <p>{t(`${avain}.intro`)}</p>
               {tieda.length > 0 && <ul className="lb-pallot">{tieda.map((x) => <li key={x}>{x}</li>)}</ul>}
@@ -96,7 +89,7 @@ export default function CityPage() {
               <p>{t('cities.shared.stayLead')}</p>
               <div className="lb-teko">
                 <AffiliateCTA partner="hotels" sid={`city_${city.slug}_stay`} destination={city.stayQuery} className="ev-nappi ev-nappi--teko">
-                  {t('cities.shared.stayCta', { name: nimi, at })}<Nuoli suunta="ulos" />
+                  {t(`${avain}.hotelCta`)}<Nuoli suunta="ulos" />
                 </AffiliateCTA>
               </div>
             </div>
@@ -106,8 +99,8 @@ export default function CityPage() {
         <section className="ev-osio">
           <div className="ev-sisus">
             <OsionOtsikko otsikko={t('cities.shared.countLabel', { count: lista.length, name: nimi, at })} johdanto={t('ui.serving')} />
-            <PitkaLista avain={`kyla-${city.slug}`} className="ev-kortit lb-paikat lb-paikat--6">
-              {[kuvalla, ilman].flatMap((r) => r.map((b, i) => <Baarikortti key={b.name} bar={b} campaign={`bars_city_${city.slug}`} luokka={leveys(i, r.length)} />))}
+            <PitkaLista avain={`kyla-${city.slug}`} className="lb-paikkarivit">
+              {[...kuvalla, ...ilman].map((b) => <Baarikortti key={b.name} bar={b} campaign={`bars_city_${city.slug}`} />)}
             </PitkaLista>
           </div>
         </section>
@@ -121,7 +114,7 @@ export default function CityPage() {
               {muut.map((c) => (
                 <li key={c.slug}>
                   <Link to={to(`/city/${c.slug}`)} className="ev-kortti">
-                    <div className="ev-kortti-kuva"><Kuva nimi={c.slug as KuvaNimi} sizes="(min-width: 1024px) 350px, 50vw" /></div>
+                    <div className="ev-kortti-kuva"><PaikanKuva city={c.city} sizes="(min-width: 1024px) 350px, 50vw" /></div>
                     <div className="ev-kortti-sisus">
                       <h3>{t(`cities.${c.slug}.name`)}</h3>
                       <p>{t('cities.shared.countLabel', { count: barsForCity(c.city).length, at: t(`cities.${c.slug}.at`) })}</p>

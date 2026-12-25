@@ -19,7 +19,7 @@
       "viewAll": "Kaikki baarit"
     },
     "categories": {
-      "title": "Kolme tapaa juoda Lapissa",
+      "title": "Kolme erilaista iltaa Lapissa",
       "cards": [
         {
           "title": "Jääbaarit",
@@ -108,9 +108,6 @@
     "venueWebsite": "Baarin oma sivu",
     "checkBook": "Katso ajat ja varaa",
     "bookDirect": "Varaa suoraan",
-    "stayBand": {
-      "cta": "Katso hotellit ({{city}})"
-    },
     "disclaimer": "Hinnat ja aukioloajat muuttuvat kauden mukaan. Tarkista ne baarin omalta sivulta ennen lähtöä.",
     "cityVibes": {
       "Rovaniemi": "Pubeja ja cocktailbaareja keskustassa, panimo ja jääbaari kauempana.",
@@ -143,10 +140,7 @@
       "Ice Bar @ Arctic SnowHotel": {
         "type": "Jääbaari",
         "description": "Baari on tehty jäästä ja lumesta, ja juomat saa jäälaseissa. Se on Lehtojärvellä, noin puolen tunnin ajomatkan päässä Rovaniemeltä. Tarvitset lumihotellin lipun, joka maksaa 35 € aikuiselta ja 17 € lapselta. Hotellin vieraat eivät tarvitse lippua. Pue lämpimästi.",
-        "tour": {
-          "label": "Käynti lumihotellissa ja jääbaarissa",
-          "schedule": "Auki 15.12.–31.3. klo 11.00–22.00"
-        }
+        "tour": {}
       },
       "Hullu Poro Areena": {
         "type": "Yökerho ja keikkapaikka",
@@ -184,8 +178,6 @@
         "type": "Panimo ja pubi",
         "description": "Rovaniemen oma panimo Teollisuustiellä, lyhyen ajomatkan päässä keskustasta. Oluen voi juoda pubissa tankkien vieressä. Avoin panimokierros on tiistaina ja perjantaina klo 17.00 ja 18.30. Se maksaa 25 €, ja maistelu kuuluu hintaan.",
         "tour": {
-          "label": "Panimokierros ja maistelu, 25 €",
-          "schedule": "Tiistaina ja perjantaina klo 17.00 ja 18.30",
           "directLabel": "Varaa panimon sivulla"
         }
       },
@@ -754,8 +746,7 @@
     "stay": {
       "title": "Yövy panimon lähellä",
       "body": "Tornion Panimo on joen rannalla Torniossa. Lapland Brewery on Rovaniemellä lyhyen ajomatkan päässä keskustasta. Varaa taksi, jos aiot maistella.",
-      "ctaRovaniemi": "Rovaniemi (Lapland Brewery)",
-      "ctaTornio": "Tornio (Tornion Panimo)"
+      "ctaTornio": "Etsi hotelli Torniosta"
     },
     "breweries": [
       {
@@ -927,10 +918,8 @@
       "hoursNote": "Aukioloajat muuttuvat hiihtokauden mukaan. Tarkista ne baarin omalta sivulta ennen lähtöä.",
       "stayHeadline": "Yövytkö {{at}}?",
       "stayLead": "Katso huoneet baarien lähellä.",
-      "stayCta": "Etsi majoitus ({{name}})",
       "otherCities": "Baarit muualla Lapissa",
       "allBars": "Kaikki baarit →",
-      "cityPageCta": "Katso baarit ({{name}}) →",
       "eatHere": "Ravintolat {{at}}",
       "nightlifeHere": "Yöelämä {{at}}"
     },
@@ -946,7 +935,9 @@
         "Lapland Breweryyn, Pub Sarveen ja jääbaariin tarvitset taksin tai auton.",
         "Jääbaari on auki 15.12.–31.3. klo 11.00–22.00. Tarvitset lumihotellin lipun, joka maksaa 35 €.",
         "Panimokierros on tiistaina ja perjantaina klo 17.00 ja 18.30. Se maksaa 25 €."
-      ]
+      ],
+      "barsCta": "Katso Rovaniemen baarit",
+      "hotelCta": "Etsi hotelli Rovaniemeltä"
     },
     "levi": {
       "name": "Levi",
@@ -960,7 +951,9 @@
         "Tuikku on tunturin päällä. Muihin pääset kävellen.",
         "Hullu Poro Areenan keikoille tarvitset lipun. Katso hinta etukäteen.",
         "Hiihtokauden ulkopuolella moni baari on kiinni. Tarkista ennen lähtöä."
-      ]
+      ],
+      "barsCta": "Katso Levin baarit",
+      "hotelCta": "Etsi hotelli Leviltä"
     },
     "yllas": {
       "name": "Ylläs",
@@ -974,7 +967,9 @@
         "Katso osoitteesta, kummassa kylässä baari on. Postinumero 95970 on Äkäslompolo ja 95980 Ylläsjärvi.",
         "Aurinkoravintola ja Bistro Hissi ovat auki vain, kun hissit käyvät.",
         "Hotellien baarit voivat olla kiinni loppusyksyllä ja keväällä."
-      ]
+      ],
+      "barsCta": "Katso Ylläksen baarit",
+      "hotelCta": "Etsi hotelli Ylläkseltä"
     },
     "saariselka": {
       "name": "Saariselkä",
@@ -988,7 +983,9 @@
         "Mettäbaari on kahden kilometrin päässä kylästä. Sinne pääset kävellen tai suksilla.",
         "Kaunispään huipulla voi katsella revontulia talvella keskiviikko- ja lauantai-iltana. Tarvitset lipun.",
         "Kakslauttasen Igloo Bar on kylän ulkopuolella. Varaa kyyti ja kysy etukäteen, pääseekö sinne."
-      ]
+      ],
+      "barsCta": "Katso Saariselän baarit",
+      "hotelCta": "Etsi hotelli Saariselältä"
     },
     "ruka": {
       "name": "Ruka",
@@ -1001,7 +998,9 @@
       "know": [
         "Monomestaan ei vie tietä. Tarvitset hissilipun, ja takaisin pitää laskea, joten juo maltilla.",
         "Osaan keikoista tarvitset lipun. Katso hinta baarin sivulta."
-      ]
+      ],
+      "barsCta": "Katso Rukan baarit",
+      "hotelCta": "Etsi hotelli Rukalta"
     },
     "luosto": {
       "name": "Luosto",
@@ -1015,7 +1014,9 @@
         "Osa paikoista on kiinni syksyllä ja keväällä. Soita ennen lähtöä.",
         "Karhun karaoke on ilmainen. Bändeihin ja tansseihin tarvitset lipun.",
         "Aukioloajat vaihtelevat, joten kysy hotellista, mikä on tänään auki."
-      ]
+      ],
+      "barsCta": "Katso Luoston baarit",
+      "hotelCta": "Etsi hotelli Luostolta"
     },
     "pyha": {
       "name": "Pyhä",
@@ -1028,7 +1029,9 @@
       "know": [
         "Hanki Baarissa ikäraja on 18 klo 21.00 jälkeen, ellei vanhempi ole mukana. Keikoilla ikäraja on aina 18.",
         "Varaa viinimaistelu etukäteen. Hissilippu pitää ostaa erikseen."
-      ]
+      ],
+      "barsCta": "Katso Pyhän baarit",
+      "hotelCta": "Etsi hotelli Pyhältä"
     },
     "iso-syote": {
       "name": "Iso-Syöte",
@@ -1042,7 +1045,9 @@
         "Kotva on auki vain osan vuodesta. Varaa pöytä ja varmista päivä etukäteen.",
         "TunturiPUB on kiinni maanantaina ja tiistaina. Pärjä kertoo aukiolon Facebookissa.",
         "Hilltopiin ja Kotvaan tarvitset auton tai taksin."
-      ]
+      ],
+      "barsCta": "Katso Iso-Syötteen baarit",
+      "hotelCta": "Etsi hotelli Iso-Syötteeltä"
     },
     "salla": {
       "name": "Salla",
@@ -1056,7 +1061,9 @@
         "Sallan Majan pubi on auki perjantaina ja lauantaina. Tarkista kellonaika puhelimella, sillä sivuilla on eri aikoja.",
         "Soita Evakko Pubiin ennen lähtöä. Se ei ole aina auki.",
         "Myös Luostolla on Keloravintola. Sallan ravintola on osoitteessa Revontulentie 9."
-      ]
+      ],
+      "barsCta": "Katso Sallan baarit",
+      "hotelCta": "Etsi hotelli Sallasta"
     }
   },
   "ui": {
@@ -1069,7 +1076,6 @@
     "ticket": "Lippu",
     "child": "Lapsi",
     "temperature": "Sisällä",
-    "tour": "Kierros",
     "closeMenu": "Sulje valikko",
     "hoursRead": "Aukioloajat on luettu baarien omilta sivuilta {{date}}. Pyhinä ne voivat olla erilaiset, joten tarkista ne ennen lähtöä.",
     "serving": "Anniskelu päättyy Suomessa tavallisesti klo 1.30 ja jatkoajalla viimeistään klo 4.",

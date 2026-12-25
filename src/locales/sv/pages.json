@@ -19,7 +19,7 @@
       "viewAll": "Alla barer"
     },
     "categories": {
-      "title": "Tre sätt att dricka i Lappland",
+      "title": "Tre olika kvällar i Lappland",
       "cards": [
         {
           "title": "Isbarer",
@@ -108,9 +108,6 @@
     "venueWebsite": "Barens egen webbplats",
     "checkBook": "Se tider och boka",
     "bookDirect": "Boka direkt",
-    "stayBand": {
-      "cta": "Hotell i {{city}}"
-    },
     "disclaimer": "Priser och öppettider ändras med säsongen. Kolla dem på barens egen webbplats innan du åker.",
     "cityVibes": {
       "Rovaniemi": "Pubar och cocktailbarer i centrum, bryggeri och isbar längre bort.",
@@ -143,10 +140,7 @@
       "Ice Bar @ Arctic SnowHotel": {
         "type": "Isbar",
         "description": "Baren är gjord av is och snö, och dryckerna serveras i isglas. Den ligger i Lehtojärvi, ungefär en halvtimmes bilresa från Rovaniemi. Du behöver en biljett till snöhotellet, som kostar 35 € för vuxna och 17 € för barn. Hotellets gäster behöver ingen biljett. Klä dig varmt.",
-        "tour": {
-          "label": "Besök på snöhotellet och i isbaren",
-          "schedule": "Öppet 15.12–31.3 klockan 11:00–22:00"
-        }
+        "tour": {}
       },
       "Hullu Poro Areena": {
         "type": "Nattklubb och konsertlokal",
@@ -184,8 +178,6 @@
         "type": "Bryggeri och pub",
         "description": "Rovaniemis eget bryggeri ligger på Teollisuustie, en kort bilresa från centrum. Ölet kan du dricka i puben bredvid tankarna. Öppna bryggerivisningar hålls på tisdagar och fredagar klockan 17:00 och 18:30. De kostar 25 €, och provsmakning ingår.",
         "tour": {
-          "label": "Bryggerivisning och provsmakning, 25 €",
-          "schedule": "Tisdagar och fredagar klockan 17:00 och 18:30",
           "directLabel": "Boka på bryggeriets webbplats"
         }
       },
@@ -754,8 +746,7 @@
     "stay": {
       "title": "Bo nära bryggeriet",
       "body": "Tornion Panimo ligger vid älven i Torneå. Lapland Brewery ligger i Rovaniemi, en kort bilresa från centrum. Boka taxi om du tänker prova öl.",
-      "ctaRovaniemi": "Rovaniemi (Lapland Brewery)",
-      "ctaTornio": "Tornio (Tornion Panimo)"
+      "ctaTornio": "Hitta hotell i Tornio"
     },
     "breweries": [
       {
@@ -927,10 +918,8 @@
       "hoursNote": "Öppettiderna ändras med skidsäsongen. Kolla dem på barens egen webbplats innan du åker.",
       "stayHeadline": "Bor du i {{at}}?",
       "stayLead": "Se rum nära barerna.",
-      "stayCta": "Hitta boende i {{name}}",
       "otherCities": "Drick någon annanstans i Lappland",
       "allBars": "Alla barer →",
-      "cityPageCta": "Se barer i {{name}} →",
       "eatHere": "Var man äter i {{at}}",
       "nightlifeHere": "Nattliv i {{at}}"
     },
@@ -946,7 +935,9 @@
         "Till Lapland Brewery, Pub Sarvi och isbaren behöver du taxi eller bil.",
         "Isbaren har öppet 15.12–31.3 klockan 11:00–22:00. Du behöver en biljett till snöhotellet, som kostar 35 €.",
         "Bryggerivisningar hålls på tisdagar och fredagar klockan 17:00 och 18:30. De kostar 25 €."
-      ]
+      ],
+      "barsCta": "Se barer i Rovaniemi",
+      "hotelCta": "Hitta hotell i Rovaniemi"
     },
     "levi": {
       "name": "Levi",
@@ -960,7 +951,9 @@
         "Tuikku ligger uppe på fjället. Till de andra kan du gå.",
         "Till spelningarna på Hullu Poro Areena behöver du biljett. Kolla priset i förväg.",
         "Utanför skidsäsongen är många barer stängda. Kolla innan du åker."
-      ]
+      ],
+      "barsCta": "Se barer i Levi",
+      "hotelCta": "Hitta hotell i Levi"
     },
     "yllas": {
       "name": "Ylläs",
@@ -974,7 +967,9 @@
         "Se på adressen i vilken by baren ligger. Postnummer 95970 är Äkäslompolo och 95980 Ylläsjärvi.",
         "Aurinkoravintola och Bistro Hissi har öppet bara när liftarna går.",
         "Hotellens barer kan vara stängda sent på hösten och på våren."
-      ]
+      ],
+      "barsCta": "Se barer i Ylläs",
+      "hotelCta": "Hitta hotell i Ylläs"
     },
     "saariselka": {
       "name": "Saariselkä",
@@ -988,7 +983,9 @@
         "Mettäbaari ligger två kilometer från byn. Dit kan du gå eller åka skidor.",
         "På toppen av Kaunispää kan du se norrsken på onsdags- och lördagskvällar på vintern. Du behöver biljett.",
         "Kakslauttanens Igloo Bar ligger utanför byn. Boka skjuts och fråga i förväg om du får komma in."
-      ]
+      ],
+      "barsCta": "Se barer i Saariselkä",
+      "hotelCta": "Hitta hotell i Saariselkä"
     },
     "ruka": {
       "name": "Ruka",
@@ -1001,7 +998,9 @@
       "know": [
         "Det går ingen väg till Monomesta. Du behöver liftkort och måste åka skidor ner igen, så drick måttligt.",
         "Till en del av spelningarna behöver du biljett. Se priset på barens sida."
-      ]
+      ],
+      "barsCta": "Se barer i Ruka",
+      "hotelCta": "Hitta hotell i Ruka"
     },
     "luosto": {
       "name": "Luosto",
@@ -1015,7 +1014,9 @@
         "En del ställen är stängda på hösten och våren. Ring innan du åker.",
         "Karaoken på Karhu är gratis. Till band och danser behöver du biljett.",
         "Öppettiderna varierar, så fråga på hotellet vad som är öppet i dag."
-      ]
+      ],
+      "barsCta": "Se barer i Luosto",
+      "hotelCta": "Hitta hotell i Luosto"
     },
     "pyha": {
       "name": "Pyhä",
@@ -1028,7 +1029,9 @@
       "know": [
         "På Hanki Baari är åldersgränsen 18 efter klockan 21:00, om inte en förälder är med. På spelningar är den alltid 18.",
         "Boka vinprovningen i förväg. Liftkortet köper du separat."
-      ]
+      ],
+      "barsCta": "Se barer i Pyhä",
+      "hotelCta": "Hitta hotell i Pyhä"
     },
     "iso-syote": {
       "name": "Iso-Syöte",
@@ -1042,7 +1045,9 @@
         "Kotva har öppet bara en del av året. Boka bord och bekräfta dagen i förväg.",
         "TunturiPUB är stängd på måndagar och tisdagar. Pärjä meddelar sina öppettider på Facebook.",
         "Till Hilltop och Kotva behöver du bil eller taxi."
-      ]
+      ],
+      "barsCta": "Se barer i Iso-Syöte",
+      "hotelCta": "Hitta hotell i Iso-Syöte"
     },
     "salla": {
       "name": "Salla",
@@ -1056,7 +1061,9 @@
         "Puben på Sallan Maja har öppet på fredagar och lördagar. Ring och kolla tiden, för deras sidor anger olika tider.",
         "Ring Evakko Pub innan du åker. Den har inte alltid öppet.",
         "Även Luosto har en Keloravintola. Den i Salla ligger på Revontulentie 9."
-      ]
+      ],
+      "barsCta": "Se barer i Salla",
+      "hotelCta": "Hitta hotell i Salla"
     }
   },
   "ui": {
@@ -1069,7 +1076,6 @@
     "ticket": "Biljett",
     "child": "Barn",
     "temperature": "Inne",
-    "tour": "Visning",
     "closeMenu": "Stäng menyn",
     "hoursRead": "Öppettiderna är hämtade från barernas egna webbplatser {{date}}. På helgdagar kan de vara annorlunda, så kolla dem innan du åker.",
     "serving": "I Finland slutar alkoholserveringen vanligtvis klockan 01:30, och med förlängd serveringstid senast klockan 04:00.",

@@ -19,7 +19,7 @@
       "viewAll": "Alle Bars"
     },
     "categories": {
-      "title": "Drei Arten, in Lappland zu trinken",
+      "title": "Drei verschiedene Abende in Lappland",
       "cards": [
         {
           "title": "Eisbars",
@@ -108,9 +108,6 @@
     "venueWebsite": "Website der Bar",
     "checkBook": "Zeiten ansehen und buchen",
     "bookDirect": "Direkt buchen",
-    "stayBand": {
-      "cta": "Hotels in {{city}}"
-    },
     "disclaimer": "Preise und Öffnungszeiten ändern sich je nach Saison. Prüfen Sie sie vor der Fahrt auf der Website der Bar.",
     "cityVibes": {
       "Rovaniemi": "Pubs und Cocktailbars im Zentrum, Brauerei und Eisbar weiter draußen.",
@@ -143,10 +140,7 @@
       "Ice Bar @ Arctic SnowHotel": {
         "type": "Eisbar",
         "description": "Die Bar ist aus Eis und Schnee gebaut, und die Getränke gibt es in Eisgläsern. Sie liegt in Lehtojärvi, etwa eine halbe Autostunde von Rovaniemi entfernt. Sie brauchen ein Ticket für das Schneehotel. Es kostet 35 € für Erwachsene und 17 € für Kinder. Hotelgäste brauchen kein Ticket. Ziehen Sie sich warm an.",
-        "tour": {
-          "label": "Besuch im Schneehotel und in der Eisbar",
-          "schedule": "Geöffnet vom 15.12. bis 31.3. von 11:00 bis 22:00 Uhr"
-        }
+        "tour": {}
       },
       "Hullu Poro Areena": {
         "type": "Nachtclub und Konzertbühne",
@@ -184,8 +178,6 @@
         "type": "Brauerei und Pub",
         "description": "Rovaniemis eigene Brauerei liegt am Teollisuustie, eine kurze Autofahrt vom Zentrum. Das Bier können Sie im Pub neben den Tanks trinken. Offene Führungen gibt es dienstags und freitags um 17:00 und 18:30 Uhr. Sie kosten 25 €, eine Verkostung ist dabei.",
         "tour": {
-          "label": "Brauereiführung mit Verkostung, 25 €",
-          "schedule": "Dienstags und freitags um 17:00 und 18:30 Uhr",
           "directLabel": "Auf der Website der Brauerei buchen"
         }
       },
@@ -754,8 +746,7 @@
     "stay": {
       "title": "In der Nähe der Brauerei übernachten",
       "body": "Tornion Panimo liegt am Fluss in Tornio. Lapland Brewery liegt in Rovaniemi, eine kurze Autofahrt vom Zentrum. Bestellen Sie ein Taxi, wenn Sie Bier probieren möchten.",
-      "ctaRovaniemi": "Rovaniemi (Lapland Brewery)",
-      "ctaTornio": "Tornio (Tornion Panimo)"
+      "ctaTornio": "Hotel in Tornio finden"
     },
     "breweries": [
       {
@@ -927,10 +918,8 @@
       "hoursNote": "Die Öffnungszeiten ändern sich mit der Skisaison. Prüfen Sie sie vor der Fahrt auf der Website der Bar.",
       "stayHeadline": "Übernachten Sie in {{at}}?",
       "stayLead": "Zimmer in der Nähe der Bars ansehen.",
-      "stayCta": "Unterkunft in {{name}} finden",
       "otherCities": "Anderswo in Lappland trinken",
       "allBars": "Alle Bars →",
-      "cityPageCta": "Bars in {{name}} ansehen →",
       "eatHere": "Essen gehen in {{at}}",
       "nightlifeHere": "Nachtleben in {{at}}"
     },
@@ -946,7 +935,9 @@
         "Zur Lapland Brewery, zum Pub Sarvi und zur Eisbar brauchen Sie ein Taxi oder Auto.",
         "Die Eisbar ist vom 15.12. bis 31.3. von 11:00 bis 22:00 Uhr geöffnet. Sie brauchen ein Ticket für das Schneehotel, es kostet 35 €.",
         "Brauereiführungen gibt es dienstags und freitags um 17:00 und 18:30 Uhr. Sie kosten 25 €."
-      ]
+      ],
+      "barsCta": "Bars in Rovaniemi ansehen",
+      "hotelCta": "Hotel in Rovaniemi finden"
     },
     "levi": {
       "name": "Levi",
@@ -960,7 +951,9 @@
         "Tuikku liegt oben auf dem Fjäll. Die anderen erreichen Sie zu Fuß.",
         "Für Konzerte in der Hullu Poro Areena brauchen Sie ein Ticket. Sehen Sie vorher nach dem Preis.",
         "Außerhalb der Skisaison sind viele Bars geschlossen. Prüfen Sie das vor der Fahrt."
-      ]
+      ],
+      "barsCta": "Bars in Levi ansehen",
+      "hotelCta": "Hotel in Levi finden"
     },
     "yllas": {
       "name": "Ylläs",
@@ -974,7 +967,9 @@
         "An der Adresse sehen Sie, in welchem Ort die Bar liegt. Die Postleitzahl 95970 ist Äkäslompolo und 95980 Ylläsjärvi.",
         "Aurinkoravintola und Bistro Hissi sind nur geöffnet, wenn die Lifte laufen.",
         "Hotelbars können im Spätherbst und im Frühjahr geschlossen sein."
-      ]
+      ],
+      "barsCta": "Bars in Ylläs ansehen",
+      "hotelCta": "Hotel in Ylläs finden"
     },
     "saariselka": {
       "name": "Saariselkä",
@@ -988,7 +983,9 @@
         "Mettäbaari liegt zwei Kilometer vom Ort entfernt. Sie kommen zu Fuß oder auf Skiern hin.",
         "Auf dem Gipfel des Kaunispää können Sie im Winter mittwochs und samstags abends Polarlichter beobachten. Sie brauchen ein Ticket.",
         "Die Igloo Bar von Kakslauttanen liegt außerhalb des Ortes. Buchen Sie eine Fahrt und fragen Sie vorher, ob Sie hineinkommen."
-      ]
+      ],
+      "barsCta": "Bars in Saariselkä ansehen",
+      "hotelCta": "Hotel in Saariselkä finden"
     },
     "ruka": {
       "name": "Ruka",
@@ -1001,7 +998,9 @@
       "know": [
         "Zur Monomesta führt keine Straße. Sie brauchen einen Skipass und müssen wieder abfahren, trinken Sie also wenig.",
         "Für einige Konzerte brauchen Sie ein Ticket. Den Preis finden Sie auf der Website der Bar."
-      ]
+      ],
+      "barsCta": "Bars in Ruka ansehen",
+      "hotelCta": "Hotel in Ruka finden"
     },
     "luosto": {
       "name": "Luosto",
@@ -1015,7 +1014,9 @@
         "Einige Lokale sind im Herbst und im Frühjahr geschlossen. Rufen Sie vorher an.",
         "Karaoke im Karhu ist kostenlos. Für Bands und Tanzabende brauchen Sie ein Ticket.",
         "Die Öffnungszeiten wechseln, fragen Sie also im Hotel, was heute geöffnet ist."
-      ]
+      ],
+      "barsCta": "Bars in Luosto ansehen",
+      "hotelCta": "Hotel in Luosto finden"
     },
     "pyha": {
       "name": "Pyhä",
@@ -1028,7 +1029,9 @@
       "know": [
         "In der Hanki Baari gilt ab 21:00 Uhr die Altersgrenze 18, außer ein Elternteil ist dabei. Bei Konzerten gilt immer 18.",
         "Buchen Sie die Weinprobe im Voraus. Den Skipass kaufen Sie extra."
-      ]
+      ],
+      "barsCta": "Bars in Pyhä ansehen",
+      "hotelCta": "Hotel in Pyhä finden"
     },
     "iso-syote": {
       "name": "Iso-Syöte",
@@ -1042,7 +1045,9 @@
         "Kotva ist nur einen Teil des Jahres geöffnet. Reservieren Sie einen Tisch und lassen Sie sich den Tag vorher bestätigen.",
         "TunturiPUB ist montags und dienstags geschlossen. Pärjä gibt die Öffnungszeiten auf Facebook bekannt.",
         "Zum Hilltop und zum Kotva brauchen Sie ein Auto oder Taxi."
-      ]
+      ],
+      "barsCta": "Bars in Iso-Syöte ansehen",
+      "hotelCta": "Hotel in Iso-Syöte finden"
     },
     "salla": {
       "name": "Salla",
@@ -1056,7 +1061,9 @@
         "Der Pub im Sallan Maja ist freitags und samstags geöffnet. Fragen Sie telefonisch nach der Uhrzeit, denn auf den Seiten stehen verschiedene Zeiten.",
         "Rufen Sie den Evakko Pub an, bevor Sie losfahren. Er ist nicht immer geöffnet.",
         "Auch in Luosto gibt es eine Keloravintola. Die in Salla liegt am Revontulentie 9."
-      ]
+      ],
+      "barsCta": "Bars in Salla ansehen",
+      "hotelCta": "Hotel in Salla finden"
     }
   },
   "ui": {
@@ -1069,7 +1076,6 @@
     "ticket": "Ticket",
     "child": "Kind",
     "temperature": "Drinnen",
-    "tour": "Führung",
     "closeMenu": "Menü schließen",
     "hoursRead": "Die Öffnungszeiten stammen von den Websites der Bars, Stand {{date}}. An Feiertagen können sie abweichen, prüfen Sie sie also vor der Fahrt.",
     "serving": "In Finnland endet der Ausschank gewöhnlich um 1:30 Uhr, mit verlängerter Ausschankzeit spätestens um 4:00 Uhr.",

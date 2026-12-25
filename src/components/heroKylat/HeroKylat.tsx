@@ -25,7 +25,7 @@ interface ApiVastaus { aika: string; kylat: Partial<Record<KylaSlug, KylaNyt>> }
 
 /** Yläosan kuva: `kohta` puhelimella, `isoKohta` tietokoneella, `leveys` siirtää aiheen kortin vasemmalle puolelle. */
 const YLAKUVAT: Record<KylaSlug, { kuva: KuvaNimi; kohta?: string; isoKohta?: string; leveys?: string }> = {
-  rovaniemi: { kuva: 'etu-rovaniemi', kohta: '46% 40%', isoKohta: '50% 42%', leveys: '112%' },
+  rovaniemi: { kuva: 'etu-rovaniemi', kohta: '50% 60%', isoKohta: '50% 8%' },
   levi: { kuva: 'levi', kohta: '52% 40%', isoKohta: '50% 34%', leveys: '118%' },
   yllas: { kuva: 'yllas', kohta: '60% 60%', isoKohta: '50% 62%', leveys: '122%' },
   saariselka: { kuva: 'saariselka', kohta: '62% 40%', isoKohta: '50% 40%', leveys: '136%' },
@@ -152,11 +152,11 @@ export default function HeroKylat() {
               </dl>
             )}
             <Link to={to(`/city/${kyla.slug}`)} className="ev-nappi ev-nappi--teko" data-umami-event="hero_cities_opas" data-umami-event-kyla={kyla.slug}>
-              {(t('cities.shared.cityPageCta', { name: nimi(kyla.slug), at }) as string).replace(/\s*→\s*$/, '')}<Nuoli />
+              {t(`cities.${kyla.slug}.barsCta`)}<Nuoli />
             </Link>
             {majoitus && (
               <AffiliateCTA partner="hotels" sid={`hero_city_${kyla.slug.replace(/-/g, '_')}`} destination={paikka.haku} className="ev-nappi ev-nappi--toinen">
-                {t('cities.shared.stayCta', { name: nimi(kyla.slug), at })}<Nuoli suunta="ulos" />
+                {t(`cities.${kyla.slug}.hotelCta`)}<Nuoli suunta="ulos" />
               </AffiliateCTA>
             )}
             <p className="lb-tulos-pieni">

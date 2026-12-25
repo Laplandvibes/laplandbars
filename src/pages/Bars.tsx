@@ -3,14 +3,13 @@ import { useTranslation } from 'react-i18next';
 import { bars, cities } from '../data/bars';
 import { regionFor, slugForCity } from '../data/barCities';
 import { LUETTU, pitkaPaiva } from '../data/aukiolot';
-import type { KuvaNimi } from '../data/kuvat';
 import { barItemList } from '../lib/barSchema';
 import { useLocale } from '../i18n/useLocale';
 import PageSeo, { articleSchema, pillarBreadcrumb } from '../components/PageSeo';
 import AffiliateCTA from '../components/AffiliateCTA';
 import { BaarinRivit } from '../components/Baarikortti';
 import GygSearchCta from '../components/GygSearchCta';
-import Kuva from '../components/Kuva';
+import { PaikanKuva } from '../components/Kuva';
 import KuvienTekijat from '../components/KuvienTekijat';
 import Newsletter from '../components/Newsletter';
 import PageHero from '../components/PageHero';
@@ -23,7 +22,8 @@ const vibe = (city: string) => city.replace(/[äå]/g, 'a').replace(/ö/g, 'o');
 const ankkuri = (city: string) => city.toLowerCase().replace(/[^a-z]/g, '');
 
 /**
- * Kaikki 86 baaria paikkakunnittain. Paikkakunta on yksi paneeli: kuva, lyhyt kuvaus, linkit ja baarit avattavina riveinä.
+ * Kaikki 86 baaria paikkakunnittain. Paikkakunta on yksi paneeli: kuva paikkakunnan omasta baarista, lyhyt
+ * kuvaus, linkit ja baarit avattavina riveinä.
  * Rivin alla ovat samat tiedot kuin paikkakunnan sivun kortissa (BaarinRivit).
  */
 export default function Bars() {
@@ -59,7 +59,7 @@ export default function Bars() {
           {paikat.map((p) => (
             <section key={p.city} id={ankkuri(p.city)} className="ev-paneeli lb-kyla">
               <div className="lb-kyla-yla">
-                {p.slug && <div className="lb-kyla-kuva"><Kuva nimi={p.slug as KuvaNimi} sizes="(min-width: 1536px) 655px, (min-width: 1024px) 45vw, 100vw" /></div>}
+                <div className="lb-kyla-kuva"><PaikanKuva city={p.city} sizes="(min-width: 1536px) 655px, (min-width: 1024px) 45vw, 100vw" /></div>
                 <div className="lb-kyla-teksti">
                   {regionFor(p.city) && <span className="lb-alue" translate="no">{regionFor(p.city)}</span>}
                   <h2>{p.nimi}</h2>
@@ -67,11 +67,11 @@ export default function Bars() {
                   <div className="lb-teko">
                     {p.slug && (
                       <Link to={to(`/city/${p.slug}`)} className="ev-nappi">
-                        {(t('cities.shared.cityPageCta', { name: p.nimi, at: t(`cities.${p.slug}.at`) }) as string).replace(/\s*→\s*$/, '')}<Nuoli />
+                        {t(`cities.${p.slug}.barsCta`)}<Nuoli />
                       </Link>
                     )}
                     <AffiliateCTA partner="hotels" sid={`bars_city_stay_${ankkuri(p.city)}`} destination={`${p.city === 'Ylläs' ? 'Äkäslompolo' : p.city}, Finland`} className="ev-nappi ev-nappi--toinen">
-                      {t('bars.stayBand.cta', { city: p.nimi })}<Nuoli suunta="ulos" />
+                      {t(`cities.${p.slug}.hotelCta`)}<Nuoli suunta="ulos" />
                     </AffiliateCTA>
                   </div>
                 </div>

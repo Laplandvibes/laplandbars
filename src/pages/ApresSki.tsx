@@ -114,7 +114,7 @@ export default function ApresSki() {
                   <p>{t(`apresSki.stayHints.${k.vihje}`)}</p>
                   <div className="lb-teko">
                     <Link to={to(`/city/${k.slug}`)} className="ev-nappi">{t('cities.shared.countLabel', { count: barsForCity(k.city).length, at: t(`cities.${k.slug}.at`) })}<Nuoli /></Link>
-                    <AffiliateCTA partner="hotels" sid={k.sid} destination={k.haku} className="ev-nappi ev-nappi--toinen">{t('bars.stayBand.cta', { city: nimi })}<Nuoli suunta="ulos" /></AffiliateCTA>
+                    <AffiliateCTA partner="hotels" sid={k.sid} destination={k.haku} className="ev-nappi ev-nappi--toinen">{t(`cities.${k.slug}.hotelCta`)}<Nuoli suunta="ulos" /></AffiliateCTA>
                   </div>
                 </div>
               </section>
