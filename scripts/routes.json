@@ -1,15 +1,48 @@
 [
   {
     "path": "/",
-    "jsonKey": "home"
+    "jsonKey": "home",
+    "ogImage": "/og/etusivu-kortti.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/etu-rovaniemi-2560.webp",
+      "line": "Bars in Lapland",
+      "lineFi": "Baarit Lapissa\nLevi, Rovaniemi ja after ski",
+      "lines": {
+        "sv": "Barer i Lappland\nPubar, isbarer och afterski i Levi",
+        "de": "Bars in Lappland\nPubs, Eisbars und Après-Ski in Levi",
+        "fr": "Bars en Laponie\nPubs, bars de glace et après-ski",
+        "it": "Bar in Lapponia\nPub, ice bar e après-ski",
+        "nl": "Bars in Lapland\nPubs, ijsbars en après-ski",
+        "es": "Bares en Laponia\nPubs, bares de hielo y après-ski",
+        "pt-BR": "Bares na Lapônia\nPubs, bares de gelo e après-ski",
+        "ja": "ラップランドのバー",
+        "ko": "라플란드의 바\n펍과 아이스 바, 애프터 스키",
+        "zh-CN": "拉普兰酒吧指南\n酒馆、冰吧与滑雪后聚会"
+      },
+      "focus": "40% 42%"
+    }
   },
   {
     "path": "/bars",
     "jsonKey": "bars",
     "ogImage": "/og/bars.jpg",
     "ogCard": {
-      "hero": "/images/drive/heroMain.webp",
-      "line": "Pubs, taprooms and cocktail bars"
+      "hero": "/images/uusi/baarit-1600.webp",
+      "line": "All bars and pubs in Lapland, Ruka and Syöte",
+      "lineFi": "Kaikki baarit ja pubit Lapissa, Rukalla ja Syötteellä",
+      "lines": {
+        "sv": "Alla barer och pubar i Lappland, Ruka och Syöte",
+        "de": "Alle Bars und Kneipen in Lappland, Ruka und Syöte",
+        "fr": "Tous les bars et pubs de Laponie, Ruka et Syöte",
+        "it": "Tutti i bar e pub in Lapponia, a Ruka e Syöte",
+        "nl": "Alle bars en kroegen in Lapland, Ruka en Syöte",
+        "es": "Todos los bares y pubs de Laponia, Ruka y Syöte",
+        "pt-BR": "Todos os bares e pubs da Lapônia, Ruka e Syöte",
+        "ja": "ラップランド、ルカ、シュオテのバーとパブ一覧",
+        "ko": "라플란드·루카·쉬외테의 바와 펍 전체 목록",
+        "zh-CN": "拉普兰、鲁卡与叙厄泰的酒吧大全"
+      },
+      "focus": "50% 55%"
     }
   },
   {
@@ -17,8 +50,22 @@
     "jsonKey": "cities.rovaniemi",
     "ogImage": "/og/city-rovaniemi.jpg",
     "ogCard": {
-      "hero": "/images/drive/whiskyBar.webp",
-      "line": "Where to drink in Rovaniemi"
+      "hero": "/images/uusi/rovaniemi-1600.webp",
+      "line": "Bars in Rovaniemi\nPubs, Cocktails and the Ice Bar",
+      "lineFi": "Rovaniemen baarit\nPubit, cocktailit ja jääbaari",
+      "lines": {
+        "sv": "Barer i Rovaniemi\nPubar, cocktails och isbaren",
+        "de": "Bars in Rovaniemi\nPubs, Cocktails und die Eisbar",
+        "fr": "Bars à Rovaniemi\nPubs, cocktails et bar de glace",
+        "it": "Bar a Rovaniemi\nPub, cocktail e l’ice bar",
+        "nl": "Bars in Rovaniemi\nPubs, cocktails en de ijsbar",
+        "es": "Bares en Rovaniemi\nPubs, cócteles y el bar de hielo",
+        "pt-BR": "Bares em Rovaniemi\nPubs, coquetéis e o bar de gelo",
+        "ja": "ロヴァニエミのバー\nパブ、カクテル、アイスバー",
+        "ko": "로바니에미의 바\n펍, 칵테일, 아이스 바",
+        "zh-CN": "罗瓦涅米的酒吧\n酒馆、鸡尾酒与冰吧"
+      },
+      "focus": "50% 60%"
     },
     "harvestRecord": {
       "file": "scripts/harvest/{lang}/rovaniemi.json",
@@ -31,8 +78,22 @@
     "jsonKey": "cities.levi",
     "ogImage": "/og/city-levi.jpg",
     "ogCard": {
-      "hero": "/images/drive/apresSkiLevi.webp",
-      "line": "Where to drink in Levi"
+      "hero": "/images/uusi/etu-levi-2560.webp",
+      "line": "Bars in Levi\nAprès-Ski, Pubs and Late Nights",
+      "lineFi": "Levin baarit\nAfter ski, pubit ja pitkät illat",
+      "lines": {
+        "sv": "Barer i Levi\nAfterski, pubar och sena kvällar",
+        "de": "Bars in Levi\nAprès-Ski, Pubs und lange Nächte",
+        "fr": "Bars à Levi\nAprès-ski, pubs et longues soirées",
+        "it": "Bar a Levi\nAprès-ski, pub e notti lunghe",
+        "nl": "Bars in Levi\nAprès-ski, pubs en late avonden",
+        "es": "Bares en Levi\nAprès-ski, pubs y noches largas",
+        "pt-BR": "Bares em Levi\nAprès-ski, pubs e noites longas",
+        "ja": "レヴィのバー\nアフタースキー、パブ、深夜まで",
+        "ko": "레비의 바\n애프터 스키, 펍, 늦은 밤",
+        "zh-CN": "莱维的酒吧\n滑雪后派对、酒馆与深夜"
+      },
+      "focus": "50% 40%"
     },
     "harvestRecord": {
       "file": "scripts/harvest/{lang}/levi.json",
@@ -45,8 +106,22 @@
     "jsonKey": "cities.yllas",
     "ogImage": "/og/city-yllas.jpg",
     "ogCard": {
-      "hero": "/images/drive/heroNightlife.webp",
-      "line": "Where to drink in Ylläs"
+      "hero": "/images/uusi/yllas-1600.webp",
+      "line": "Bars in Ylläs\nÄkäslompolo, Ylläsjärvi and Slope Pubs",
+      "lineFi": "Ylläksen baarit\nÄkäslompolo, Ylläsjärvi ja rinnepubit",
+      "lines": {
+        "sv": "Barer i Ylläs\nÄkäslompolo, Ylläsjärvi och pubar i backen",
+        "de": "Bars in Ylläs\nÄkäslompolo, Ylläsjärvi und Pistenkneipen",
+        "fr": "Bars à Ylläs\nÄkäslompolo, Ylläsjärvi et pubs de piste",
+        "it": "Bar a Ylläs\nÄkäslompolo, Ylläsjärvi e pub sulle piste",
+        "nl": "Bars in Ylläs\nÄkäslompolo, Ylläsjärvi en pistebars",
+        "es": "Bares en Ylläs\nÄkäslompolo, Ylläsjärvi y bares de pistas",
+        "pt-BR": "Bares em Ylläs\nÄkäslompolo, Ylläsjärvi e pubs de pista",
+        "ja": "ユッラスのバー\nÄkäslompolo、Ylläsjärvi、ゲレンデのパブ",
+        "ko": "윌래스 바 | Äkäslompolo, Ylläsjärvi, 슬로프 펍",
+        "zh-CN": "于拉斯酒吧\nÄkäslompolo、Ylläsjärvi 与雪道酒吧"
+      },
+      "focus": "60% 62%"
     },
     "harvestRecord": {
       "file": "scripts/harvest/{lang}/yllas.json",
@@ -61,6 +136,25 @@
       "file": "scripts/harvest/{lang}/saariselka.json",
       "key": "saariselka",
       "mode": "jsonFile"
+    },
+    "ogImage": "/og/city-saariselka.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/saariselka-1600.webp",
+      "line": "Bars in Saariselkä\nVillage Pubs, Dancing and a Summit Lounge",
+      "lineFi": "Saariselän baarit\nKyläpubit, tanssit ja huippulounge",
+      "lines": {
+        "sv": "Barer i Saariselkä\nByapubar, dans och lounge på toppen",
+        "de": "Bars in Saariselkä\nDorfkneipen, Tanz und Gipfellounge",
+        "fr": "Bars à Saariselkä\nPubs, bals et un salon au sommet",
+        "it": "Bar a Saariselkä\nPub, serate danzanti e lounge in vetta",
+        "nl": "Bars in Saariselkä\nDorpspubs, dans en een lounge op de top",
+        "es": "Bares en Saariselkä\nPubs, bailes y un lounge en la cima",
+        "pt-BR": "Bares em Saariselkä\nPubs, bailes e um lounge no cume",
+        "ja": "サーリセルカのバー\n村のパブ、ダンス、山頂ラウンジ",
+        "ko": "사리셀카 바\n마을 펍, 댄스의 밤, 정상 라운지",
+        "zh-CN": "萨利色尔卡酒吧\n村中酒馆、舞会与山顶酒廊"
+      },
+      "focus": "62% 45%"
     }
   },
   {
@@ -70,6 +164,25 @@
       "file": "scripts/harvest/{lang}/ruka.json",
       "key": "ruka",
       "mode": "jsonFile"
+    },
+    "ogImage": "/og/city-ruka.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/etu-ruka-2560.webp",
+      "line": "Bars in Ruka\nSlope Bars, Karaoke and Live Music",
+      "lineFi": "Rukan baarit\nRinnebaarit, karaoke ja livemusiikki",
+      "lines": {
+        "sv": "Barer i Ruka\nBarer i backen, karaoke och livemusik",
+        "de": "Bars in Ruka\nPistenbars, Karaoke und Livemusik",
+        "fr": "Bars à Ruka\nBars de piste, karaoké et concerts",
+        "it": "Bar a Ruka\nBar sulle piste, karaoke e musica dal vivo",
+        "nl": "Bars in Ruka\nPistebars, karaoke en livemuziek",
+        "es": "Bares en Ruka\nBares de pistas, karaoke y música en vivo",
+        "pt-BR": "Bares em Ruka\nBares de pista, karaokê e música ao vivo",
+        "ja": "ルカのバー\nゲレンデバー、カラオケ、ライブ音楽",
+        "ko": "루카 바 | 슬로프 바, 노래방, 라이브 음악",
+        "zh-CN": "鲁卡酒吧\n雪道酒吧、卡拉 OK 与现场音乐"
+      },
+      "focus": "40% 45%"
     }
   },
   {
@@ -79,6 +192,25 @@
       "file": "scripts/harvest/{lang}/luosto.json",
       "key": "luosto",
       "mode": "jsonFile"
+    },
+    "ogImage": "/og/city-luosto.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/luosto-1600.webp",
+      "line": "Bars in Luosto\nOne Nightclub, Dance Nights and a Hut Bar",
+      "lineFi": "Luoston baarit\nYksi yökerho, tanssit ja kotabaari",
+      "lines": {
+        "sv": "Barer i Luosto\nEn nattklubb, danskvällar och en kåtabar",
+        "de": "Bars in Luosto\nEin Nachtclub, Tanzabende und Hüttenbar",
+        "fr": "Bars à Luosto\nUne boîte, des bals et un bar en kota",
+        "it": "Bar a Luosto\nNightclub, serate danzanti e un bar-capanna",
+        "nl": "Bars in Luosto\nEén nachtclub, dansavonden en een barhut",
+        "es": "Bares en Luosto\nUna discoteca, bailes y un bar en una cabaña",
+        "pt-BR": "Bares em Luosto\nUma boate, noites de baile e um bar-cabana",
+        "ja": "ルオストのバー\n唯一のナイトクラブ、ダンスの夜、コタのバー",
+        "ko": "루오스토 바\n나이트클럽 하나, 댄스의 밤, 오두막 바",
+        "zh-CN": "卢奥斯托酒吧\n一家夜店、舞会之夜与小木屋酒吧"
+      },
+      "focus": "46% 55%"
     }
   },
   {
@@ -88,6 +220,25 @@
       "file": "scripts/harvest/{lang}/pyha.json",
       "key": "pyha",
       "mode": "jsonFile"
+    },
+    "ogImage": "/og/city-pyha.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/pyha-1600.webp",
+      "line": "Bars in Pyhä\nSlope Pubs, a Fell-Top Wine Bar and Karaoke",
+      "lineFi": "Pyhän baarit\nRinnepubit, huipun viinibaari ja karaoke",
+      "lines": {
+        "sv": "Barer i Pyhä\nPubar i backen, vinbar på toppen och karaoke",
+        "de": "Bars in Pyhä\nPistenkneipen, Weinbar am Gipfel und Karaoke",
+        "fr": "Bars à Pyhä\nPubs de piste, bar à vin au sommet et karaoké",
+        "it": "Bar a Pyhä\nPub di pista, wine bar in vetta e karaoke",
+        "nl": "Bars in Pyhä\nPistepubs, een wijnbar op de top en karaoke",
+        "es": "Bares en Pyhä\nBares de pistas, vinos en la cima y karaoke",
+        "pt-BR": "Bares em Pyhä\nPubs de pista, vinhos no cume e karaokê",
+        "ja": "ピュハのバー\nゲレンデのパブ、山頂のワインバー、カラオケ",
+        "ko": "퓌해 바 | 슬로프 펍, 산 정상 와인 바, 노래방",
+        "zh-CN": "皮哈酒吧\n雪道酒馆、山顶葡萄酒吧与卡拉 OK"
+      },
+      "focus": "42% 22%"
     }
   },
   {
@@ -97,6 +248,25 @@
       "file": "scripts/harvest/{lang}/iso-syote.json",
       "key": "iso-syote",
       "mode": "jsonFile"
+    },
+    "ogImage": "/og/city-iso-syote.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/iso-syote-1600.webp",
+      "line": "Bars in Iso-Syöte\nSlope Pub, Après-Ski and a Summit Bar",
+      "lineFi": "Iso-Syötteen baarit\nRinnepubi, after ski ja huippubaari",
+      "lines": {
+        "sv": "Barer i Iso-Syöte\nPub i backen, afterski och en toppbar",
+        "de": "Bars in Iso-Syöte\nPistenkneipe, Après-Ski und Gipfelbar",
+        "fr": "Bars à Iso-Syöte\nPub, après-ski et bar au sommet",
+        "it": "Bar a Iso-Syöte\nPub di pista, après-ski e bar in vetta",
+        "nl": "Bars in Iso-Syöte\nPistepub, après-ski en een bar op de top",
+        "es": "Bares en Iso-Syöte\nPub de pistas, après-ski y bar de cumbre",
+        "pt-BR": "Bares em Iso-Syöte\nPub de pista, après-ski e bar no cume",
+        "ja": "イソ・シュオテのバー\nゲレンデのパブ、アフタースキー、山頂バー",
+        "ko": "이소쉬외테 바\n슬로프 펍, 애프터 스키, 정상 바",
+        "zh-CN": "伊索叙厄泰酒吧\n雪道酒馆、雪后小酌与山顶酒吧"
+      },
+      "focus": "25% 100%"
     }
   },
   {
@@ -106,31 +276,164 @@
       "file": "scripts/harvest/{lang}/salla.json",
       "key": "salla",
       "mode": "jsonFile"
+    },
+    "ogImage": "/og/city-salla.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/salla-1600.webp",
+      "line": "Bars in Salla\nSki Resort Pubs, Karaoke and Late Nights",
+      "lineFi": "Sallan baarit\nHiihtokeskuksen pubit, karaoke ja myöhäisillat",
+      "lines": {
+        "sv": "Barer i Salla\nSkidortens pubar, karaoke och sena nätter",
+        "de": "Bars in Salla\nKneipen am Skigebiet, Karaoke und späte Nächte",
+        "fr": "Bars à Salla\nPubs de station, karaoké et longues soirées",
+        "it": "Bar a Salla\nPub sulle piste, karaoke e notti lunghe",
+        "nl": "Bars in Salla\nPubs in het skigebied, karaoke en late uren",
+        "es": "Bares en Salla\nPubs de estación, karaoke y noches largas",
+        "pt-BR": "Bares em Salla\nPubs na estação, karaokê e noites longas",
+        "ja": "サッラのバー\nスキーリゾートのパブ、カラオケ、深夜営業",
+        "ko": "살라 바 | 스키 리조트 펍, 노래방, 늦은 밤",
+        "zh-CN": "萨拉酒吧\n雪场酒馆、卡拉 OK 与深夜场"
+      },
+      "focus": "55% 75%"
     }
   },
   {
     "path": "/ice-bars",
-    "jsonKey": "iceBars"
+    "jsonKey": "iceBars",
+    "ogImage": "/og/ice-bars.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/jaabaari-1600.webp",
+      "line": "Ice bars in Lapland, Finland",
+      "lineFi": "Jääbaarit Lapissa\nRovaniemi, SnowVillage ja Pajakylä",
+      "lines": {
+        "sv": "Isbarer i finska Lappland\nRovaniemi och SnowVillage",
+        "de": "Eisbars in Lappland\nIce Bar Rovaniemi und SnowVillage",
+        "fr": "Bars de glace en Laponie\nRovaniemi et SnowVillage",
+        "it": "Bar di ghiaccio in Lapponia\nRovaniemi e SnowVillage",
+        "nl": "IJsbars in Lapland\nRovaniemi en SnowVillage",
+        "es": "Bares de hielo en Laponia\nRovaniemi y SnowVillage",
+        "pt-BR": "Bares de gelo na Lapônia\nRovaniemi e SnowVillage",
+        "ja": "ラップランドのアイスバー\nロヴァニエミとSnowVillage",
+        "ko": "라플란드 아이스 바\n로바니에미와 SnowVillage",
+        "zh-CN": "拉普兰冰吧\n罗瓦涅米与SnowVillage"
+      },
+      "focus": "50% 60%"
+    }
   },
   {
     "path": "/apres-ski",
-    "jsonKey": "apresSki"
+    "jsonKey": "apresSki",
+    "ogImage": "/og/apres-ski.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/afterski-1600.webp",
+      "line": "Après-ski in Lapland",
+      "lineFi": "After ski Lapissa\nLevi, Ylläs, Pyhä, Ruka, Salla ja Luosto",
+      "lines": {
+        "sv": "Afterski i Lappland\nLevi, Ylläs, Pyhä, Ruka, Salla, Luosto",
+        "de": "Après-Ski in Lappland\nLevi, Ylläs, Pyhä, Ruka, Salla, Luosto",
+        "fr": "Après-ski en Laponie\nLevi, Ylläs, Pyhä, Ruka et Salla",
+        "it": "Après-ski in Lapponia\nLevi, Ylläs, Pyhä, Ruka e Salla",
+        "nl": "Après-ski in Lapland\nLevi, Ylläs, Pyhä, Ruka, Salla, Luosto",
+        "es": "Après-ski en Laponia\nLevi, Ylläs, Pyhä, Ruka y Salla",
+        "pt-BR": "Après-ski na Lapônia\nLevi, Ylläs, Pyhä, Ruka, Salla, Luosto",
+        "ja": "ラップランドのアフタースキー\nレヴィ、ユッラス、ルカ",
+        "ko": "라플란드 애프터 스키\n레비·윌래스·루카·살라",
+        "zh-CN": "拉普兰滑雪后派对\n莱维、于拉斯、鲁卡与萨拉"
+      },
+      "focus": "50% 50%"
+    }
   },
   {
     "path": "/cocktails",
-    "jsonKey": "cocktails"
+    "jsonKey": "cocktails",
+    "ogImage": "/og/cocktails.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/cocktailit-1600.webp",
+      "line": "Lapland cocktails",
+      "lineFi": "Lapin cocktailit\nHillasta ja puolukasta",
+      "lines": {
+        "sv": "Cocktails i Lappland\nHjortron och lingon",
+        "de": "Lappland-Cocktails\nMoltebeere und Preiselbeere",
+        "fr": "Cocktails arctiques de Laponie",
+        "it": "Cocktail artici della Lapponia",
+        "nl": "Arctische cocktails in Lapland",
+        "es": "Cócteles de Laponia con bayas árticas",
+        "pt-BR": "Coquetéis da Lapônia com frutas árticas",
+        "ja": "ラップランドのカクテルと北極圏のベリー",
+        "ko": "라플란드 칵테일\n클라우드베리와 링곤베리",
+        "zh-CN": "拉普兰鸡尾酒\n云莓与越橘"
+      },
+      "focus": "55% 60%"
+    }
   },
   {
     "path": "/craft-beer",
-    "jsonKey": "craftBeer"
+    "jsonKey": "craftBeer",
+    "ogImage": "/og/craft-beer.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/oluet-1600.webp",
+      "line": "Lapland brewery guide",
+      "lineFi": "Lapin panimot ja oluet\nTornio ja Rovaniemi",
+      "lines": {
+        "sv": "Bryggerier och öl i Lappland\nTorneå och Rovaniemi",
+        "de": "Brauereien und Bier in Lappland\nTornio und Rovaniemi",
+        "fr": "Brasseries et bières de Laponie\nTornio et Rovaniemi",
+        "it": "Birrifici e birra della Lapponia\nTornio e Rovaniemi",
+        "nl": "Brouwerijen en Fins bier in Lapland\nTornio en Rovaniemi",
+        "es": "Cerveza finlandesa y cervecerías de Laponia",
+        "pt-BR": "Cervejarias e cerveja finlandesa na Lapônia",
+        "ja": "ラップランドの醸造所とクラフトビール",
+        "ko": "라플란드 양조장과 수제 맥주",
+        "zh-CN": "拉普兰啤酒厂与精酿啤酒"
+      },
+      "focus": "50% 68%"
+    }
   },
   {
     "path": "/drinking-culture",
-    "jsonKey": "drinkingCulture"
+    "jsonKey": "drinkingCulture",
+    "ogImage": "/og/drinking-culture.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/kieltolaki-1600.webp",
+      "line": "Finnish drinking culture",
+      "lineFi": "Suomalainen juomakulttuuri\nLonkero, saunakalja, kalsarikännit",
+      "lines": {
+        "sv": "Finsk dryckeskultur\nLonkero, bastuöl och kalsarikännit",
+        "de": "Finnische Trinkkultur\nLonkero, Saunabier und Kalsarikännit",
+        "fr": "Alcool finlandais en Laponie\nLonkero, bière et sauna",
+        "it": "Cultura finlandese del bere\nLonkero, birra e sauna",
+        "nl": "Finse drinkcultuur\nLonkero, Fins bier en kalsarikännit",
+        "es": "Cultura finlandesa de la bebida\nLonkero y kalsarikännit",
+        "pt-BR": "Cultura finlandesa da bebida\nLonkero, cerveja e sauna",
+        "ja": "フィンランドのお酒と飲酒文化\nロンケロとサウナビール",
+        "ko": "핀란드 술과 음주 문화\n롱케로와 사우나 맥주",
+        "zh-CN": "芬兰饮酒文化\n长饮、啤酒与桑拿"
+      },
+      "focus": "60% 60%"
+    }
   },
   {
     "path": "/about",
-    "jsonKey": "about"
+    "jsonKey": "about",
+    "ogImage": "/og/about.jpg",
+    "ogCard": {
+      "hero": "/images/uusi/vesa-1600.webp",
+      "line": "About LaplandBars",
+      "lineFi": "Tietoa LaplandBarsista",
+      "lines": {
+        "sv": "Om LaplandBars",
+        "de": "Über LaplandBars",
+        "fr": "À propos de LaplandBars",
+        "it": "Chi siamo\nLa guida indipendente ai bar della Lapponia",
+        "nl": "Over LaplandBars",
+        "es": "Sobre LaplandBars",
+        "pt-BR": "Sobre o LaplandBars",
+        "ja": "LaplandBars について",
+        "ko": "LaplandBars 소개",
+        "zh-CN": "关于 LaplandBars"
+      },
+      "focus": "25% 40%"
+    }
   },
   {
     "path": "/privacy",
