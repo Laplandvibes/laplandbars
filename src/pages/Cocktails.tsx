@@ -52,7 +52,7 @@ export default function Cocktails() {
         </section>
 
         <div className="ev-sisus">
-          <div className="lb-kaksi lb-kaksi--tasan">
+          <div className="lb-kaksi lb-kaksi--tasan lb-kaksi--venyy">
             <div className="lb-paneeli lb-teksti">
               <h2>{t('experiences.cocktail.title')}</h2>
               <p>{t('experiences.cocktail.body')}</p>

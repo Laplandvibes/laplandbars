@@ -172,7 +172,7 @@ main.lv-light { padding-top: 0; }
 @media (min-width: 640px) { .lb-paneeli { padding: 30px 30px 32px; border-radius: 24px; } }
 @media (min-width: 1024px) { .lb-paneeli { padding: 36px 42px 40px; } }
 .lb-teksti > p { font-size: 17px; line-height: 1.62; color: #0F172A; text-wrap: pretty; }
-.lb-teksti > p + p, .lb-teksti > p + ul, .lb-teksti > ul + p, .lb-teksti > p + .lb-teko { margin-top: 16px; }
+.lb-teksti > p + p, .lb-teksti > p + ul, .lb-teksti > :is(ul, ol) + p, .lb-teksti > p + .lb-teko { margin-top: 16px; }
 .lb-teksti h2 { font-size: clamp(25px, 21px + 1.1vw, 38px); font-weight: 750; line-height: 1.12; letter-spacing: -.026em; color: #0F172A; text-wrap: balance; }
 .lb-teksti h2 + * { margin-top: 14px; }
 .lb-teksti h3 { font-size: 19px; font-weight: 740; line-height: 1.3; letter-spacing: -.012em; color: #0F172A; }
@@ -301,7 +301,7 @@ a.lb-tahdet::after { content: ""; position: absolute; inset: -11px -6px; }
 .lb-linkit { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 20px; margin-top: auto; padding-top: 12px; }
 .lb-linkit a:not(.ev-nappi) { display: inline-flex; min-height: 44px; align-items: center; gap: 6px; font-size: 15px; font-weight: 700; color: #002F6C; text-decoration: underline; text-decoration-color: #9DB4D2; text-underline-offset: 4px; }
 .lb-linkit .ev-nuoli { width: 15px; height: 15px; }
-.lb-linkit .ev-nappi + .ev-nappi { margin-top: 7px; }
+.lb-linkit:has(.ev-nappi + .ev-nappi) { row-gap: 9px; }
 .lb-linkit--tiivis { gap: 0 18px; padding-top: 8px; }
 .lb-linkit .ev-nappi { flex: 1 1 100%; min-height: 46px; padding: 10px 18px; font-size: 15px; white-space: normal; text-align: center; }
 
@@ -378,6 +378,8 @@ a.lb-tahdet::after { content: ""; position: absolute; inset: -11px -6px; }
 .lb-ski-baarit > li + li { border-top: 1px solid #DBE6F2; }
 .lb-ski-baarit h3 { font-size: 18px; font-weight: 730; line-height: 1.25; letter-spacing: -.012em; color: #0F172A; }
 .lb-ski-baarit h3 a { color: inherit; font-weight: inherit; }
+/* Nuoli viimeisen sanan perässä samalla rivillä (Tailwindin svg on lohko). */
+.lb-ski-baarit h3 .ev-nuoli { display: inline-block; width: 15px; height: 15px; margin-left: 6px; vertical-align: -.1em; }
 .lb-ski-baarit p { margin-top: 3px; font-size: 16px; line-height: 1.5; color: #0F172A; }
 .lb-ski-baarit .lb-luokka { margin-top: 1px; font-size: 14.5px; font-weight: 600; color: #002F6C; }
 .lb-ski-ajat { display: flex; flex-wrap: wrap; gap: 2px 16px; margin-top: 5px; font-size: 15px; line-height: 1.4; color: #334155; }

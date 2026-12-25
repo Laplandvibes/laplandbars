@@ -72,7 +72,7 @@ function Tahdet({ nimi }: { nimi: string }) {
 function Linkit({ bar, campaign, tiivis = false }: { bar: Bar; campaign: string; tiivis?: boolean }) {
   const { t } = useTranslation('pages');
   const { locale } = useLocale();
-  const menu = menuFor(bar);
+  const menu = tiivis ? null : menuFor(bar);
   const kartta = findRating(bar.name)?.mapsUri
     ?? (bar.address ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${bar.name}, ${bar.address}`)}` : null);
   const kierros = tiivis ? null : bar.tour?.gygProductPath

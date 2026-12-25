@@ -15,6 +15,7 @@ export default function PageBreadcrumb() {
     '/cocktails': t('links.cocktails'),
     '/craft-beer': t('links.craftBeer'),
     '/drinking-culture': t('links.drinkingCulture'),
+    '/about': tp('about.h1'),
   };
   // Kaupunkisivut: nimi kaupungin omasta lohkosta, EN-nimi jos käännös puuttuu.
   for (const c of BAR_CITIES) {

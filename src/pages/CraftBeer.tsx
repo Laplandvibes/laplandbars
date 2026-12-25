@@ -34,7 +34,7 @@ export default function CraftBeer() {
         <PageHero kuva="oluet" kohta="50% 62%" otsikko={t('craftBeer.hero.title')} johdanto={t('craftBeer.hero.sub')} />
 
         <div className="ev-sisus" style={{ paddingTop: 12 }}>
-          <div className="ev-kortit lb-paikat lb-panimot">
+          <div className="lb-paikkarivit">
             {panimot.map((p) => {
               const bar = bars.find((b) => b.name === p.name);
               const sivu = bar?.website ?? LISA[p.name]?.sivu;
@@ -57,9 +57,9 @@ export default function CraftBeer() {
                         </dl>
                       )}
                       <div className="lb-linkit">
-                        {kartta && <a href={kartta} target="_blank" rel="nofollow noopener">{t('bars.venueMap')}<Nuoli suunta="ulos" /></a>}
                         {kierros && <a className="ev-nappi ev-nappi--teko" href={withReferral(kierros, 'bars_craft_beer_tour')} target="_blank" rel="nofollow noopener">{t(`bars.venues.${p.name}.tour.directLabel`)}</a>}
                         {sivu && <a className="ev-nappi ev-nappi--toinen" href={withReferral(sivu, 'bars_craft_beer')} target="_blank" rel="nofollow noopener">{t('iceBars.venueWebsite')}<Nuoli suunta="ulos" /></a>}
+                        {kartta && <a href={kartta} target="_blank" rel="nofollow noopener">{t('bars.venueMap')}<Nuoli suunta="ulos" /></a>}
                       </div>
                     </div>
                   </div>
