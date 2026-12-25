@@ -473,8 +473,8 @@
     "cityNav": {
       "label": "Choisissez votre destination"
     },
-    "venueMenu": "Carte",
-    "venueMenuPdf": "Carte (PDF)",
+    "venueMenu": "Menu",
+    "venueMenuPdf": "Menu (PDF)",
     "venueMap": "Carte"
   },
   "iceBars": {

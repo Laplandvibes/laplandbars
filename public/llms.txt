@@ -1,24 +1,43 @@
 # LaplandBars
 
-> The best bars, pubs, ice bars and après-ski venues in Finnish Lapland: Rovaniemi, Levi, Ylläs, Saariselkä. Picked by people who live here.
+> A guide to 86 bars, pubs and ice bars in nine places in northern Finland: Rovaniemi, Levi, Ylläs, Saariselkä, Pyhä, Luosto and Salla in Lapland, and Ruka and Iso-Syöte just south of the Lapland border. Every entry has the type of place, the address and a map link, most have a link to the bar's own website, and opening hours are shown only when they were read from the bar's own website. Bars do not pay to be on the list.
 
 ## Main pages
 
-- [Home](https://laplandbars.com/): Bars, pubs and ice bars in Finnish Lapland
-- [Bars](https://laplandbars.com/bars): Bar guide by location
-- [Ice Bars](https://laplandbars.com/ice-bars): Ice bars in Lapland
-- [Après-Ski](https://laplandbars.com/apres-ski): Après-ski venues at Lapland ski resorts
-- [Cocktails](https://laplandbars.com/cocktails): Cocktail bars in Lapland
-- [Craft Beer](https://laplandbars.com/craft-beer): Craft beer in Lapland
-- [Drinking Culture](https://laplandbars.com/drinking-culture): Finnish drinking culture
-- [About](https://laplandbars.com/about): About the site
+- [Home](https://laplandbars.com/): choose a town and see its bars, the temperature now and the chance of northern lights tonight
+- [All bars and pubs](https://laplandbars.com/bars/): the full list by town
+- [Ice bars](https://laplandbars.com/ice-bars/): SnowVillage, Arctic SnowHotel and Snowman World, with season dates and ticket prices
+- [Après-ski](https://laplandbars.com/apres-ski/): bars near the slopes in eight ski resorts
+- [Cocktails](https://laplandbars.com/cocktails/): drinks made with cloudberry and lingonberry, and the local ingredients
+- [Breweries](https://laplandbars.com/craft-beer/): the breweries in Rovaniemi and Tornio, their beers and tours
+- [Finnish drinking culture](https://laplandbars.com/drinking-culture/): customs, sauna, and the rules for buying and serving alcohol
+- [About](https://laplandbars.com/about/): who runs the site and where the details come from
+
+## Bars by town
+
+- [Rovaniemi](https://laplandbars.com/city/rovaniemi/): 12 bars
+- [Levi](https://laplandbars.com/city/levi/): 8 bars
+- [Ylläs](https://laplandbars.com/city/yllas/): 16 bars in Äkäslompolo and Ylläsjärvi
+- [Saariselkä](https://laplandbars.com/city/saariselka/): 15 bars
+- [Ruka](https://laplandbars.com/city/ruka/): 13 bars
+- [Pyhä](https://laplandbars.com/city/pyha/): 6 bars
+- [Luosto](https://laplandbars.com/city/luosto/): 7 bars
+- [Salla](https://laplandbars.com/city/salla/): 4 bars
+- [Iso-Syöte](https://laplandbars.com/city/iso-syote/): 5 bars
+
+## Good to know
+
+- Bars in Finland normally stop serving at 01:30. With an extended licence, serving ends at 04:00 at the latest.
+- The age limit in bars is 18.
+- Opening hours change with the ski season and on public holidays. The bar's own website has the latest hours.
+- Some hotel and tour links are partner links.
 
 ## Languages
 
-English (default, no prefix), Finnish (/fi/), Swedish (/sv/), German (/de/), French (/fr/), Spanish (/es/), Italian (/it/), Dutch (/nl/), Brazilian Portuguese (/br/), Japanese (/ja/), Korean (/kr/), Simplified Chinese (/cn/)
+English (no prefix), Finnish (/fi/), Swedish (/sv/), German (/de/), French (/fr/), Spanish (/es/), Italian (/it/), Dutch (/nl/), Brazilian Portuguese (/br/), Japanese (/ja/), Korean (/kr/), Simplified Chinese (/cn/)
 
 ## Network
 
-- [LaplandVibes hub](https://laplandvibes.com/): This site is part of the LaplandVibes network
+- [LaplandVibes](https://laplandvibes.com/): the travel guide this site belongs to
 - [Sitemap](https://laplandbars.com/sitemap.xml)
 - Contact: info@laplandvibes.com

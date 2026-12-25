@@ -7,18 +7,18 @@ import type { Locale } from '../i18n/config';
 type Alts = Record<Exclude<Locale, 'en'>, string>;
 
 export const PHOTO_ALTS: Record<string, Alts> = {
-  'A Blue Lagoon cocktail made with vodka and blue curaçao': {
-    fi: 'Blue Lagoon -drinkki, jossa on vodkaa ja blue curaçaota',
-    sv: 'En Blue Lagoon-drink med vodka och blå curaçao',
-    de: 'Ein Blue-Lagoon-Cocktail aus Wodka und Blue Curaçao',
-    es: 'Un cóctel Blue Lagoon con vodka y curaçao azul',
-    fr: 'Un cocktail Blue Lagoon à la vodka et au curaçao bleu',
-    it: 'Un cocktail Blue Lagoon con vodka e curaçao blu',
-    nl: 'Een Blue Lagoon-cocktail met wodka en blauwe curaçao',
-    'pt-BR': 'Um drinque Blue Lagoon com vodca e curaçau blue',
-    ja: 'ウォッカとブルーキュラソーで作るブルーラグーン',
-    ko: '보드카와 블루 큐라소로 만든 블루 라군 칵테일',
-    'zh-CN': '用伏特加和蓝橙力娇酒调制的蓝色泻湖鸡尾酒',
+  'A blue-green cocktail on a bar counter': {
+    fi: 'Sinivihreä drinkki baaritiskillä',
+    sv: 'En blågrön drink på bardisken',
+    de: 'Ein blaugrüner Cocktail auf dem Tresen',
+    es: 'Un cóctel azul verdoso en la barra',
+    fr: 'Un cocktail bleu-vert sur le comptoir',
+    it: 'Un cocktail verde-azzurro sul bancone',
+    nl: 'Een blauwgroene cocktail op de bar',
+    'pt-BR': 'Um drinque azul-esverdeado no balcão',
+    ja: 'バーカウンターに置かれた青緑色のカクテル',
+    ko: '바 카운터 위의 청록색 칵테일',
+    'zh-CN': '吧台上的一杯蓝绿色鸡尾酒',
   },
   'An almost ripe cloudberry among its leaves': {
     fi: 'Lähes kypsä lakka lehtien keskellä',

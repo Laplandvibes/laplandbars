@@ -43,7 +43,7 @@ export default function DrinkingCulture() {
         <PageHero kuva="kieltolaki" kohta="58% 60%" otsikko={t('drinkingCulture.hero.title')} johdanto={t('drinkingCulture.hero.sub')} />
         <div className="ev-sisus lb-pino" style={{ paddingTop: 12 }}>
           <div className="lb-paneeli lb-teksti">{lista('drinkingCulture.intro').map((p) => <p key={p}>{p}</p>)}</div>
-          <Luku kuva="lapinkulta" kohta="50% 42%" otsikko={t('drinkingCulture.lapinKulta.title')} kappaleet={lista('drinkingCulture.lapinKulta.body')}>
+          <Luku kuva="lapinkulta" kohta="50% 57%" otsikko={t('drinkingCulture.lapinKulta.title')} kappaleet={lista('drinkingCulture.lapinKulta.body')}>
             <h3>{t('drinkingCulture.lapinKulta.otherLabel')}</h3>
             <p>{t('drinkingCulture.lapinKulta.other')}</p>
           </Luku>
