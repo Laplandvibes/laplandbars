@@ -1,15 +1,15 @@
 {
-  "Bar in Finnish Lapland. #LAPLANDBARS": {
-    "fi": "Baari Suomen Lapissa. #LAPLANDBARS",
-    "de": "Bar in Finnisch-Lappland. #LAPLANDBARS",
-    "ja": "フィンランド・ラップランドのバー。#LAPLANDBARS",
-    "es": "Bar en la Laponia finlandesa. #LAPLANDBARS",
-    "pt-BR": "Bar na Lapônia finlandesa. #LAPLANDBARS",
-    "zh-CN": "芬兰拉普兰的酒吧。#LAPLANDBARS",
-    "ko": "핀란드 라플란드의 바. #LAPLANDBARS",
-    "fr": "Bar en Laponie finlandaise. #LAPLANDBARS",
-    "it": "Bar nella Lapponia finlandese. #LAPLANDBARS",
-    "nl": "Bar in Fins Lapland. #LAPLANDBARS",
-    "sv": "Bar i finska Lappland. #LAPLANDBARS"
+  "A bar in Rovaniemi in the evening": {
+    "fi": "Baari Rovaniemellä illalla",
+    "sv": "En bar i Rovaniemi på kvällen",
+    "de": "Eine Bar in Rovaniemi am Abend",
+    "es": "Un bar en Rovaniemi por la noche",
+    "fr": "Un bar à Rovaniemi le soir",
+    "it": "Un bar a Rovaniemi di sera",
+    "nl": "Een bar in Rovaniemi in de avond",
+    "pt-BR": "Um bar em Rovaniemi à noite",
+    "ja": "夜のロヴァニエミのバー",
+    "ko": "저녁의 로바니에미 바",
+    "zh-CN": "夜晚的罗瓦涅米酒吧"
   }
 }

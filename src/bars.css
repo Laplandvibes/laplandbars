@@ -448,7 +448,7 @@ html:lang(ja) :is(.lb-kylat button, .lb-ankkurit a, .lb-laatat h3) { font-size: 
 /* ── Alaosan linkit kahtena tasaisena rivinä tietokoneella ── */
 @media (min-width: 1024px) { .lvf-palsta--opas ul:has(> :nth-child(7)) { display: grid; flex: 0 0 100%; grid-template-columns: repeat(4, max-content); gap: 2px 44px; } }
 /* Jaettu alaosa: japanin pitkät linkit levittivät tabletilla koko sivun. */
-@media (min-width: 640px) and (max-width: 1023.98px) { html:lang(ja) .lvf-palsta { min-width: 0; } html:lang(ja) .lvf-palsta :is(a, h3, span) { word-break: normal; overflow-wrap: anywhere; } }
+@media (min-width: 640px) and (max-width: 1023.98px) { html:lang(ja) .lvf-palsta { min-width: 0; } html:lang(ja) .lvf-palsta :is(a, h3, span) { word-break: normal; overflow-wrap: break-word; } }
 
 /* Yksittäisen tekstilinkin napautusala vähintään 42 px (SAANNOT 68) */
 @media (max-width: 1023.98px) {
