@@ -1,4 +1,3 @@
-import { BARS } from './images';
 import { bars, type Bar } from './bars';
 
 /**
@@ -35,15 +34,6 @@ export interface BarCity {
   city: string;
   /** Näyttönimi (EN-perusta; lokalisoidaan pages.json `cities.{slug}.name`). */
   name: string;
-  /**
-   * Sivun hero + og:image. VALINNAINEN.
-   *
-   * 🔴 Vesa 12.9.2026: seitsemälle uudelle kaupungille ei ole omaa kuvaa, ja
-   * yhteinen varakuva olisi näyttänyt saman baarin seitsemän kylän herona.
-   * Ilman kuvaa hero on pelkkä tumma pohja — sama ratkaisu kuin korttien
-   * kuvattomassa kehyksessä (`VenuePhoto`). Älä lisää `?? BARS.heroMain`.
-   */
-  img?: string;
   /** Sitemapin prioriteetti. */
   priority: number;
   /** Sembo/Trip.com-haun paikkakunta (Ylläs = Äkäslompolo koko verkostossa). */
@@ -58,8 +48,8 @@ export interface BarCity {
 }
 
 export const BAR_CITIES: BarCity[] = [
-  { slug: 'rovaniemi', city: 'Rovaniemi',  name: 'Rovaniemi',  img: BARS.whiskyBar,    priority: 0.8, stayQuery: 'Rovaniemi, Finland',     sisters: { dining: true,  nightlife: true  } },
-  { slug: 'levi',      city: 'Levi',       name: 'Levi',       img: BARS.apresSkiLevi, priority: 0.8, stayQuery: 'Levi, Finland',          sisters: { dining: true,  nightlife: true  } },
+  { slug: 'rovaniemi', city: 'Rovaniemi',  name: 'Rovaniemi',  priority: 0.8, stayQuery: 'Rovaniemi, Finland',     sisters: { dining: true,  nightlife: true  } },
+  { slug: 'levi',      city: 'Levi',       name: 'Levi',       priority: 0.8, stayQuery: 'Levi, Finland',          sisters: { dining: true,  nightlife: true  } },
   // Lisätty 12.9.2026, kun bars.ts kasvoi 27:stä 84 kohteeseen. Jokainen
   // ylittää neljän kohteen alarajan; kohdemäärä suluissa.
   { slug: 'yllas',      city: 'Ylläs',      name: 'Ylläs',      priority: 0.7, stayQuery: 'Äkäslompolo, Finland', sisters: { dining: true,  nightlife: true  } }, // 16

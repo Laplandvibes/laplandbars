@@ -3,13 +3,7 @@ import { useLocale } from '../i18n/useLocale';
 import { useTranslation } from 'react-i18next';
 import { BAR_CITIES } from '../data/barCities';
 
-/**
- * Ecosystem breadcrumb, rendered BELOW the hero (mounted once inside each
- * subpage's hero) so it reads as the first line of page content instead of a
- * bar wedged between the nav and the hero. Self-hides on home + unmapped
- * routes (shared/Breadcrumbs returns null there), so it can be mounted
- * unconditionally.
- */
+/** Murupolku alasivun yläosassa otsikon yläpuolella (PageHero). Piiloutuu itse etusivulla ja tuntemattomilla reiteillä. */
 export default function PageBreadcrumb() {
   const { t } = useTranslation('nav');
   const { locale, to } = useLocale();
@@ -31,10 +25,9 @@ export default function PageBreadcrumb() {
       lang={locale}
       to={to}
       labelMap={labelMap}
-      className="bg-night text-snow border-b border-white/10"
-      accentClassName="hover:text-vibe-pink hover:opacity-100"
-      // Alle 1024 px murupolku keskelle samalle akselille kuin keskitetty otsikko (Vesa 17.10.2026); tietokoneella vasen reuna ennallaan.
-      containerClassName="max-w-7xl mx-auto px-4 sm:px-6 max-lg:justify-center"
+      className="text-[#334155]"
+      accentClassName="hover:text-[#002F6C]"
+      containerClassName="p-0"
     />
   );
 }

@@ -20,7 +20,7 @@
 // routes.json × every locale is checked. Fix the text in pages.json, never the
 // prerender.
 
-import { readFileSync, writeFileSync, existsSync } from 'node:fs'
+import { mkdirSync, readFileSync, rmSync, writeFileSync, existsSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -108,3 +108,37 @@ if (ulkona.length) {
   process.exit(1)
 }
 console.log(`[gen-meta] ${tarkistettu} kuvausta prerender-ikkunassa (${routes.length} reittiä × ${LANGS.length} kieltä)`)
+
+// ---------------------------------------------------------------------------
+// Paikkakunnan sivun baarit staattiseen HTML:ään (25.12.2026). Sivun kortit tulevat datasta, joten ilman tätä HTML:ssä oli vain johdanto.
+// Tiedosto scripts/harvest/<kieli>/<slug>.json luetaan routes.jsonin kentällä harvestRecord (mode jsonFile). Ei versionhallinnassa.
+// ---------------------------------------------------------------------------
+const HARVEST = resolve(__dirname, 'harvest')
+rmSync(HARVEST, { recursive: true, force: true })
+const barsSrc = readFileSync(resolve(ROOT, 'src/data/bars.ts'), 'utf-8').replace(/\r\n/g, '\n')
+const alku = barsSrc.indexOf('export const bars')
+const lohko = barsSrc.slice(alku, barsSrc.indexOf('\n];', alku))
+const parit = []
+let nimi = null
+for (const m of lohko.matchAll(/\n    (name|city): (?:'((?:\\.|[^'\\])*)'|"((?:\\.|[^"\\])*)"),/g)) {
+  const v = (m[2] ?? m[3]).replace(/\\(.)/g, '$1')
+  if (m[1] === 'name') nimi = v
+  else if (nimi) { parit.push([nimi, v]); nimi = null }
+}
+const citySrc = readFileSync(resolve(ROOT, 'src/data/barCities.ts'), 'utf-8')
+const kylat = [...citySrc.matchAll(/\{ slug: '([^']+)',\s*city: '([^']+)'/g)].map((m) => [m[1], m[2]])
+let rivit = 0
+for (const lang of LANGS) {
+  const venues = JSON.parse(readFileSync(resolve(LOCALES, lang, 'pages.json'), 'utf-8')).bars.venues
+  mkdirSync(resolve(HARVEST, lang), { recursive: true })
+  for (const [slug, city] of kylat) {
+    const lista = parit.filter(([, c]) => c === city).map(([n]) => {
+      if (!venues[n]?.description) { console.error(`[gen-meta] ${lang}: baarin teksti puuttuu: ${n}`); process.exit(1) }
+      return `${n}. ${venues[n].type}. ${venues[n].description}`
+    })
+    if (!lista.length) { console.error(`[gen-meta] ${slug}: ei yhtään baaria`); process.exit(1) }
+    rivit += lista.length
+    writeFileSync(resolve(HARVEST, lang, `${slug}.json`), JSON.stringify(lista, null, 1) + '\n', 'utf-8')
+  }
+}
+console.log(`[gen-meta] paikkakuntien baarit staattiseen HTML:ään: ${kylat.length} sivua × ${LANGS.length} kieltä, ${rivit} riviä`)

@@ -1,29 +1,21 @@
 {
   "home": {
-    "title": "Missä Lappi oikeasti juo",
-    "description": "Baarit, panimot, jääbaarit, après-ski, cocktailit ja pubit, joissa suomalaiset oikeasti käyvät Lapissa. Riippumatonta toimitusta, ei esitettä.",
-    "eyebrow": "Suomen Lappi",
+    "title": "Baarit Lapissa, Levi, Rovaniemi ja after ski",
+    "description": "Baarit, pubit, panimot, jääbaarit ja after ski Lapissa paikkakunnittain. Aukioloajat, arviot ja kartta. Rovaniemi, Levi, Ylläs, Saariselkä ja muut.",
     "hero": {
-      "headlineLine1": "Lapin parhaat",
-      "headlineLine2": "baarit ja pubit",
-      "sub": "Lumesta veistetyt jääbaarit. Legendaariset après-ski-paikat. Lämpimät pubit, joiden ikkunoista näkyvät revontulet. Käsin valitut suosikit: kaikki ovat oikeasti olemassa.",
-      "subSummer": "Järvenrantaterassit ja kattobaarit keskiyön auringossa. Terassit, joilla on valoisaa puolenyön jälkeenkin, live-musiikkia ja kesäfestareita. Käsin valitut suosikit: kaikki ovat oikeasti olemassa.",
-      "ctaStay": "Etsi majoitus läheltä",
-      "ctaBrowse": "Selaa baareja"
+      "title": "Baarit Lapissa"
     },
     "heroCities": {
       "title": "Minne iltaa istumaan?",
-      "lead": "Rovaniemen ja kahdeksan tunturikylän baarit, lämpötila nyt ja revontulten mahdollisuus tänä yönä.",
+      "lead": "Näet Rovaniemen ja kahdeksan kylän baarit, lämpötilan ja revontulten mahdollisuuden tänä yönä.",
       "listLabel": "Paikkakunnat",
       "noWeather": "Säätietoja ei saatu juuri nyt.",
-      "pictured": "Kuvassa {{name}}",
-      "priceAt": "Hinnat ja vapaat huoneet: {{partner}}",
       "read": "Ilmatieteen laitos ja NOAA, luettu klo {{d}}",
-      "disclosure": "Kumppanilinkki: saamme pienen palkkion, jos varaat. Hinta ei nouse sinulle."
+      "disclosure": "Tämä on kumppanilinkki. Saamme varauksesta pienen palkkion, ja sinä maksat saman hinnan."
     },
     "featured": {
       "title": "Toimituksen poiminta",
-      "sub": "Käsin valitut baarit ja kokemukset, jotka määrittävät Lapin yöelämän.",
+      "sub": "Baareja eri puolilta Lappia.",
       "viewAll": "Kaikki baarit"
     },
     "categories": {
@@ -31,910 +23,459 @@
       "cards": [
         {
           "title": "Jääbaarit",
-          "desc": "Juo jäästä veistetyistä laseista baarissa, joka on rakennettu lumesta ja jäästä. Aidosti arktinen kokemus, joka rakennetaan uudelleen joka talvi."
+          "desc": "Baari, tuolit ja lasit ovat jäätä. Sisällä on noin −5 °C, joten pue lämpimästi."
         },
         {
-          "title": "Après-ski",
-          "desc": "Hullu Poro Areenan 1 700 hengen lavasta lämpimiin tunturipubeihin. Lapin après-ski on syystäkin legendaarinen."
+          "title": "After ski",
+          "desc": "Rinteen vierestä suoraan syömään, kuuntelemaan bändiä tai tanssimaan laskukengissä."
         },
         {
-          "title": "Live-musiikki",
-          "desc": "Open stage -jamit, bändit, karaokea hirsiladoissa. Lapin parhaat musiikki-illat alkavat, kun revontulet syttyvät."
+          "title": "Livemusiikki",
+          "desc": "Bändejä, avoimia lavoja ja karaokea. Tarkista ohjelma baarin omalta sivulta."
         }
       ]
     },
     "destinations": {
-      "title": "Selaa kohteittain",
-      "sub": "Valitse hiihtokeskus ja katso, mikä on auki tänä iltana.",
-      "statVenues": "Valittua kohdetta",
-      "statDestinations": "Kohdetta",
-      "statIceBars": "Jääbaaria"
+      "title": "Lapin baarit paikkakunnittain"
     },
     "stayBand": {
-      "kicker": "Yövy lähellä",
       "title": "Nuku kävelymatkan päässä baarista",
-      "sub": "Valitse, missä haluat juoda, ja varaa huone kulman takaa. Reaaliaikainen saatavuus Sembon kautta.",
-      "cardCtaLabel": "Yövy: {{city}}",
-      "browseCta": "Selaa hotelleja",
+      "sub": "Kun hotelli on lähellä, voit kävellä yöllä kotiin. Näet vapaat huoneet ja hinnat kumppanimme sivulla.",
       "subs": {
-        "rovaniemi": "Baarit + jääbaarit · lentokenttä lähellä",
-        "levi": "Hullu Poro après-ski · rinteen vieressä",
-        "yllas": "Lainio Snow Village · metsäpubit",
-        "saariselka": "Revontulipubit · Inari ja Kakslauttanen lähellä"
-      },
-      "disclaimer": "Hotellilinkit vievät kumppanimme Sembon sivulle. Saamme varauksesta pienen palkkion, eikä se maksa sinulle mitään lisää."
+        "rovaniemi": "Baareja keskustassa",
+        "levi": "Baareja rinteen vieressä",
+        "yllas": "Pubeja kahdessa kylässä",
+        "saariselka": "Pubeja kylän keskustassa"
+      }
     },
     "faq": {
-      "title": "Lapin baarit: kysymykset ja vastaukset",
-      "sub": "Mitä vierailijat kysyvät ennen baari-iltaa Suomen Lapissa.",
+      "title": "Lapin baarit. Kysymykset ja vastaukset",
       "items": [
         {
           "q": "Mikä on jääbaari Lapissa?",
           "a": "Jääbaari on tehty jäästä ja lumesta. Myös lasit ovat jäätä. Sisällä on noin −5 °C, joten pue lämpimästi. Useimmat rakennetaan joka talvi uudelleen, ja ne ovat auki joulukuusta kevääseen. Kemissä on sisällä jääbaari ympäri vuoden."
         },
         {
-          "q": "Mitkä ovat parhaat après-ski-baarit Levillä ja Ylläksellä?",
-          "a": "Levillä Hullu Poro Areena sijaitsee päärinteen juurella ja vetää kahteen kerrokseen jopa 1 700 ihmistä. Areenalla on kymmenen baaria ja kotimaisia esiintyjiä, ja myöhäiset tunnit jatkuvat Bar Ihkussa ja Pub Hölmölässä. Ylläksen puolella Selvä Pyy Äkäslompolon kylässä on tunturipäivän jälkeinen kokoontumispaikka, ja kun pubit hiljenevät, vuoro siirtyy Lapland Hotels Äkäshotellin yökerhoon. Hissit sulkeutuvat noin kello 16 ja baarit täyttyvät heti perään."
+          "q": "Missä Levillä ja Ylläksellä on after ski?",
+          "a": "Levillä mene Bar Ihkuun tai V'inkkariin rinteen juurelle. Hullu Poro Areenalla on keikkoja, ja sinne mahtuu 1 700 ihmistä. Ylläksellä Selvä Pyy on Äkäslompolossa ja Taiga Ylläsjärvellä. Hissien aikataulu vaihtelee, joten tarkista se samana päivänä."
         },
         {
           "q": "Saako Suomessa juoda alkoholia ulkona?",
           "a": "Kadulla ei saa juoda, kun olet kaupungissa tai kylässä. Puistossa saa, jos et häiritse muita. Baarissa ikäraja on 18. Alkossa alle 20-vuotias ei saa ostaa väkeviä juomia."
         },
         {
-          "q": "Mitkä ovat baarien tyypilliset aukioloajat Lapissa?",
-          "a": "Useimmat pubit aukeavat iltapäivällä ja tarjoilevat arkisin noin puolenyön asti, ja hiihtokeskuksissa perjantaisin ja lauantaisin suljetaan myöhemmin, usein klo 2 tai 4. Lupalainsäädäntö sallii alkoholin myynnin klo 1.30 asti, ja myöhempään tarjoiluun tarvitaan jatkoaikalupa. Ajat muuttuvat kauden mukaan: keskusten baarit ovat pitkään auki talven hiihtokuukausina ja lyhyemmin hiljaisina välisesonkeina, joten kannattaa tarkistaa suoraan kohteesta ennen lähtöä."
+          "q": "Milloin baarit ovat auki?",
+          "a": "Moni pubi avaa iltapäivällä. Anniskelu päättyy klo 1.30, mutta osa paikoista saa jatkaa klo 4.00 asti. Hiihtokeskuksissa baarit ovat auki pisimpään talvella. Syksyllä ja keväällä moni on kiinni, joten tarkista aukiolo ennen lähtöä."
         },
         {
-          "q": "Mitä paikallisia juomia kannattaa maistaa Lapissa?",
-          "a": "Etsi lakkalikööriä, joka tehdään lakasta eli hillasta. Marja kypsyy joka kesä vain muutaman viikon ajan, ja likööri tarjoillaan usein kylmänä tai drinkkiin sekoitettuna. Myös paikallinen pienpanimo-olut kannattaa etsiä käsiin: Lapland Brewery Rovaniemellä ja Tornion Panimo Torniossa panevat molemmat oluttaan arktisella vedellä. Klassikoksi käy Lapin Kulta, jonka panimo perustettiin Tornioon vuonna 1873, joskin tuotanto siirtyi Lahteen vuonna 2010. Koskenkorva puolestaan on suomalaisten arkinen viljaviina."
+          "q": "Mitä paikallista juomaa voi maistaa?",
+          "a": "Pyydä mustikka- tai puolukkamehua, jos et juo alkoholia. Rovaniemellä ja Torniossa on omat panimot, ja niiden olutta saa monesta baarista."
         },
         {
-          "q": "Mistä Suomessa voi ostaa alkoholia baarien ulkopuolelta?",
-          "a": "Ruokakaupat ja lähikaupat myyvät käymisteitse valmistettuja juomia, kuten olutta, siideriä ja mietoa viiniä, enintään 8,0 til-%:iin asti ja muulla tavalla valmistettuja juomia, kuten väkeviin pohjautuvia sekoitejuomia, enintään 5,5 til-%:iin asti, yleensä klo 21 asti. Kaikki tätä vahvempi, eli väkevät, vahvemmat viinit ja yli 8 prosentin oluet, myydään vain Alkossa, valtion ketjussa, joka on auki päiväsaikaan ja menee lauantaisin kiinni aikaisin. Useimmat Alkot ovat sunnuntaisin kiinni, mutta osa myymälöistä on ollut auki sunnuntaisin kesästä 2026 alkaen, joten tarkista lähimmän myymälän aukioloajat. Pienemmissä Lapin kylissä lähin Alko voi olla matkan päässä, joten kannattaa täydentää varastot ennen syrjäiselle mökille lähtöä."
+          "q": "Mistä alkoholia saa ostaa?",
+          "a": "Ruokakaupasta saa olutta, siideriä ja viiniä, joissa on enintään 8 prosenttia alkoholia. Kauppa myy niitä klo 9.00–21.00. Vahvempaa saa vain Alkosta. Alko sulkee aikaisin, ja moni myymälä on sunnuntaina kiinni. Pienestä kylästä voi olla pitkä matka lähimpään Alkoon."
         }
       ]
     },
     "related": {
-      "eyebrow": "Minne seuraavaksi",
       "title": "Suunnittele loput Lapin-matkastasi",
-      "sub": "LaplandBars on osa LaplandVibes-verkostoa. Kaikkeen juomien ympärillä nämä sisaroppaat menevät syvemmälle.",
       "links": [
         {
-          "anchor": "Lapin yöelämä ja myöhäiset baarit",
-          "desc": "Yökerhot, revontulibaarit ja mikä on auki, kun pubit sulkevat.",
+          "anchor": "Lapin yöelämä",
+          "desc": "Yökerhot ja paikat, jotka ovat auki myöhään.",
           "href": "https://laplandnightlife.com"
         },
         {
           "anchor": "Missä syödä Lapissa",
-          "desc": "Poroa, arktista fine diningia ja ravintolat, jotka paikalliset varaavat.",
+          "desc": "Ravintolat paikkakunnittain.",
           "href": "https://laplanddining.com"
         },
         {
-          "anchor": "Suunnittele Lapin-matkasi",
-          "desc": "Kaudet, kohteet ja miten koota koko matka yhteen.",
+          "anchor": "Suunnittele matka Lappiin",
+          "desc": "Milloin tulla, minne mennä ja miten perille pääsee.",
           "href": "https://laplandvisit.com"
         }
       ]
     }
   },
   "bars": {
-    "title": "Baarit Suomen Lapissa, Rukalla ja Syötteellä",
-    "description": "Baarit, joissa paikalliset oikeasti käyvät: Rovaniemi, Levi, Ylläs, Saariselkä, Ruka, Pyhä, Luosto, Salla ja Iso-Syöte. Aukiolot, hinnat ja arviot.",
+    "title": "Kaikki baarit ja pubit Lapissa, Rukalla ja Syötteellä",
+    "description": "Baarit ja pubit paikkakunnittain. Rovaniemi, Levi, Ylläs, Saariselkä, Ruka, Pyhä, Luosto, Salla ja Iso-Syöte. Aukiolot, hinnat ja arviot.",
     "hero": {
-      "title": "Baarit ja pubit",
-      "sub": "Jokainen tässä listattu baari on oikeasti olemassa, auki ja iltasi arvoinen. Ei maksettuja nostoja, ei täytesisältöä, vain Lapin, Rukan ja Syötteen todellinen baarikulttuuri."
+      "title": "Kaikki baarit ja pubit Lapissa, Rukalla ja Syötteellä",
+      "sub": "Valitse paikkakunta. Näet aukioloajat, arviot ja linkin baarin omalle sivulle. Baarit eivät maksa paikastaan listalla."
     },
-    "featuredBadge": "Toimituksen poiminta",
-    "venueWebsite": "Kohteen verkkosivu",
-    "checkBook": "Tarkista saatavuus ja varaa",
+    "venueWebsite": "Baarin oma sivu",
+    "checkBook": "Katso ajat ja varaa",
     "bookDirect": "Varaa suoraan",
     "stayBand": {
-      "headline": "Yövy kävelymatkan päässä baareista: {{city}}",
-      "sub": "Reaaliaikainen saatavuus Sembon kautta. Varaa suoraan, ei piilokuluja.",
-      "cta": "Hotellit: {{city}}"
+      "cta": "Katso hotellit ({{city}})"
     },
-    "disclaimer": "Hinnat ja aukioloajat vaihtelevat kausittain. Varmista aina suoraan kohteesta ennen vierailua. Tämä opas pidetään niin ajantasaisena kuin mahdollista, mutta se ei ole reaaliaikainen varausalusta.",
+    "disclaimer": "Hinnat ja aukioloajat muuttuvat kauden mukaan. Tarkista ne baarin omalta sivulta ennen lähtöä.",
     "cityVibes": {
-      "Rovaniemi": "Arktinen pääkaupunki pimeän tultua, pienpanimopubit, cocktailbaarit ja oikea jäästä rakennettu baari.",
-      "Levi": "Suomen après-ski-pääkaupunki. Hullu Poro Areenaan mahtuu 1 700 henkeä. Tunturi sulkeutuu klo 16 ja bileet alkavat 16:01.",
-      "Yllas": "Leviä rauhallisempi, lämpimämpi kuin missään muualla. Lämpimät tunturipubit, joissa paikalliset ja vierailijat sekoittuvat ilman poseerausta.",
-      "Saariselka": "Syrjäinen, pimeä ja yllättävän hyvin varustettu. Gastropub Giitussa on olutlista, jonka vuoksi kannattaa tulla näin pohjoiseen.",
-      "Ruka": "Kuusamon tunturikeskus Koillismaalla, ei Lapissa. Kolmetoista paikkaa itse keskuksessa: rinnebaareja, jääbaari, keilahallin baari ja kaksi yökerhoa.",
-      "Pyha": "Kuusi paikkaa tiiviissä tunturikeskuksessa: rinnepubeja, viinibaari ja urheilubaari. Useampi niistä on auki vain talvikaudella.",
-      "Luosto": "Seitsemän paikkaa yhden hotellikylän ympärillä: hotellibaareja, kotakahvila-baari Kerotien päässä ja hirsiravintola, jonka yleisölle avoimet illat ovat lipullisia tansseja elävän orkesterin tahtiin.",
-      "Salla": "Neljä paikkaa: hirsiravintola rinteiden juurella, after ski -pubi ja karaokea kahdessa muussa.",
-      "Iso-Syote": "Syötteen tuntureilla Pudasjärvellä, ei Lapissa. Viisi paikkaa: pubi, after ski -bistro, baari huipulla ja viiniravintola."
+      "Rovaniemi": "Pubeja ja cocktailbaareja keskustassa, panimo ja jääbaari kauempana.",
+      "Levi": "Baareja rinteen juurella. Hullu Poro Areenaan mahtuu 1 700 ihmistä.",
+      "Yllas": "Rauhallisempi kuin Levi. Pubeja on kahdessa kylässä.",
+      "Saariselka": "Pieni kylä, jossa pääset baarista toiseen kävellen.",
+      "Ruka": "Kuusamossa, Lapin rajan eteläpuolella. Rinnebaareja, karaokea ja kaksi yökerhoa.",
+      "Pyha": "Kuusi paikkaa pienessä hiihtokeskuksessa. Osa on auki vain talvella.",
+      "Luosto": "Seitsemän paikkaa pienessä kylässä. Mukana on yökerho ja kota metsässä.",
+      "Salla": "Neljä paikkaa, kolmessa lauletaan karaokea.",
+      "Iso-Syote": "Pudasjärvellä, Lapin rajan eteläpuolella. Viisi paikkaa rinteillä ja tunturin huipulla."
     },
     "venues": {
       "Café & Bar 21": {
         "type": "Cocktailbaari",
-        "description": "Rovakatu 21, keskellä Rovaniemen sydäntä. Kaupungin useimmin mainittu baari, päivällä kahvila, illalla cocktailbaari. Luovia juomia, harkittu viinilista, hienostunutta väkeä. Paikallisten ja vierailijoiden suosikki, kun haluaa jotain peruspubia enemmän.",
-        "highlights": [
-          "Luovat cocktailit",
-          "Viinivalikoima",
-          "Keskustan sijainti"
-        ]
+        "description": "Kahvila ja cocktailbaari Rovakadulla keskustassa. Päivällä voit tulla kahville ja syömään, illalla cocktailille."
       },
       "Uitto Pub": {
         "type": "Perinteinen pubi",
-        "description": "Legendaarinen rovaniemeläinen instituutio. \"Mukava, rento ja legendaarinen.\" Uitto on tarjonnut paikallisille laadukkaita oluita, drinkkejä, naposteltavaa ja ruokaa vuosikymmeniä. Ei poseerausta, vain hyvä suomalainen pubi, joka tekee sen mitä hyvän suomalaisen pubin kuuluukin.",
-        "highlights": [
-          "Paikallinen instituutio",
-          "Ruokalista",
-          "Hanaoluet"
-        ]
+        "description": "Pubi Korkalonkadulla. Tarjolla on hanaolutta, drinkkejä ja ruokaa."
       },
       "Nook Lounge": {
         "type": "Baari ja lounge",
-        "description": "Lämmin kahvilan ja baarin yhdistelmä, jossa hyvät juomat tehdään rauhassa ja keskustelut venyvät. Baarimikot tietävät mitä tekevät. Suosittu matkailijoiden keskuudessa: he ovat olleet jaloillaan koko päivän ja kaipaavat lämpimää, kiireetöntä ja hyvin valaistua paikkaa.",
-        "highlights": [
-          "Lounge-tunnelma",
-          "Käsintehdyt juomat",
-          "Pitkät illat"
-        ]
+        "description": "Kahvila ja baari samassa. Hyvä paikka istua rauhassa, kun olet kävellyt koko päivän."
       },
       "Bull Bar & Grill": {
         "type": "Grillibaari",
-        "description": "Sijaitsee Arctic City Hotel -rakennuksessa, amerikkalaistyylinen grillibaari, jossa on vilkas iltatunnelma. Hyviä hampurilaisia, kunnon drinkkejä, urheilua ruuduilla. Niitä paikkoja, jotka täyttyvät yhdeksän jälkeen ja pysyvät äänekkäinä myöhään.",
-        "highlights": [
-          "Grillimenu",
-          "Urheilubaari",
-          "Hotellin sijainti"
-        ]
+        "description": "Amerikkalaistyylinen grilli Arctic City Hotelin talossa. Tarjolla on hampurilaisia, ja urheilu näkyy ruuduilta."
       },
       "Ice Bar @ Arctic SnowHotel": {
-        "type": "Jääbaarielämys",
-        "description": "Rakennetaan alusta joka talvi: taiteilijat veistävät jääbaarin, ja jokainen kausi saa uuden teeman. Sijaitsee Arctic SnowHotelissa Lehtojärven rannalla, 30 minuuttia Rovaniemen keskustasta. Juomat tarjoillaan jäästä tehdyissä laseissa. Lämpötila: -5 °C sisällä. Lämpöhaalarit kuuluvat lippuun.",
-        "highlights": [
-          "Uusi teema vuosittain",
-          "Jäälasit",
-          "Lämpöhaalari mukana",
-          "-5 °C sisällä"
-        ],
+        "type": "Jääbaari",
+        "description": "Baari on tehty jäästä ja lumesta, ja juomat saa jäälaseissa. Se on Lehtojärvellä, noin puolen tunnin ajomatkan päässä Rovaniemeltä. Tarvitset lumihotellin lipun, joka maksaa 35 € aikuiselta ja 17 € lapselta. Hotellin vieraat eivät tarvitse lippua. Pue lämpimästi.",
         "tour": {
-          "label": "Jääbaarivierailu + lämpöhaalari",
-          "schedule": "Päivittäin 11:00–22:00 (15.12.–31.3.)",
-          "hint": "Opastettu Snowhotel-vierailu, sisältää jääbaarin.",
-          "priceFrom": "Live-hinta GetYourGuidessa"
+          "label": "Käynti lumihotellissa ja jääbaarissa",
+          "schedule": "Auki 15.12.–31.3. klo 11.00–22.00"
         }
       },
       "Hullu Poro Areena": {
-        "type": "Live-musiikkilava ja rinnejuhlat",
-        "description": "Levin iso sali päärinteen juurella. Kahteen kerrokseen mahtuu jopa 1 700 ihmistä, baareja on kymmenen ja tanssilattia on iso. Kotimaisia nimiä ja DJ:itä läpi hiihtokauden. Paikka on ollut auki vuodesta 2001.",
-        "highlights": [
-          "1 700 hengen tila",
-          "Kymmenen baaria, kaksi kerrosta",
-          "Rinteen vieressä",
-          "Auki vuodesta 2001"
-        ]
+        "type": "Yökerho ja keikkapaikka",
+        "description": "Yökerho ja keikkapaikka Levin kylässä. Sinne mahtuu 1 700 ihmistä, ja siellä on kymmenen baaria. Auki keikkailtoina, joten katso ohjelma etukäteen."
       },
       "Bar Ihku": {
         "type": "Yökerho ja baari",
-        "description": "Jo legenda Levin bilettäjille. Ihku on kerännyt vuosien varrella tarinoita myöhäisen yön sekoiluista Lapissa. Karaokea, tanssia, suomalaisia paikallisia ja kansainvälisiä hiihtäjiä samalla lattialla. Yksi niistä paikoista, joka näyttää tavalliselta kello 23 asti, sitten ymmärrät miksi siitä puhutaan.",
-        "highlights": [
-          "Myöhäisillan instituutio",
-          "Karaokeillat",
-          "Paikallisten suosikki"
-        ]
+        "description": "Levin yökerho, jossa lauletaan karaokea ja tanssitaan. Vilkkainta on myöhään illalla."
       },
       "Pub Hölmölä": {
         "type": "Pubi",
-        "description": "\"Levin hauskin pubi.\" Hölmölä tarjoaa parhaita panimo-oluita ja cocktaileja sekä mutkatonta baariruokaa. Lautapelit, pöytäjalkapallo ja biljardi ilmaiseksi käytössä. Pubi, joka ei ota itseään liian vakavasti. Juuri siksi se toimii.",
-        "highlights": [
-          "Lautapelit ja biljardi",
-          "Pienpanimo-oluet",
-          "Baariruoka",
-          "Mutkatonta"
-        ]
+        "description": "Pubi Levin kylässä. Voit pelata lautapelejä, pöytäjalkapalloa ja biljardia ilmaiseksi. Tarjolla on myös ruokaa."
       },
       "Bar Alakerta": {
         "type": "Live-musiikkibaari",
-        "description": "Aurinkoinen terassi, live-musiikkia ja legendaariset Open Stage Jamit sunnuntaisin. Alakerta vetää muusikkoja ja musiikin ystäviä, sekä paikallisia että vierailevia artisteja, jotka ovat kuulleet sunnuntaisessioista. Mutkaton ja lämmin: sitä tunnelmaa, joka syntyy, kun ihmiset oikeasti rakastavat sitä, mitä tekevät.",
-        "highlights": [
-          "Sunnuntain Open Stage Jamit",
-          "Live-musiikkia",
-          "Aurinkoinen terassi"
-        ]
+        "description": "Livemusiikkia ja aurinkoinen terassi Levillä. Sunnuntaina kuka tahansa voi nousta lavalle soittamaan."
       },
       "Pub Old Mates": {
         "type": "Brittipubi",
-        "description": "Aito brittityylinen pubi keskellä Suomen Lappia. Old Mates kaataa pintit kunnolla, näyttää jalkapalloa ja tarjoaa tutun ja mukavan nurkan niille, jotka sitä pitkän rinnepäivän jälkeen tarvitsevat. Parempi kuin useimmat Britannian pubit, koska suomalainen olut on oikeasti hyvää.",
-        "highlights": [
-          "Brittipubityyli",
-          "Urheilua ruuduilla",
-          "Pintit kunnolla"
-        ]
+        "description": "Brittityylinen pubi Levillä. Ruuduilta näkee jalkapalloa ja muuta urheilua."
       },
       "Selvä Pyy": {
         "type": "Pubi ja ravintola",
-        "description": "Äkäslompolon kylän vakiopubi vanhassa kauppakeskuksessa, Ylläksen puolella. Selvä Pyy tarjoaa pienpanimo-olutta, cocktaileja ja kunnon suomalaista pubiruokaa lämpimässä ja rennossa tunnelmassa. Tuntureilla vietetyn päivän jälkeen tänne kerääntyvät paikalliset ja hiihtäjät, ei poseerausta, vain hyviä juomia ja helppoa seuraa.",
-        "highlights": [
-          "Äkäslompolon kylä",
-          "Pienpanimo-oluet",
-          "Suomalainen pubiruoka",
-          "Vanha kauppakeskus"
-        ]
+        "description": "Pubi Äkäslompolon vanhassa ostoskeskuksessa. Tarjolla on pienpanimoiden olutta, cocktaileja ja pubiruokaa."
       },
       "Pirtukellari Night Club": {
         "type": "Yökerho",
-        "description": "Lapland Hotels Äkäshotellin yökerho, samassa rakennuksessa Pirtukirkko-ravintolan kanssa. Kun pubit hiljenevät, meno siirtyy alakertaan: DJ:itä, tanssia ja lattia, joka täyttyy sesonkiaikaan nopeasti.",
-        "highlights": [
-          "Lapland Hotels Äkäshotellissa",
-          "DJ:t ja tanssi",
-          "Myöhäiset viikonloput"
-        ]
+        "description": "Yökerho Äkäshotellin alakerrassa Äkäslompolossa. Se on auki hiihtokaudella viikonloppuisin. Kysy aukiolo hotellista."
       },
       "Gastropub Giitu": {
-        "type": "Gastropubi ja pienpanimo-olut",
-        "description": "Saariselän paras baari, kunnon gastropubi, jossa on vaikuttava pienpanimovalikoima ja ruokalista, joka ylittää selvästi tavallisen pubiruoan. Giitu tarjoaa lappilaisia annoksia ja vaihtuvaa hanavalikoimaa. Tunnelma on lämmin, moderni ja juuri sitä mitä haluat revontulijahdin jälkeen.",
-        "highlights": [
-          "Pienpanimovalikoima",
-          "Lappilainen keittiö",
-          "Moderni gastropubi"
-        ]
+        "type": "Pubi ja ravintola",
+        "description": "Pubi ja ravintola Saariselällä. Hanassa on vaihtuvia pienpanimo-oluita, ja listalla on lappilaista ruokaa."
       },
       "Lapland Brewery": {
         "type": "Panimo ja pubi",
-        "description": "Rovaniemen oma panimo Teollisuustiellä, lyhyen ajomatkan päässä keskustasta. Oluen voi juoda pubissa tankkien vieressä. Avoin panimokierros on tiistaina ja perjantaina klo 17:00 ja 18:30. Se maksaa 25 €, ja maistelu kuuluu hintaan.",
-        "highlights": [
-          "Omia oluita",
-          "Pubi tankkien vieressä",
-          "Panimokierros 25 €"
-        ],
+        "description": "Rovaniemen oma panimo Teollisuustiellä, lyhyen ajomatkan päässä keskustasta. Oluen voi juoda pubissa tankkien vieressä. Avoin panimokierros on tiistaina ja perjantaina klo 17.00 ja 18.30. Se maksaa 25 €, ja maistelu kuuluu hintaan.",
         "tour": {
           "label": "Panimokierros ja maistelu, 25 €",
-          "schedule": "Tiistaina ja perjantaina klo 17:00 ja 18:30",
-          "hint": "Osta lippu panimon verkkokaupasta.",
+          "schedule": "Tiistaina ja perjantaina klo 17.00 ja 18.30",
           "directLabel": "Varaa panimon sivulla"
         }
       },
       "Public House Sohva": {
         "type": "Olutravintola",
-        "description": "Lämmin ja avulias olutravintola Levin pääkadulla. Sohva on niitä paikkoja, jonne mennään yhdelle ja lähdetään kolmen tunnin päästä. Hyvä olutvalikoima, kelpo ruoka, ystävällinen palvelu. Päivän väki sulautuu suoraan illan väkeen.",
-        "highlights": [
-          "Pääkadun sijainti",
-          "Olutvalikoima",
-          "Ruokalista"
-        ]
+        "description": "Olutravintola Levin pääkadulla. Tarjolla on paljon oluita ja ruokaa."
       },
       "Kauppayhtiö": {
         "type": "Baari ja livemusiikki",
-        "description": "Valtakatu 24 on yhtä aikaa baari, kauppahalli ja taidegalleria. Keittiöstä tulee puu-uunipizzaa ja burgereita, DJ:t soittavat yömyöhään, käytettyjä huonekaluja on myynnissä ja seinillä on katu- ja pop-taiteen Edge Gallery. Mikään muu Rovaniemellä ei tunnu ihan tältä.",
-        "highlights": [
-          "DJ:t ja livemusiikki",
-          "Puu-uunipizza",
-          "Katutaidegalleria"
-        ]
+        "description": "Baari ja ravintola Valtakadulla. Tarjolla on pizzaa ja burgereita, ja iltaisin on DJ tai livemusiikkia. Voit ostaa vanhoja huonekaluja ja katsoa katutaidetta."
       },
       "Rovaniemen Oluthuone": {
-        "type": "Olutbaari",
-        "description": "Oluthuone Rovaniemen kävelykadulla: lämmin olutravintola, jonka valikoimassa on runsaasti sekä kotimaisia että tuontioluita, lisäksi cocktaileja ja pientä purtavaa. Kesällä avautuvat terassi ja olutpuutarha yöttömän yön aikaan. Suoraviivainen ja hyvin hoidettu paikka, jonne paikalliset palaavat.",
-        "highlights": [
-          "Laaja olutvalikoima",
-          "Kesän olutpuutarha",
-          "Kävelykadun varrella"
-        ]
+        "type": "Olutravintola",
+        "description": "Olutravintola kävelykadulla. Listalla on suomalaisia ja ulkomaisia oluita. Kesällä terassi on auki."
       },
       "MustaKissa Kuppila": {
         "type": "Cocktailbaari",
-        "description": "Pieni ja kodikas kolo käsityöcocktaileille ja paikalliselle oluelle, ja juomissa painottuvat arktiset ja sesongin maut. MustaKissa toimii myös galleriana ja keikkapaikkana: seinillä vaihtuvia näyttelyitä, joinakin iltoina livemusiikkia. Sellainen rauhallinen paikka, jota vakioasiakkaat vähän varjelevat.",
-        "highlights": [
-          "Arktiset kausicocktailit",
-          "Paikallista pienpanimoa",
-          "Galleria ja keikat"
-        ]
+        "description": "Pieni cocktailbaari Rovaniemellä. Juomissa on pohjoisen marjoja ja yrttejä. Seinillä on näyttelyitä, ja joinain iltoina on keikkoja."
       },
       "Pub Sarvi": {
-        "type": "Perinteinen pubi",
-        "description": "Lämmin, puuverhoiltu kaupunginosapubi poissa keskustan ruuhkista. Hanassa pienpanimo-oluita, rehellisiä shotteja ja säännöllisesti livemusiikkia, joka vetää paikalle toisensa nimeltä tuntevia kanta-asiakkaita. Teeskentelemätön ja helppo, sellainen pubi, johon asetutaan illaksi eikä vain poiketa.",
-        "highlights": [
-          "Pienpanimo hanasta",
-          "Livemusiikkia",
-          "Kaupunginosan oma"
-        ]
+        "type": "Pubi",
+        "description": "Pubi keskustan ulkopuolella. Hanassa on pienpanimoiden olutta, ja usein on livemusiikkia."
       },
       "Roy Club": {
         "type": "Karaokebaari ja yökerho",
-        "description": "Rovaniemen legendaarinen karaokebaari ja yökerho, toiminut vuodesta 1985. Kaksi kerrosta: toisessa tartutaan mikkiin, toisessa mennään tanssilattialle. Ovet aukeavat myöhään ja menevät kiinni vielä myöhemmin, ja tänne rovaniemeläinen ilta tapaa päättyä, suunnitteli sitä tai ei.",
-        "highlights": [
-          "Karaokea vuodesta 1985",
-          "Kaksi kerrosta",
-          "Auki myöhään"
-        ]
+        "description": "Karaokebaari ja yökerho Maakuntakadulla Rovaniemellä. Se on toiminut vuodesta 1985 ja on auki joka yö."
       },
       "V'inkkari": {
         "type": "After ski -baari",
-        "description": "Levin after ski -instituutio rinteiden juurella, tunnettu Lappia laajemmalti. Hiihtokauden aikana livebändejä soittaa lähes päivittäin ja porukka päätyy tanssimaan pöydillä monot jalassa. Iltapäivällä leppoisa, illalla äänekäs ja täysi: puhdasta Levin afteria.",
-        "highlights": [
-          "Livebändejä päivittäin",
-          "Rinteen juurella",
-          "Tanssia monoissa"
-        ]
+        "description": "Baari Levin rinteiden juurella. Hiihtokaudella siellä soittaa bändejä, ja laskukengissä saa tanssia."
       },
       "Restaurant Tuikku": {
-        "type": "Tunturiravintola ja after ski",
-        "description": "Levin vanhin tunturihuipun ravintola istuu laella, josta avautuu panoraama Länsi-Lapin tuntureille. Perille pääsee suksilla, moottorikelkalla, kävellen tai helikopterilla huipputietä pitkin. Päivällä lounasta, iltapäivällä talvikauden aikana \"Master of After Ski\".",
-        "highlights": [
-          "Panoraama laelta",
-          "Suksilla tai helikopterilla",
-          "Legendaarinen after ski"
-        ]
+        "type": "Tunturiravintola",
+        "description": "Ravintola Levitunturin päällä. Päivällä on lounasta, ja hiihtokaudella iltapäivän after ski. Ylös pääset suksilla, kävellen tai autotietä."
       },
       "Bar Kaappi": {
         "type": "After ski -baari",
-        "description": "Loungehenkinen after ski -baari keskellä Ylläsjärven kylää: laaja juomalista, erikoisoluita ja cocktaileja sekä kuuluisa Hattivatti-mocktail, jota perheet tulevat hakemaan ennen kello 22:ta. Talvella ohjelmassa on livemusiikki-iltoja ja pubivisoja. Ulkona on Napapiirin sankarit -elokuvien Ford Sierra.",
-        "highlights": [
-          "Hattivatti-mocktail",
-          "Erikoisoluet ja cocktailit",
-          "Keikkoja ja visoja"
-        ]
+        "description": "Baari Ylläsjärven kylässä. Tarjolla on oluita, cocktaileja ja alkoholittomia drinkkejä. Talvella on musiikki-iltoja ja tietovisoja."
       },
       "Teerenpesä": {
         "type": "Ravintola, pubi ja yökerho",
-        "description": "Kolme paikkaa saman hirsikaton alla Saariselän keskustassa: lappilainen ravintola, joka tekee sesongin pohjoisia annoksia, urheilupubi ruutuineen, tikkoineen ja biljardipöytineen sekä yökerho, jossa pyörivät sekä perinteiset paritanssit että diskolattia. Mitä porukka illalta haluaakin, se löytyy täältä.",
-        "highlights": [
-          "Kolme paikkaa yhdessä",
-          "Lappilainen keittiö",
-          "Tanssit ja disko"
-        ]
+        "description": "Ravintola, pubi ja yökerho samassa talossa Saariselän keskustassa. Pubissa on biljardia, tikkaa ja urheilua ruuduilta. Talvella disko on auki joka ilta klo 21.00–1.30."
       },
       "Bar Ihku Ruka": {
         "type": "Karaokebaari ja yökerho",
-        "description": "Karaokebaari, yökerho ja after ski -paikka Scandic Rukahovi -hotellissa Rukan kylässä. Rinnebaari ja terassi avautuvat iltapäivällä, karaokea lauletaan joka ilta ja yökerho on auki perjantaina ja lauantaina. Talossa on myös viikoittaiset visa- ja bingoillat, ja pöytiä voi varata ennakkoon.",
-        "highlights": [
-          "Karaokea joka ilta",
-          "After ski -terassi rinteen vieressä",
-          "Yökerho pe–la"
-        ]
+        "description": "Karaokebaari ja yökerho Scandic Rukahovissa Rukan kylässä. Terassi on rinteen vieressä. Karaokea lauletaan joka ilta, ja yökerho on auki perjantaina ja lauantaina."
       },
       "Ravintola Zone": {
         "type": "Yökerho ja livemusiikkiravintola",
-        "description": "Ravintola Rukan kylässä: päivällä aamiaista, lounasta ja grilliruokaa, illalla musiikki- ja tanssipaikka. Oma sivu kertoo yli 100 live-illasta vuodessa, vakiintuneista suomalaisartisteista uudempiin nimiin, ja karaoke alkaa joka ilta klo 21. Katolla on Panorama Terrace, jonka voi varata yksityiskäyttöön.",
-        "highlights": [
-          "Yli 100 live-iltaa vuodessa",
-          "Karaoke klo 21 joka päivä",
-          "Grillikeittiö klo 04 asti"
-        ]
+        "description": "Ravintola Rukan kylässä. Päivällä saat aamiaista, lounasta ja grilliruokaa. Illalla on keikkoja ja tanssia, ja karaoke alkaa klo 21.00."
       },
       "Rinneravintola Piste": {
         "type": "Rinnebaari",
-        "description": "Rinneravintola ja baari Rukan eturinteiden juurella. Oma sivu kertoo kylmistä ja kuumista juomista sekä ruoasta. Rukan Spring Break -sivu kutsuu paikkaa hiihtokeskuksen juhlainstituutioksi ja maamerkiksi: musiikkia soi koko päivän, ja terassilta näkee rinteille ja kevään lammenylitystapahtumiin.",
-        "highlights": [
-          "Eturinteiden juurella",
-          "Terassi rinteiden yllä",
-          "Musiikkia koko päivän sesongissa"
-        ]
+        "description": "Ravintola ja baari Rukan eturinteiden juurella. Terassilta näet rinteille, ja musiikki soi päivällä."
       },
       "Hanki Baari": {
         "type": "Baari",
-        "description": "Baari ja ravintola Rukan kylässä, joka kutsuu itseään paikalliseksi olohuoneeksesi arktisella alueella. Oma sivu listaa paikallisia oluita, käsityöjuomia, viinejä ja kahvia yksinkertaisen ruoan rinnalla, ja talven ohjelmassa kiertää vaihtuvia live-artisteja ja DJ:itä folkista vaihtoehtomusiikkiin. Koirat ovat tervetulleita, eikä pöytävarauksia oteta.",
-        "highlights": [
-          "Paikallisia oluita ja käsityöjuomia",
-          "Livemusiikkia ja DJ-iltoja",
-          "Koirat tervetulleita"
-        ]
+        "description": "Baari Rukan kylässä. Tarjolla on paikallista olutta, viiniä, kahvia ja ruokaa. Talvella siellä soittaa artisteja ja DJ:itä. Koiran voi ottaa mukaan, mutta pöytää ei voi varata."
       },
       "Lobby Bar Scandic Rukahovi": {
         "type": "Hotellin aulabaari",
-        "description": "Scandic Rukahovi -hotellin aulabaari Rukan kylän keskustassa. Hotellin oma sivu kuvaa sitä kodikkaaksi paikaksi virkistäville juomille ja pienelle purtavalle, ja urheilu näkyy isolta ruudulta. Kahvilapalvelu alkaa aamulla klo 7 ja baari on auki pikkutunneille.",
-        "highlights": [
-          "Urheilu isolta ruudulta",
-          "Juomia ja pientä purtavaa",
-          "Auki klo 01:30 asti"
-        ]
+        "description": "Hotellin aulabaari Rukan kylän keskellä. Kahvia saa aamulla klo 7.00 alkaen, ja urheilu näkyy isolta ruudulta."
       },
       "Restaurant Colorado Ruka": {
         "type": "Grillibaari",
-        "description": "Amerikkalaistyylinen grilliravintola ja baari Rukan kävelykeskustassa. Oma sivu yhdistää ruokaan rockmusiikin ja kuvaa viereistä baaria, jossa on livemusiikkia lähes joka viikko hiihtokauden aikana, pelejä, biljardia ja aurinkoterassi. Lihat grillataan hiiliuunissa ja burgerpihvit tehdään talossa.",
-        "highlights": [
-          "Livemusiikkia lähes joka viikko hiihtokaudella",
-          "Urheiluruudut ja biljardi",
-          "Aurinkoterassi"
-        ]
+        "description": "Amerikkalaistyylinen grilli ja baari Rukan kylässä. Liha paistetaan hiiliuunissa. Baarissa on biljardia, ja hiihtokaudella on livemusiikkia lähes joka viikko."
       },
       "Monomesta": {
         "type": "Rinnebaari",
-        "description": "Rinnebaari ja terassi Pessarin rinteiden juurella suojaisassa laaksossa. Perille pääsee vain suksilla ja voimassa olevalla hissilipulla, autotietä ei ole. Rukan omat sivut kutsuvat paikkaa legendaariseksi terassiksi ja kuvaavat after ski -terassia, jolle mahtuu jopa tuhat vierasta: Spring Breakin aikana ohjelmassa on live-esiintyjiä, DJ:itä, useita baareja ja oheiskilpailuja. Päivänäytökset ovat maksuttomia ja anniskelualue on K-18.",
-        "highlights": [
-          "Perille vain suksilla",
-          "Terassille jopa tuhat",
-          "After ski -lava"
-        ]
+        "description": "Terassi Pessarin rinteiden juurella Rukalla. Sinne pääsee vain suksilla tai laudalla, ja tarvitset hissilipun. Keväällä on keikkoja. Anniskelualueen ikäraja on 18. Jos juot, muista, että sinun pitää laskea takaisin."
       },
       "Ski Booster": {
         "type": "Baari, kahvila ja grilli",
-        "description": "Baari, kahvila ja grilli Rukan Vuosselissa, rekisteröity pubi- ja baaritoiminnaksi yhtiölle Ruka Booster Oy. Alkuviikosta paikka on kiinni, ja perjantai- ja lauantai-iltaisin ollaan auki myöhään.",
-        "highlights": [
-          "Baari, kahvila ja grilli",
-          "Myöhäiset pe–la-illat",
-          "Kiinni ma–ti"
-        ]
+        "description": "Baari, kahvila ja grilli Vuosselissa Rukalla. Tarkista aukiolo ennen lähtöä."
       },
       "Rukan Salonki Ice Bar": {
         "type": "Jääbaari",
-        "description": "Kokonaan jäästä rakennettu baari Rukan Salonki Chaletsilla järven rannalla Rukan kylän ulkopuolella. Tarjolla on sekä kuumia että kylmiä juomia: kaakaota ja höyryävää mehua lämmittelyyn tai jääkylmiä cocktaileja ja mocktaileja.",
-        "highlights": [
-          "Rakennettu jäästä",
-          "Cocktailit ja mocktailit",
-          "Myös kuumia juomia"
-        ]
+        "description": "Jääbaari järven rannalla Rukan kylän ulkopuolella. Tarjolla on kaakaota, kuumaa mehua ja cocktaileja. Osa juomista on alkoholittomia."
       },
       "CAMP Kitchen & Bar": {
         "type": "Ravintolabaari",
-        "description": "Ravintola ja baari Rukan Vuosselin puolella Ruka Valleyssa. Oma sivu kuvaa kansainvälistä ruokaa ”Turusta Thaimaahan, Nuorgamista New Yorkiin” juomien kera, ja baari on nimetty jo paikan omaan nimeen.",
-        "highlights": [
-          "Baari paikan omassa nimessä",
-          "Kansainvälinen ruokalista",
-          "Ruka Valleyssa Vuosselissa"
-        ]
+        "description": "Ravintola ja baari Ruka Valleyssa. Listalla on ruokaa Suomesta ja muualta maailmasta."
       },
       "Rukan keilahalli": {
         "type": "Keilahallin baari",
-        "description": "Keilahalli Rukan kylän Kumpare-kauppakeskuksen alimmassa kerroksessa, portaat alas infopisteen ja Subwayn välistä. Oma sivu kertoo baarin laajasta ja edullisesta juomavalikoimasta. Lisäksi on kaksi biljardipöytää ja kolme tikkataulua.",
-        "highlights": [
-          "Baari Kumpare-kauppakeskuksessa",
-          "Kaksi biljardipöytää ja kolme tikkataulua",
-          "Hohtokeilausradat"
-        ]
+        "description": "Keilahalli ja baari Kumpare-ostoskeskuksen alakerrassa. Siellä on myös kaksi biljardipöytää ja kolme tikkataulua."
       },
       "Rukan Olkkari": {
         "type": "After ski -kahvilabaari",
-        "description": "Kahvilaravintola Rukan Vuosselissa, jonka oma tunnuslause on ”Rinteestä suoraan sohvalle”. Sivu listaa kuumat juomat, suolaiset ja makeat vohvelit, ruoan, after ski -juomat ja karaoken, ja talo hoitaa myös pitopalvelua. Listalla on burgereita, kasvisannoksia, ranskalaisia ja alkuruokia. Lemmikit ovat tervetulleita.",
-        "highlights": [
-          "After ski -juomat",
-          "Karaoke",
-          "Lemmikit tervetulleita"
-        ]
+        "description": "Kahvila ja baari Vuosselissa Rukalla. Tarjolla on vohveleita, burgereita ja kuumia juomia, ja illalla voi laulaa karaokea. Lemmikin saa ottaa mukaan."
       },
       "Hotelli-ravintola Rukatonttu": {
         "type": "Hotelliravintolan baari",
-        "description": "Hotelliravintola lasitetulla terassilla Talvijärven rannalla, 650 metriä Rukan kylän keskustasta ja noin 20 metriä lähimmästä rinteestä ja ladusta. Ravintolaan ja terassille mahtuu 120 henkeä. Oman sivun ”Ravintola & baari” -osio kertoo, että after ski vietetään ravintolan takan äärellä.",
-        "highlights": [
-          "Ski-in ski-out",
-          "After ski takan äärellä",
-          "Lasitettu terassi, 120 paikkaa"
-        ]
+        "description": "Hotellin ravintola ja baari Talvijärven rannalla, 650 metriä Rukan kylästä. Rinne ja latu ovat vieressä. Voit istua takan ääressä."
       },
       "TunturiPUB": {
         "type": "Pubi",
-        "description": "Tunturi Pub on Iso-Syötteen eturinteiden alla, muutaman kymmenen metrin päässä KIDE Hotelista, ja se toimii samoissa tiloissa Tunturi Market -päivittäistavarakaupan kanssa: yhtiön oma sivu puhuu ”samoissa tiloissa toimiva ravintola Tunturi Pub”. Keittiö tekee pizzaa, burgereita, salaatteja ja pienempää purtavaa sekä oman lastenlistan, joko paikan päällä syötäväksi tai ennakkoon tilattuna mukaan. Hiihtokeskuksen ravintolasivu listaa kylmät hanajuomat ja vegaanivaihtoehdot, ja pubin oma sivu kertoo, että illan voi luvan kanssa viettää myös märempien tunnelmien parissa. Nurkassa on pino lautapelejä.",
-        "highlights": [
-          "Samat tilat Tunturi Market -kaupan kanssa",
-          "Kylmät hanajuomat (isosyote.fi)",
-          "Lautapelit nurkassa"
-        ]
+        "description": "Pubi Iso-Syötteen eturinteiden juurella, samassa talossa ruokakaupan kanssa. Tarjolla on pizzaa, burgereita ja lasten annoksia. Voit myös pelata lautapelejä."
       },
       "Bistoria Iso-Syöte": {
         "type": "Ravintolabaari",
-        "description": "Bistoria on KIDE Hotelin yhteydessä toimiva ravintola Iso-Syötteen juurella: aamiainen ja illallinen sekä oman sivun sanoin rento baari iltaan, lounas ryhmille ennakkovarauksella. Keittiö yhdistää paikalliset raaka-aineet kansainvälisiin, italialaisvivahteisiin annoksiin ja listaa liha-, kasvis- ja gluteenittomat vaihtoehdot. Viinilista kulkee lasista pulloon 8,80 eurosta alkaen. Hiihtokeskuksen ravintolasivu mainitsee lisäksi ulkoterassin ja loungetilan.",
-        "highlights": [
-          "Baari KIDE Hotelin yhteydessä",
-          "Viiniä lasiin 8,80 eurosta",
-          "Ulkoterassi ja lounge (isosyote.fi)"
-        ]
+        "description": "Ravintola ja baari KIDE Hotelissa Iso-Syötteen juurella. Tarjolla on aamiaista ja illallista, ja listalla on italialaisia makuja. Ryhmä voi tilata lounaan."
       },
       "Pärjä Ski Bistro": {
         "type": "After ski -bistro",
-        "description": "Pärjä Ski Bistro on aivan hissien vieressä Iso-Syötteen takarinteillä. Oma sivu nimittää paikkaa nimellä ”Iso-Syötteen after ski taivas” ja lupaa ruokaa, juomaa ja ohjelmaa. Lista jakautuu burgereihin, pizzoihin, kansainvälisiin annoksiin, lastenlistaan ja jälkiruokiin, ja hiihtokeskuksen ravintolasivun mukaan tarjolla on myös ribsejä, siipiä ja vegaanivaihtoehtoja. Terassille paistaa kevätillan aurinko.",
-        "highlights": [
-          "Takarinteiden hissien vieressä",
-          "Iso-Syötteen after ski -paikka",
-          "Terassilla kevätillan aurinko"
-        ]
+        "description": "Bistro hissien vieressä Iso-Syötteen takarinteillä. Tarjolla on burgereita, pizzaa ja lasten annoksia. Keväällä terassille paistaa ilta-aurinko."
       },
       "Ravintola Hilltop": {
         "type": "Tunturihuipun ravintolabaari",
-        "description": "200-paikkainen panoraamaravintola Hilltop Hotelin ylimmässä kerroksessa Iso-Syötteen laella. Keittiö yhdistää omin sanoin puhtaat pohjoiset maut paikallisiin raaka-aineisiin: metsäsieniin, marjoihin ja lähialueen poroon. Sama tila toimii Cafe Hilltopina klo 10:30–18:00, ja kohdelistauksen kuvatekstissä näkyy baari- ja aulatila ravintolan sisäänkäynnin vieressä.",
-        "highlights": [
-          "200 paikkaa tunturin laella",
-          "Pohjoiset raaka-aineet: metsäsienet, marjat, poro",
-          "Cafe Hilltop klo 10:30–18 samassa tilassa"
-        ]
+        "description": "Ravintola hotellin ylimmässä kerroksessa Iso-Syötteen huipulla. Listalla on sieniä, marjoja ja poroa. Päivällä sama sali on kahvila."
       },
       "Restaurant Kotva": {
-        "type": "Fine dining -viiniravintola",
-        "description": "Pieni pohjoismaisen gastronomian ravintola Pikku-Syötteen laella, osa Ski Resort & Hotel Pikku-Syötettä. Annokset rakentuvat alueen raaka-aineiden ympärille. Juomalista on ravintolan omin sanoin harkittu kokoelma yllättäviä pientuottajien viinejä ja suomalaisia juomia. Tarjolla on vain illallinen, perjantaisin ja lauantaisin, ja vain paikan ilmoittaman kauden aikana.",
-        "highlights": [
-          "Pientuottajien viinit ja suomalaiset juomat",
-          "Kolme ruokalajia 59 €, viisi 79 €",
-          "Pikku-Syötteen laella"
-        ]
+        "type": "Ravintola ja viinit",
+        "description": "Pieni ravintola Pikku-Syötteen huipulla. Tarjolla on usean ruokalajin illallisia ja viinejä. Se on auki vain osan vuodesta, joten varaa etukäteen."
       },
       "Hanki Baari Pyhä": {
         "type": "Rinnebaari (talvikausi)",
-        "description": "Baari Pyhän Pohjoisrinteiden alapäässä. Oma sivu lupaa yksinkertaista ruokaa, juomia, paikallisia oluita, laadukkaita viinejä ja kahvia. Talvikaudella tapahtumakalenterissa on artisteja ja DJ:itä lähes joka viikonloppu, folkista ja suomiräpistä vaihtoehtomusiikkiin. Klo 21 jälkeen K-18, paitsi alaikäiset vanhemman seurassa; tapahtumaillat ovat aina K-18. Auki jälleen joulukuussa 2026.",
-        "highlights": [
-          "Rinteen juurella Pohjoisrinteillä",
-          "Paikallisia oluita ja live-artisteja lähes joka viikonloppu talvikaudella",
-          "K-18 klo 21 jälkeen"
-        ]
+        "description": "Baari Pyhän pohjoisrinteiden juurella, auki talvella. Tarjolla on olutta, viiniä, kahvia ja ruokaa. Usein viikonloppuna on keikka. Klo 21.00 jälkeen ikäraja on 18, ellei vanhempi ole mukana."
       },
       "Mesta": {
         "type": "Rinnebaari",
-        "description": "Baari ja terassi keskellä rinteitä Hotel Kultakeron vieressä, näkymät Lapin maisemaan auringonnoususta revontuliin. Pyhän oma matkailusivu listaa paikan otsikoiden Bar/After ski ja rinneravintola alle ja puhuu mauista, musiikista ja maisemista. Saman sivuston tapahtumasivu paikantaa sen Hotel Pyhätunturin parkkialueen perälle Kultakero 2 -rakennuksen viereen ja kutsuu sitä paikaksi rentoutua juomien ja pubiruoan äärellä.",
-        "highlights": [
-          "Terassi tunturinäkymin",
-          "Musiikkia",
-          "Pubiruokaa"
-        ]
+        "description": "Baari ja terassi rinteiden keskellä Pyhällä, Hotel Kultakeron vieressä. Tarjolla on juomia ja pubiruokaa."
       },
       "Pyhä Dreams Wine Bar": {
         "type": "Viinibaari",
-        "description": "Viinibaari Pyhä Dreams -maisemamökissä Pyhätunturin huipulla, jonne noustaan maisemahissillä. Kesäkausi kulkee 19.6.2026 alkaen syyskuun 20. päivään ja talvikausi marraskuun lopusta noin vappuun. Paikka järjestää myös opastetun viinimaistelun enintään kahdeksan hengen ryhmille: viisi valko-, puna- ja kuohuviiniä suolaisten ja makeiden suupalojen kanssa, kesto noin kaksi tuntia. Tilat ovat rajalliset, joten ennakkovaraus kannattaa.",
-        "highlights": [
-          "Tunturin huipulla, maisemahissin päässä",
-          "Opastettu viinimaistelu 5 viinillä, max 8 hlöä",
-          "Hissilippu ei sisälly maisteluun"
-        ]
+        "description": "Viinibaari Pyhätunturin huipulla. Ylös pääsee maisemahissillä. Voit varata viinimaistelun, joka kestää noin kaksi tuntia. Tilaa on vähän, joten varaa ajoissa."
       },
       "CAMP Kitchen & Bar PYHÄ": {
         "type": "Hotelliravintolan baari",
-        "description": "Ravintola ja baari Hotel Pyhätunturin vieressä. Talo kuvaa annostensa kulkevan Turusta Thaimaahan ja Nuorgamista New Yorkiin. Panoraamaikkunat avautuvat tunturimaisemaan, ja Pyhän matkailusivun mukaan tänne voi poiketa päivän päätteeksi yhdelle juomalle tai jäädä koko illalliselle. Koirat ovat tervetulleita, ja pöytävaraukset ja lahjakortit onnistuvat.",
-        "highlights": [
-          "Hotel Pyhätunturin vieressä",
-          "Panoraamanäkymä tunturiin",
-          "Koirat tervetulleita"
-        ]
+        "description": "Ravintola ja baari Hotel Pyhätunturin vieressä. Ikkunoista näkee tuntureille. Voit tulla syömään tai pelkälle juomalle, ja koiran saa ottaa mukaan."
       },
       "Restaurant Huttuhippu": {
         "type": "Rinnepubi",
-        "description": "Ravintola Pyhän perherinteen vieressä, päivällä rinneravintola ja illalla à la carte -ravintola, jonka poro tulee lähitiloilta sekä marjat ja sienet lähimetsistä. Viereinen Huttu-Pub tunnetaan pienpanimotuotteistaan ja laajasta olut-, viski- ja rommivalikoimastaan, ja Pyhän matkailusivu kutsuu sitä hiihtokeskuksen laajimman olutvalikoiman paikallispubiksi. Torstaisin pelataan bingoa, ja pubissa on lautapelejä ja näkymä rinteille.",
-        "highlights": [
-          "Hiihtokeskuksen laajin olutvalikoima",
-          "Perherinteen vieressä",
-          "Torstain bingo"
-        ]
+        "description": "Ravintola ja pubi Pyhän perherinteen vieressä. Päivällä syödään lounasta rinteen lomassa ja illalla poroa ja muita annoksia. Pubissa on paljon oluita, ja torstaina pelataan bingoa."
       },
       "Sport Bar Pyhä": {
         "type": "Urheilubaari",
-        "description": "Baari Pyhän kauppakeskuksessa, jota yrittäjä kuvaa olohuonemaiseksi paikaksi keskuksen sydämessä, auki ympäri vuoden iltapäivästä myöhään. Tarjolla on biljardipöytä, flipperi, tikkataulu, ilmakiekko ja lautapelejä sekä karaokea ikivihreistä uudempiin kappaleisiin. Keittiö tekee pubiruokaa burgereista siipiin, myös mukaan otettuna, ja Viaplayn kanavapaketti kattaa urheilulähetykset.",
-        "highlights": [
-          "Karaoke ja biljardi",
-          "Viaplayn urheilukanavat",
-          "Auki ympäri vuoden"
-        ]
+        "description": "Baari Pyhän ostoskeskuksessa, auki ympäri vuoden. Siellä on biljardia, tikkaa, flipperi ja karaokea. Tarjolla on burgereita ja siipiä."
       },
       "Papana Pupi": {
         "type": "After ski -pubi",
-        "description": "Sallatunturin Tupien oma pubi Sallatunturilla, samassa rakennuksessa vastaanoton ja Restaurant Kielan kanssa. Oman sivun mukaan juomalista kulkee talon signature-cocktaileista ja -mocktaileista oluisiin ja viineihin, ja moni niistä tehdään paikallisten tuottajien tuotteista; lisäksi tarjolla on espressopohjaiset kahvit. Talvisiin viikkoihin kuuluu karaokea, musiikkivisa ja bingo, ja viikonloppuisin soittaa vaihtuvia live-artisteja. Seinillä on suomalaisten jääkiekkoilijoiden pelipaitoja ja mailoja, ja iso terassi on lemmikkiystävällinen.",
-        "highlights": [
-          "Signature-cocktailit",
-          "Livemusiikkia ja karaokea",
-          "Jääkiekkomuistoja seinillä"
-        ]
+        "description": "Pubi Sallatunturin Tuvilla. Talvella on karaokea, bingoa ja visailuja, ja viikonloppuna soitetaan livemusiikkia. Seinillä on jääkiekkoilijoiden pelipaitoja."
       },
       "Keloravintola": {
         "type": "Rinneravintola ja baari",
-        "description": "Hirsiravintola Salla Ski Resortin eturinteiden juurella. Oma sivu kertoo, että ravintolalla on täydet anniskeluoikeudet ja että keittiö tekee grilliruokaa, pizzaa ja à la carte -annoksia alusta asti lappilaisista raaka-aineista. Salla Ski Resort kuvaa aurinkoista terassia ja after ski -hetkiä täällä, ja Visit Salla sekä vuoden 2025 Sallan tuotemanuaali mainitsevat livemusiikki-illat.",
-        "highlights": [
-          "Täydet anniskeluoikeudet",
-          "After ski ja livemusiikkia",
-          "Eturinteiden juurella"
-        ]
+        "description": "Hirsiravintola Sallan eturinteiden juurella. Tarjolla on grilliruokaa ja pizzaa. Terassille paistaa aurinko, ja joskus on livemusiikkia."
       },
       "Ravintola Sallan Maja": {
         "type": "Karaokepubi",
-        "description": "Ravintola ja pubi Sallassa: lounas- ja à la carte -keittiö sekä oma pubi, Majan Pubi. Pubin sivun mukaan siellä voi laulaa karaokea, pelata lautapelejä ja istua juomilla seurassa pikkutunneille asti, ja ikäraja on K-18 klo 22:00 alkaen, henkilöllisyystodistus pyydettäessä. Keittiö käyttää lappilaisia raaka-aineita, ja leivonnaiset ja pizzapohjat tulevat pieniltä paikallisilta leipomoilta, muun muassa Kursulaiselta.",
-        "highlights": [
-          "Karaoke ja lautapelit Majan Pubissa",
-          "K-18 klo 22:00 alkaen, henkilöllisyystodistus pyydettäessä",
-          "Ma–to lounasbuffet 13,50 € salaattipöytineen ja kahveineen"
-        ]
+        "description": "Ravintola ja pubi Sallan kylässä. Päivällä on lounasta. Viikonloppuna pubissa lauletaan karaokea ja pelataan lautapelejä. Klo 22.00 jälkeen ikäraja on 18."
       },
       "Evakko Pub": {
         "type": "Kylän karaokepubi",
-        "description": "Pubi Kairalan Kievarissa Vallovaaran kylässä, vanhassa kansakoulurakennuksessa. Visit Sallan mukaan paikka on viikonloppuisin auki tarvittaessa pikkutunneille ja livemusiikkitarjonta on monipuolista. Paikan oma sivu kertoo pelihuoneesta, jossa on tikkaa ja biljardia, ja listaa alkoholijuomat, kahvin, virvoitusjuomat ja kaakaon. Kairalan Kievarin majoitussivu kutsuu sitä suosituksi karaokepubiksi ja kylän iltapaikaksi.",
-        "highlights": [
-          "Karaokea ja livemusiikkia",
-          "Tikka ja biljardi",
-          "Vanha koulurakennus"
-        ]
+        "description": "Pubi vanhassa koulussa Vallovaaran kylässä. Siellä on karaokea, tikkaa ja biljardia, ja joskus livemusiikkia. Soita ennen lähtöä ja kysy, onko se auki."
       },
       "Nightclub Karhu": {
         "type": "Yökerho",
-        "description": "Karhu on Lapland Hotels Luostotunturin yökerho ja hotellin omin sanoin kylän ainoa yökerho. Iltaisin lauletaan karaokea, ja artisti-iltoina juhlat jatkuvat pikkutunneille; keväällä tanssitaan orkestereiden ja vierailevien artistien tahtiin klo 04.00 asti. Syksyn 2026 kalenterissa on karaokea useimpina iltoina, kaksi Ruska-visailtaa ja live-bändejä, muun muassa PIENIsuuriBÄNDI ja Toni Jaatinen Band.",
-        "highlights": [
-          "Hotellin oman sivun mukaan Luoston ainoa yökerho",
-          "Karaoke maksutta, K-18",
-          "Live-bändit 10 € artisti-iltoina"
-        ]
+        "description": "Luoston yökerho Lapland Hotels Luostotunturissa. Karaoke on ilmainen. Bändi-iltoina on lippu, ja keväällä tanssitaan orkesterin tahtiin. Ikäraja on 18."
       },
       "Rumpu Bar (Rumpubaari)": {
         "type": "Hotellibaari",
-        "description": "Rumpu Bar on à la carte -ravintola Bistron vieressä Lapland Hotels Luostotunturissa. Hotelli kuvaa sitä paikaksi nauttia kupillinen kuumaa tai virkistävä juoma. Koirat ovat baarissa tervetulleita.",
-        "highlights": [
-          "Hotellin à la carte -ravintola Bistron vieressä",
-          "Koirat tervetulleita",
-          "Auki Bistron keittiötä pidempään"
-        ]
+        "description": "Hotellin baari Lapland Hotels Luostotunturissa ravintola Bistron vieressä. Voit tulla kahville tai drinkille koiran kanssa."
       },
       "Restaurant Punakettu": {
         "type": "Ravintola ja pubi",
-        "description": "Punakettu on perheravintola Luoston kauppakeskuksessa, ja sen oma englanninkielinen sivu kuvaa paikan sanoin ”a restaurant and a pub”. Julkaistulla juomalistalla on hanaolutta, lonkeroita ja siidereitä, paikallisen pienpanimon osio, viinejä lasiin ja pulloon, kokonainen cocktail- ja mocktaillista talon omine luomuksineen sekä Teerenpelin viskejä. Ruokapuolella on burgereita, pizzoja ja lappilaisia annoksia, ja ravintolalla on Green Key -sertifikaatti.",
-        "highlights": [
-          "Oma sivu kutsuu ravintolaksi ja pubiksi",
-          "Paikallisen pienpanimon osio juomalistalla",
-          "Teerenpelin viskit"
-        ]
+        "description": "Ravintola ja pubi Luoston ostoskeskuksessa. Tarjolla on burgereita, pizzaa, lappilaista ruokaa ja paikallista olutta."
       },
       "Restaurant Vaisko": {
         "type": "Ravintola ja cocktailbaari",
-        "description": "Vaisko on Luostolla toimiva Eat Lappi -ravintola, joka rakentuu paikallisten raaka-aineiden ja metsän antimien varaan. Oma sivu antaa juomille yhtä paljon tilaa: viinikaappi annoskohtaisine pareineen ja jaettavine kaatoineen, pieni valikoima kotimaisia ja ulkomaisia oluita sekä cocktaillista klassikoineen ja talon omine luomuksineen. Sivu kertoo, että Vaiskoon on tervetullut myös pelkälle juomalle, ja yläkerran parvelle mahtuu ryhmiä noin kolmisenkymmentä henkeä.",
-        "highlights": [
-          "Oma sivu kutsuu myös pelkälle juomalle",
-          "Viinikaappi ja annoskohtaiset parit",
-          "Talon cocktailit klassikoiden rinnalla"
-        ]
+        "description": "Ravintola Luostolla. Ruoassa on sieniä, marjoja ja muuta lähiseudulta. Voit tulla myös pelkälle viinille tai cocktailille."
       },
       "Aarnikota": {
         "type": "Kotakahvila ja baari",
-        "description": "Aarnikota kutsuu itseään kotakahvilaksi ja baariksi. Se on pieni perinteinen kota Aarniluostolla noin 1,5 kilometrin päässä Luoston keskustasta, ja perille pääsee kävellen, suksilla, lumikengillä tai autolla. Päivisin tarjolla on lettuja ja nokipannukahvia, ja oman sivun mukaan juomia on sekä aikuisille että lapsille. Kodan sydän on avotulipaikka, jonka ympärille mahtuu kaksikymmentä; iltaisin kota aukeaa pyynnöstä enintään kahdenkymmenen hengen ryhmille.",
-        "highlights": [
-          "Kutsuu itseään kotakahvilaksi ja baariksi, juomia aikuisille",
-          "Avotulipaikan ympärillä kaksikymmentä paikkaa",
-          "Kylästä kävellen, suksilla tai lumikengillä"
-        ]
+        "description": "Kota metsässä noin 1,5 kilometrin päässä Luoston keskustasta. Tulen ympärille mahtuu kaksikymmentä ihmistä. Tarjolla on lettuja, nokipannukahvia ja muita juomia. Tarkista aukiolo ennen lähtöä."
       },
       "Restaurant Aurora": {
         "type": "Ravintola ja aulabaari",
-        "description": "Restaurant Aurora on Santa's Hotel Auroran ravintola kävelymatkan päässä Luoston kylän keskustasta. Siellä on avokeittiö laavakivigrilleineen, takka ja ikkunat metsään, ja lista rakentuu perinteisten makujen, kansainvälisten vaikutteiden ja valikoidun viinilistan varaan. Hotelli listaa ravintolapalveluihinsa aulabaarin, ja ravintolan sivu kuvaa aulabaarin pehmeästi valaistua tunnelmaa rennon keskustelun paikkana.",
-        "highlights": [
-          "Aulabaari hotellin omalla palvelulistalla",
-          "Laavakivigrilli avokeittiössä",
-          "Valikoitu viinilista"
-        ]
+        "description": "Ravintola ja aulabaari Santa's Hotel Aurorassa Luostolla. Ikkunoista näkee metsään, ja salissa on takka."
       },
       "Keloravintola (Log Restaurant Kelo)": {
         "type": "Tanssi- ja juhlaravintola",
-        "description": "Keloravintola on tunnelmallinen hirsiravintola noin 300 metrin päässä Lapland Hotels Luostotunturista, ja sinne mahtuu jopa 220 ruokailijaa. Hotellin mukaan paikka on teemailtoja lukuun ottamatta auki vain varauksesta, ja se toimii juhlatilana häille ja syntymäpäiville. Yleisöillat ovat lipullisia tansseja live-tanssiorkestereiden tahtiin: syksyn 2026 kalenterissa ovat Toni Jaatinen Band, Alina Liikola & Afrodite, Marko Maunuksela & Fantasia, Tomi Markkola & Kipinä ja Tanssiorkesteri Ässät. Hotelli mainitsee täällä myös karaoken, livemusiikin ja bingon.",
-        "highlights": [
-          "Hirsiravintola 220 hengelle",
-          "Lipulliset tanssi-illat live-orkestereilla, 15–20 €",
-          "Karaoke, livemusiikki ja bingo"
-        ]
+        "description": "Hirsiravintola noin 300 metrin päässä Lapland Hotels Luostotunturista. Se on auki varauksesta. Tanssi-iltoihin kuka tahansa voi ostaa lipun."
       },
       "Local Pub Panimo Saariselkä": {
         "type": "Pubi",
-        "description": "Pubi Saariselän keskustassa, joka kutsuu itseään olohuoneeksesi Saariselällä ja tarjoilee paikallisia ja kansainvälisiä juomia. Keittiö on auki joka päivä baarin rinnalla. Pubissa on lisäksi erilliset miesten ja naisten saunat, joita voi käyttää yleisillä vuoroilla tai varata yksityiskäyttöön.",
-        "highlights": [
-          "Karaokea ja livemusiikkia",
-          "Bingo ja pubivisa",
-          "Yleinen sauna"
-        ]
+        "description": "Pubi Saariselän keskustassa. Siellä on karaokea, bingoa, visailuja ja livemusiikkia. Keittiö on auki klo 14.00–20.30. Pubissa on myös kaksi saunaa, johon pääsee klo 16.00–20.00. Sauna maksaa 10 €."
       },
       "Kaunis Jorma Saariselkä": {
         "type": "Pubi",
-        "description": "Pieni pubi Saariselän keskustassa, vuoden 2023 lopussa valmistuneessa rakennuksessa, auki ympäri vuoden. Siellä on takka, terassi, karaokea ja juomavalikoima pubiruoan rinnalla. Maksuton bingo pelataan joka torstai klo 19:00.",
-        "highlights": [
-          "Karaoke",
-          "Maksuton bingo torstaisin",
-          "Terassi"
-        ]
+        "description": "Pieni pubi Saariselän keskustassa, auki ympäri vuoden. Siellä on takka, terassi ja karaokea. Torstaina klo 19.00 pelataan ilmaista bingoa."
       },
       "Kieppi Kitchen & Bar": {
         "type": "Ravintola ja baari",
-        "description": "Wilderness Hotel Kiepin ravintola Saariselän keskustassa tarjoilee lappilaista keittiötä modernein vivahtein. À la carte -listalla on pihvejä, paikallista kalaa, burgereita ja pannupizzoja. Baarinurkkaus tarjoilee juomia ja avautuu useita tunteja ennen keittiötä.",
-        "highlights": [
-          "Baari auki klo 09 alkaen",
-          "Pannupizzat ja paikallinen kala",
-          "Saariselän keskustassa"
-        ]
+        "description": "Hotellin ravintola ja baari Saariselän keskustassa. Listalla on pihvejä, paikallista kalaa, burgereita ja pizzaa. Baari avaa ennen keittiötä."
       },
       "Lobby Bar Takka": {
         "type": "Aulabaari",
-        "description": "Lapland Hotels Riekonlinnan takallinen aulabaari Restaurant Linnansalin vieressä. Se tarjoilee juomia ja kuumia juomia, ja koirat ovat tervetulleita. Syksyllä ja alkukeväästä baarissa soittaa trubaduureja, sisäänpääsy maksutta.",
-        "highlights": [
-          "Takkabaari",
-          "Live-trubaduureja",
-          "Koirat tervetulleita"
-        ]
+        "description": "Aulabaari Lapland Hotels Riekonlinnassa. Voit istua takan ääressä, ja koiran saa ottaa mukaan. Syksyllä ja keväällä on livemusiikkia."
       },
       "Restaurant Pirtti": {
         "type": "Pubi",
-        "description": "Santa's Hotel Tunturin ravintolarakennuksen pubi. Hotelli kuvaa sitä rennoksi ja kodikkaaksi olohuoneeksi, johon ajaudutaan ulkoilupäivän jälkeen: lämmin perinteinen lappilainen pubitunnelma, puiset pinnat, takka ja after ski -henki. Oma sivu nostaa esiin hyvät juomat ja mutkattoman kotiruoan. Lapland North kertoo paikan olevan auki vain sesonkiaikaan, eikä hotelli tai Lapland North julkaise päivittäisiä aukioloaikoja, joten soita ennen lähtöä.",
-        "highlights": [
-          "Takka ja puiset pinnat",
-          "After ski -tunnelma",
-          "Juomia ja mutkatonta kotiruokaa"
-        ]
+        "description": "Pubi Santa's Hotel Tunturissa Saariselällä. Siellä on takka, juomia ja ruokaa. Se on auki vain sesongilla, joten soita ennen lähtöä."
       },
       "Restaurant Siula": {
         "type": "Tanssiravintola",
-        "description": "Santa's Hotel Tunturin ravintolarakennuksen tanssiravintola, jota hotelli kuvaa legendaariseksi tanssiravintolaksi, jossa musiikki, nauru ja tanssi täyttävät illat. Talvikaudella samassa salissa tarjoillaan aamiainen.",
-        "highlights": [
-          "Tanssilattia",
-          "Livemusiikki-illat",
-          "Iso tapahtumatila"
-        ]
+        "description": "Tanssiravintola Santa's Hotel Tunturissa. Illalla on musiikkia ja tanssia. Kysy ohjelma hotellista."
       },
       "Mettäbaari": {
         "type": "Metsäbaari",
-        "description": "Baari metsässä Saariselän kuntoradan ja ladun varrella, kaksi kilometriä Laanilaan päin, vanhojen hirsirakennusten ryhmässä, jolla on omistajien kuvauksen mukaan värikäs historia. Muutaman hiljaisen vuoden jälkeen uudet omistajat avasivat paikan uudelleen Mettäbaarina. Talolla on A-oikeudet, ja oman linjansa mukaan sisään voi astua suoraan ladulta. Yksinkertaisella listalla on lettuja, tuttuja virvoitus- ja kuumia juomia sekä paikallisia herkkuja, kuten savustettua Inarijärven siikaa. Kaksi kertaa vuodessa, keväällä ja syksyllä, vanha hevostalli muuttuu tanssisaliksi Monotansseja varten, ja laulajat pääsevät karaokeen settien välissä.",
-        "highlights": [
-          "A-oikeudet",
-          "Suoraan ladulta sisään, 2 km Laanilaan päin",
-          "Letut ja savustettu Inarijärven siika"
-        ]
+        "description": "Baari metsässä ladun varrella, kaksi kilometriä Saariselältä Laanilaan päin. Tarjolla on lettuja, kuumia juomia ja savustettua siikaa. Voit tulla suoraan suksilla."
       },
       "Restaurant Kaunis": {
         "type": "Ravintola ja loungebaari",
-        "description": "Star Arctic Hotelin ravintola Kaunispään tunturissa tarjoilee arktista keittiötä poron, Inarijärven kalan ja pohjoisten marjojen varassa. Takallinen Lounge Bar kaataa viinejä ja talon cocktaileja, jotka tehdään alueen omista marjoista ja joita hotellin mukaan saa vain tästä baarista.",
-        "highlights": [
-          "Lappilaiset marjacocktailit",
-          "Takallinen loungebaari",
-          "Hotelli tunturin kyljessä"
-        ]
+        "description": "Star Arctic Hotelin ravintola ja baari Kaunispäällä. Listalla on poroa ja kalaa, ja cocktaileissa on alueen marjoja."
       },
       "Northern Lights Lounge": {
         "type": "Revontuli-loungebaari",
-        "description": "Keskiviikko- ja lauantai-iltaisin pimeän kauden ajan Kaunispään huippuravintola toimii Northern Lights Loungena. Baari tarjoilee cocktaileja, viinejä, oluita, virvoitusjuomia ja pientä purtavaa, ja revontulia tähyillään huipun ulkokatselualueilta tai lämpimästä sisätilasta. Lippuun sisältyy sisäänpääsy, yksi lämmin juoma ja naposteltavaa sekä illan isäntä; muut juomat ja ruoat ostetaan paikan päällä. Lippuun voi sisällyttää myös meno-paluukuljetukset Saariselältä.",
-        "highlights": [
-          "Revontulien katselua Kaunispään laelta",
-          "Cocktaileja, viinejä ja oluita 438 metrissä",
-          "Lippuun kuuluu lämmin juoma, naposteltavaa ja isäntä"
-        ]
+        "description": "Ravintola Kaunispään huipulla on talvella auki myös keskiviikko- ja lauantai-iltana revontulien katsojille. Lippuun kuuluu lämmin juoma ja pientä syötävää. Voit ostaa samalla kuljetuksen Saariselältä. Revontulia ei voi luvata."
       },
       "Igloo Bar": {
         "type": "Cocktailbaari",
-        "description": "Baari Kakslauttanen Arctic Resortin West Villagen Aurora Restaurantin sisällä. Se tarjoilee cocktaileja tilassa, jossa perinteinen hirsirakentaminen yhdistyy lasi-igluihin ja josta avautuu näkymä ympäröivään maisemaan.",
-        "highlights": [
-          "Lasi-igluympäristö",
-          "Cocktaillista",
-          "Aurora Restaurantin sisällä"
-        ]
+        "description": "Lasikattoinen cocktailbaari Kakslauttasen länsikylässä. Soita ennen lähtöä, jos et yövy siellä."
       },
       "Piano Bar at East Village Restaurant": {
         "type": "Pianobaari",
-        "description": "Baari Kakslauttanen Arctic Resortin East Village Restaurantin sisällä, ja resortin kuvauksen mukaan siellä soi live-pianomusiikki. East Village Restaurant itse on keloravintola ja resortin sen puolen pääruokapaikka.",
-        "highlights": [
-          "Live-pianomusiikkia",
-          "Kelohirsirakennus",
-          "Resortin oma paikka"
-        ]
+        "description": "Baari Kakslauttasen itäkylän ravintolassa. Hotellin mukaan siellä soitetaan pianoa."
       },
       "Bistro & Café Kuukkeli": {
         "type": "Kahvilabaari",
-        "description": "Kahvilaravintola Kuukkeli Shopping Centerissä Saariselän keskustassa. Paikan oma sivu kuvaa takkabaarin, jossa voi nauttia juomia. Ruokapuolella on aamiaista, arkilounasbuffet sekä pizzoja, burgereita, poronkäristystä ja keittoa.",
-        "highlights": [
-          "Takkabaari",
-          "Lounasbuffet ma–la",
-          "Kuukkeli Shopping Centerissä"
-        ]
+        "description": "Kahvila, ravintola ja baari Kuukkelin ostoskeskuksessa Saariselällä. Tarjolla on aamiaista, lounasta, pizzaa ja poronkäristystä."
       },
       "Joiku Pub": {
         "type": "Pubi",
-        "description": "Joiku Pub on Äkäslompolon kyläpubi, jota pyörittää sama yhtiö kuin viereistä Eväskori-pizzeriaa (molemmat y-tunnuksella 3090445-7). Oma sivu kutsuu sitä Ylläksen legendaariseksi iltapaikaksi: rento sali, jossa on hyvää musiikkia, karaokea ja tanssilattia, joka täyttyy myöhään yöhön. Kylän isoin aurinkoterassi kuuluu pubille ja palvelee alkukeväästä myöhäissyksyyn, ja sesongin ulkopuolella pubissa on biljardipöytä. Pöytävaraukset vain yli 10 hengen ryhmille.",
-        "highlights": [
-          "Karaoke ja tanssilattia",
-          "Kylän isoin aurinkoterassi",
-          "Biljardipöytä sesongin ulkopuolella"
-        ]
+        "description": "Pubi Äkäslompolossa Eväskorin pizzerian vieressä. Siellä on karaokea ja tanssia, ja keväästä syksyyn iso aurinkoterassi. Pöydän voi varata yli kymmenen hengen ryhmälle."
       },
       "Los Lompolos": {
         "type": "Cocktailbaari",
-        "description": "Pieni baari Äkäslompolon keskustassa. Sen oma yhden rivin kuvaus, jonka sekä Ylläksen matkailuyhdistys että Visit Finland toistavat sanasta sanaan, kuuluu: pikkuruinen baari täynnä crossover-musiikkia, cocktaileja ja ruokaa, tule sellaisena kuin olet.",
-        "highlights": [
-          "Cocktailit ja crossover-musiikki",
-          "Kylän keskustassa",
-          "Ruokaa 10–25 €"
-        ]
+        "description": "Pieni baari Äkäslompolon keskustassa. Tarjolla on cocktaileja ja ruokaa, ja musiikkia on laidasta laitaan."
       },
       "Miilu Bar & Grill": {
         "type": "Baari ja grilli",
-        "description": "Miilu Bar & Grill seisoo Ylläsjärven rannalla osana Miilu Resortia. Keittiön sydän on avotuligrilli, jossa palavat talon omat hiillokset, ja listauksen mukaan paikka yhdistää kauden raaka-aineet juomavalikoimaan. Isot ikkunat avautuvat järvelle. Perille pääsee autolla, kävellen, suksilla, pyörällä tai moottorikelkalla.",
-        "highlights": [
-          "Avotuligrilli",
-          "Järvinäkymä ja revontulet suurista ikkunoista",
-          "Saapuminen myös suksilla tai kelkalla"
-        ]
+        "description": "Baari ja grilli Ylläsjärven rannalla. Ruoka tehdään avotulella. Isoista ikkunoista näkee järvelle."
       },
       "Taiga Ylläs": {
         "type": "Rinnepubi",
-        "description": "Taiga Ylläs kuvaa itseään omalla sivullaan ravintolaksi, pubiksi ja rinneravintolaksi Ylläs Ski Southin rinteen juurella Ylläsjärvellä, ja tarjoilee lappilaista ruokaa, paikallisia juomia, livemusiikkia ja rentoa après-ski-tunnelmaa. Hiihtokeskuksen oma listaus lisää, että Taiga Pub rakentuu vaihtuvan olutvalikoiman ja hiiligrillatun ruoan ympärille, ja esiintyjäiltoina on livemusiikkia sekä kevätkaudella stand-up-keikkoja. Paikka on auki ympäri vuoden.",
-        "highlights": [
-          "Rinteen juurella, après-ski",
-          "Vaihtuva olutvalikoima",
-          "Livemusiikkia esiintyjäiltoina"
-        ]
+        "description": "Ravintola, pubi ja yökerho rinteen juurella Ylläsjärvellä. Tarjolla on lappilaista ruokaa ja vaihtuvia oluita. Esiintyjäiltoina on livemusiikkia. Auki ympäri vuoden."
       },
       "Y1 Ski Pub": {
         "type": "Rinnepubi",
-        "description": "Y1 Ski Pub on osa Y1-ravintolamaailmaa Ylläs Ski Resortissa Äkäslompolon puolella, lähellä Aurinko-Express-tuolihissin alapäätä Aurinkokurussa. Lapland Hotels kutsuu sitä ravintolaksi, joka avaa ensimmäisenä ja sulkee viimeisenä: perinteinen lämmin pubimainen sali, takka jonka ääreen istua hiihdon aikana tai sen jälkeen, esiintyjiä läpi kauden ja terassi. Keittiö tekee bistroruokaa, kuten burgereita, pitaleipiä ja ramen-keittoja, sekä laajan valikoiman kuumia ja kylmiä juomia.",
-        "highlights": [
-          "Aukeaa ensimmäisenä, sulkee viimeisenä",
-          "Takka ja terassi",
-          "Esiintyjiä läpi kauden"
-        ]
+        "description": "Pubi rinteiden juurella Äkäslompolon puolella. Tarjolla on burgereita, ramenia ja lämpimiä juomia. Siellä on takka ja terassi, ja talvella esiintyjiä."
       },
       "Takka bar": {
         "type": "Hotellin aulabaari",
-        "description": "Lapland Hotels Äkäshotellin aulabaari, samassa rakennuksessa Ravintola Pirtukirkon vieressä. Hotelli kuvaa sitä paikaksi tunturipizzoille, kahville tai virkistävälle juomalle, ja siellä tarjoillaan keittolounas klo 12–15.",
-        "highlights": [
-          "Tunturipizzat",
-          "Keittolounas 12–15",
-          "Pirtukirkon vieressä"
-        ]
+        "description": "Äkäshotellin aulabaari Äkäslompolossa. Tarjolla on pizzaa, kahvia ja juomia, ja päivällä keittolounas."
       },
       "Ravintola Pirtukirkko": {
         "type": "Tanssiravintola",
-        "description": "Lapland Hotels Äkäshotellin ravintola, joka tunnetaan kirkkomaisesta ulkoasustaan ja tarjoilee pohjoisia makuja ja klassikkoannoksia aamiaisesta à la carte -illalliseen, sesongin huipulla buffetina. Oma sivu nostaa kärkeen iltaelämän: tanssit järjestetään syksyllä ja alkukeväästä julkaistun esiintyjäkalenterin mukaan, ja sisäänpääsy sisältyy majoitushintaan. Pirtukellari Night Club on saman rakennuksen kellarissa, ja yläkerran Pirtun Parvi jatkaa esiintyjäiltoina pikkutunneille.",
-        "highlights": [
-          "Tanssit ja esiintyjäkalenteri",
-          "Sisäänpääsy majoitushintaan",
-          "Yökerho samassa rakennuksessa"
-        ]
+        "description": "Äkäshotellin ravintola, joka näyttää ulkoa kirkolta. Syksyllä ja keväällä siellä tanssitaan. Yökerho Pirtukellari on samassa talossa alakerrassa."
       },
       "Bistro (Lapland Hotels Saaga)": {
         "type": "Hotellin bistrobaari",
-        "description": "Yksi Lapland Hotels Saagan kolmesta ravintolasta Ylläsjärvellä, buffetravintola Bieggan ja à la carte -ravintola Tsohkan rinnalla. Hotellin oma sivu kertoo, että kesällä rennossa ja kodikkaassa Bistrossa voi nauttia baarimikon tekemiä cocktaileja tai kylmän juoman aurinkoterassilla, ja ruoka on naposteltavaa, kuten lohikeittoa. Hotelli sijaitsee Ylläksen eteläisten rinteiden vieressä, gondoli aivan kyljessä.",
-        "highlights": [
-          "Baarimikon cocktailit",
-          "Aurinkoterassi",
-          "Gondolin vieressä"
-        ]
+        "description": "Baari ja bistro hotellissa Ylläsjärvellä, gondolihissin vieressä. Tarjolla on cocktaileja, lohikeittoa ja muuta pientä. Kesällä terassi on auki."
       },
       "Lobby Bar (Lapland Hotels Ylläskaltio)": {
         "type": "Hotellin aulabaari",
-        "description": "Vastaanoton vieressä oleva baari Lapland Hotels Ylläskaltiossa Äkäslompolossa. Hotellin mukaan siellä tarjoillaan virkistäviä juomia ja kuumia juomia Snacks-listan kera ja koirat ovat tervetulleita, ja hotellin keittolounas tarjoillaan täällä klo 12–15. Hotellin ravintolassa järjestetään tanssitapahtumia syys- ja kevätviikkoina, ja sisäänpääsy sisältyy majoitushintaan.",
-        "highlights": [
-          "Koirat tervetulleita",
-          "Keittolounas aulabaarissa",
-          "Tanssi-illat syksyllä ja keväällä"
-        ]
+        "description": "Hotellin aulabaari Äkäslompolossa. Tarjolla on juomia ja pientä syötävää, ja päivällä keittolounas. Koiran saa ottaa mukaan."
       },
       "Ski pub Ala-Asema": {
         "type": "Rinnepubi",
-        "description": "Ski pub Ala-Asema on Ylläksen gondolin ala-aseman vieressä Ylläsjärven puolella. Hiihtokeskuksen rinneravintolasivu ja paikan oma listaus kuvaavat rentoa ski pubia, jossa on biljardia, tikkaa, lautapelejä ja karaokea sekä juomia ja pubiruokaa. Terassi on käytössä sesonkiaikaan.",
-        "highlights": [
-          "Gondolin ala-aseman vieressä",
-          "Biljardi, tikka ja karaoke",
-          "Terassi talvikaudella"
-        ]
+        "description": "Pubi gondolihissin ala-aseman vieressä Ylläsjärvellä. Siellä on biljardia, tikkaa, lautapelejä ja karaokea. Tarjolla on myös pubiruokaa."
       },
       "Cafe & Bar Routa": {
-        "type": "Kahvilabaari (auki 17 asti)",
-        "description": "Cafe & Bar Routa on kahvila ja baari keskellä Äkäslompoloa, K-Market Jounin kaupan rakennuksessa. Ylläksen matkailuyhdistyksen sivu kuvaa sitä vilkkaaksi kahvilaksi kylän vilkkaimmalla paikalla ja antaa hintahaarukaksi 3–18 euroa. Paikka sulkee klo 17, joten se on pikemminkin päiväpaikka kuin iltabaari.",
-        "highlights": [
-          "Kylän vilkkaimmalla paikalla",
-          "Annokset 3–18 €",
-          "Auki ympäri vuoden"
-        ]
+        "type": "Kahvila ja baari",
+        "description": "Kahvila ja baari Äkäslompolossa ruokakaupan talossa. Tarkista aukiolo ennen lähtöä."
       },
       "Aurinkoravintola Ylläs": {
         "type": "Rinnebaari",
-        "description": "Aurinkoravintola on perinteinen rinneravintola Aurinkorinteessä Ylläksen Ylläsjärven puolella, auki hiihtokaudella hissien aikataulujen mukaan. Ylläksen matkailuyhdistyksen sivun mukaan tarjolla on kylmiä ja kuumia juomia sekä ruoka-annoksia, ja iso terassi palvelee kevättalven auringonpalvojia. Ovelle hiihdetään suoraan.",
-        "highlights": [
-          "Iso terassi kevätauringossa",
-          "Suksilla ovelle",
-          "Auki hissien aikataulun mukaan"
-        ]
+        "description": "Rinneravintola Aurinkorinteellä Ylläsjärven puolella. Se on auki hiihtokaudella, kun hissit käyvät. Iso terassi on kevätauringossa."
       },
       "Bistro Hissi": {
         "type": "Rinteen bistrobaari",
-        "description": "Bistro Hissi on rinteiden juurella Ylläsjärven puolella Ylläs Express -tuolihissin vieressä. Oma sivu kertoo pizzoista, burgereista, salaateista ja naposteltavasta sekä siitä, että paikka on auki hissien käydessä; hiihtokeskuksen rinneravintolasivu lisää, että takan ääressä tarjoillaan lämpimiä ja kylmiä juomia. Sama yhtiö vuokraa myös moottorikelkkoja.",
-        "highlights": [
-          "Rinteen juurella",
-          "Takka ja lämpimät juomat",
-          "Kelkkavuokraus samasta talosta"
-        ]
+        "description": "Bistro rinteiden juurella Ylläsjärvellä. Tarjolla on pizzaa, burgereita ja lämpimiä juomia takan ääressä. Se on auki, kun hissit käyvät."
       },
       "Wanha Mestari Keskusta Rovaniemi": {
         "type": "Pubi",
-        "description": "Pubi Koskikadulla Rovaniemen keskustassa, osa Wanha Mestari -ketjua. Paikka lupaa laajan juomavalikoiman ja hyvää musiikkia viikon jokaisena päivänä, ja ovet aukeavat iltapäivällä, lauantaisin jo puoliltapäivin. Tila oli ennen Hemingway's, ja tiskin takana olevassa hanaoluttaulussa lukee yhä vanha nimi.",
-        "highlights": [
-          "Auki joka päivä, lauantaisin puoliltapäivin",
-          "Laaja juomavalikoima",
-          "Koskikatu, keskusta"
-        ]
+        "description": "Pubi Koskikadulla Rovaniemen keskustassa. Se on auki joka päivä, lauantaina jo puoliltapäivin."
       },
       "Kultahippu Ivalo": {
         "type": "Hotelliravintolan baari",
-        "description": "Hotelli Kultahipun ravintola, baari ja yökerho Ivalossa, noin 30 km Saariselältä pohjoiseen tietä pitkin (noin 25 minuuttia), eli ei itse kylässä. Hotellin mukaan ravintola on tunnettu hyvästä ruoastaan: à la carte -listalla on pohjoisen erikoisuuksista keittiömestarin omiin bravuureihin, ja arkisin klo 11–15 on lounasbuffet. Uudistunut yökerho on auki tapahtumailtoina.",
-        "highlights": [
-          "Ivalossa, noin 30 km Saariselältä pohjoiseen",
-          "À la carte, pohjoisen erikoisuuksia",
-          "Yökerho tapahtumailtoina"
-        ]
+        "description": "Hotellin ravintola, baari ja yökerho Ivalossa, noin 30 kilometriä Saariselältä pohjoiseen. Arkisin on lounasta. Yökerho on auki tapahtumailtoina."
       }
     },
     "cityNav": {
@@ -945,26 +486,22 @@
     "venueMap": "Kartta"
   },
   "iceBars": {
-    "title": "Jääbaarit Lapissa",
-    "description": "Lapin kolme jääbaaria: SnowVillage Lainiossa, Arctic SnowHotel Rovaniemen kupeessa ja Snowman World Joulupukin Pajakylässä. Kaudet, hinnat, pukeutuminen.",
+    "title": "Jääbaarit Lapissa. Rovaniemi, SnowVillage ja Pajakylä",
+    "description": "Jääbaareja Lapissa. SnowVillage Lainiossa, Arctic SnowHotel Rovaniemen kupeessa ja Snowman World Joulupukin Pajakylässä. Kaudet, hinnat ja pukeutuminen.",
     "hero": {
-      "title": "Jääbaarit",
-      "sub": "Rakennetaan lumesta ja jäästä joka talvi. Sulaa joka kevät. Poissa seuraavaan jouluun asti. Tämä ei ole teemabaari, vaan kausittainen arktinen ilmiö."
+      "title": "Jääbaarit Lapissa",
+      "sub": "Baari, tuolit ja lasit ovat jäätä. Useimmat ovat auki joulukuusta kevääseen."
     },
     "intro": [
-      "Joka syksy joukko jäätaiteilijoita ja rakentajia saapuu Suomen Lapin lumikyliin. He sahaavat jäälohkareita jäätyneistä järvistä, pakkaavat tonneittain lunta muotteihin ja veistävät käsin baareja, tuoleja, kaaria ja hahmoja. Joulukuuksi tulos on valmis: täydessä toiminnassa olevia baareja, jotka pyörivät -5 °C:ssa, ja joissa jokainen pinta on jäätä: seinät, baaritiski ja lasit.",
+      "Jääbaarit rakennetaan alkutalvesta lumesta ja jäästä. Lainion SnowVillagessa jää otetaan läheisestä joesta. Seinät, tiski ja lasit ovat jäätä, ja sisällä on noin −5 °C.",
       "Joka talvi veistokset ovat erilaiset. Keväällä baari sulaa. Jos haluat käydä jääbaarissa muulloin, mene Kemiin, jossa sellainen on sisällä ympäri vuoden."
     ],
-    "iceBarKicker": "Jääbaari",
-    "bookKicker": "Varaa vierailu",
-    "bookCta": "Tarkista ja varaa",
-    "stayKicker": "Yövy paikan päällä",
-    "stayCta": "Varaa huone läheltä",
-    "venueWebsite": "Kohteen verkkosivu",
+    "bookCta": "Katso päivät ja varaa",
+    "stayCta": "Katso huoneet läheltä",
+    "venueWebsite": "Paikan oma sivu",
     "band": {
-      "kicker": "Nuku lumessa",
-      "title": "Älä vain vieraile. Nuku lumihuoneessa.",
-      "body": "Arctic SnowHotelin, Lainio Snow Villagen ja Kakslauttasen lumisviitit rakennetaan uudelleen joka joulukuussa. -5 °C sisällä, lämpöluokiteltu makuupussi, aamiainen lämpimässä ravintolassa. Yksi yö riittää: muistat sen vuosia.",
+      "title": "Voit myös nukkua lumihuoneessa",
+      "body": "Arctic SnowHotelissa ja SnowVillagessa on lumihuoneita. Nukut lämpimässä makuupussissa, vaikka huoneessa on pakkasta. Ota mukaan pipo ja villasukat. SnowHotelissa saat huoneen käyttöösi klo 21.00.",
       "ctaArctic": "Arctic SnowHotelin huoneet",
       "ctaLainio": "Lainio Snow Village"
     },
@@ -973,15 +510,15 @@
       "items": [
         {
           "title": "Lämpötila",
-          "body": "Noin -5 °C sisällä. Kaikki jääbaarit tarjoavat lämpöviitan, haalarin tai takin, joka sisältyy pääsymaksuun. Pukeudu kerroksittain alle."
+          "body": "Sisällä on noin −5 °C. Pue talvitakki, pipo, käsineet ja lämpimät kengät. Kysy, saako paikalta lainata viittaa."
         },
         {
           "title": "Kesto",
-          "body": "Useimmat vierailijat viettävät sisällä 20–45 minuuttia. Riittää 1–2 juomaan ja kuviin. Sormet kertovat, milloin on aika lähteä."
+          "body": "Useimmat viipyvät alle tunnin. Lähde lämmittelemään, kun sormet alkavat palella."
         },
         {
           "title": "Juomat",
-          "body": "Klassisia cocktaileja, lämmintä glögiä ja arktisen henkisiä erikoisuuksia. Tarjoillaan jäästä tehdyissä kupeissa tai laseissa, kyllä, juot jäästä."
+          "body": "Saat cocktaileja ja alkoholittomia juomia jäälaseissa. Pidä lasista kiinni käsineet kädessä."
         },
         {
           "title": "Kausi",
@@ -991,253 +528,232 @@
     },
     "venues": {
       "SnowVillage IceBar": {
-        "description": "Veistetään kokonaan lumesta ja jäästä joka talvi kansainvälisten jäätaiteilijoiden voimin. Uusi teema ja veistokset joka kausi. Juomat tarjoillaan puhtaasta arktisesta jäästä tehdyissä laseissa. Osa Snow Village -kompleksia, yhdistä yöpyminen lumisviitissä.",
-        "highlight": "Uudet jäätyöt joka talvi",
-        "stayHint": "Lumisviitit + hirsimökit paikan päällä"
+        "description": "Lumikylä Lainiossa Levin ja Ylläksen välissä. Se rakennetaan joka talvi uudelleen, ja tänä talvena veistosten aiheena on Ice Age. Auki 25.12.2026–4.4.2027 klo 10.00–22.00. Bussi kulkee Leviltä ja Ylläkseltä kolme kertaa päivässä. Voit myös yöpyä lumihuoneessa."
       },
       "Arctic SnowHotel IceBar": {
-        "description": "Sijaitsee Arctic SnowHotelissa Lehtojärven rannalla. Rakennetaan uudelleen joka talvi uusin taideteemoin, veistäjinä suomalaisia ja kansainvälisiä taiteilijoita. Lämpöhaalarit kuuluvat lippuun. Järviympäristö tekee tästä yhden maailman tunnelmallisimmista jääbaareista.",
-        "highlight": "Lämpöhaalarit mukana",
-        "stayHint": "Lumihuoneet, lasi-iglut, hirsimökit"
+        "description": "Lumihotellin baari Lehtojärven rannalla, noin puolen tunnin ajomatkan päässä Rovaniemeltä. Tarvitset lumihotellin lipun. Se maksaa 35 € aikuiselta ja 17 € lapselta. Baari on auki klo 11.00–22.00."
       },
       "Snowman World Ice Bar": {
-        "description": "Legendaarisen Snowman Worldin sisällä Joulupukin Pajakylässä: erilainen jääbaarikokemus, perheystävällisempi ja helpommin lähestyttävä. Lämpimiä juomia ja kylmiä cocktaileja lumiveistosten keskellä. Hyvä vaihtoehto, jos yhdistät jääbaarin Joulupukin tapaamiseen.",
-        "highlight": "Pajakylän sijainti",
-        "stayHint": "Santa Holiday Village + Nova Skyland lähellä"
+        "description": "Jääbaari Joulupukin pajakylässä. Se sopii myös lapsille, sillä samalla lipulla pääsee mäkeen ja luistelemaan. Lippu maksaa 35 €, ja alle 2-vuotias pääsee ilmaiseksi. Auki 6.12.2026–17.3.2027, jos sää sallii."
       }
     },
-    "verifiedNote": "Tiedot tarkistettu kohteiden omilta sivuilta 10.7.2026. Hinnat ja ajat voivat muuttua kausittain."
+    "verifiedNote": "Hinnat ja ajat on luettu paikkojen omilta sivuilta 25.12.2026. Ne voivat muuttua."
   },
   "apresSki": {
-    "title": "Après-ski Lapissa: Levi, Ylläs, Pyhä, Ruka, Salla, Luosto",
-    "description": "Kun hissit sulkeutuvat, bileet alkavat: Levi, Ylläs, Pyhä, Ruka, Salla, Luosto, Iso-Syöte, Saariselkä.",
+    "title": "After ski Lapissa. Levi, Ylläs, Pyhä, Ruka, Salla ja Luosto",
+    "description": "Kun hissit sulkeutuvat, bileet alkavat. Levi, Ylläs, Pyhä, Ruka, Salla, Luosto, Iso-Syöte, Saariselkä.",
     "hero": {
-      "title": "Après-ski",
-      "sub": "Lapissa rinteet sulkeutuvat kello 16 ja bileet alkavat 16:01. Suomalainen rinneilta on äänekkäämpi, lämpimämpi ja rehellisempi kuin missään muualla."
+      "title": "After ski Lapissa",
+      "sub": "Missä syödä, istua takan ääressä ja tanssia laskupäivän jälkeen."
     },
     "pillars": [
       {
         "title": "Rinteen vieressä",
-        "body": "Parhaat iltapaikat ovat kirjaimellisesti rinteen juurella. Sukset ovelle, telineeseen, olut käteen."
+        "body": "Moni baari on rinteen juurella. Voit jättää sukset telineeseen ja mennä sisään laskukengissä."
       },
       {
         "title": "Live-musiikkia",
-        "body": "Ei DJ:itä läppärien kanssa, oikeita bändejä. Suomalaista rokkia, folkia ja poppia hirsivenueissa kunnon valokeiloilla."
+        "body": "Hiihtokaudella soittaa bändejä ja DJ:itä. Monessa paikassa on myös karaoke."
       },
       {
         "title": "Suomalainen henki",
-        "body": "Ei poseerausta. Tunnelma on kaikille: paikallisille, turisteille, perheille, porukoille. Se on se vetonaula."
+        "body": "Voit tulla ulkoiluvaatteissa, eikä kukaan katso kenkiä. Laske ensin ja juo vasta sitten, ja mene kotiin kävellen tai taksilla."
       }
     ],
-    "topInResort": "#1: {{resort}}",
-    "stayKicker": "Yövy: {{resort}}",
-    "findHotel": "Etsi hotelli",
     "stayHints": {
-      "Levi": "Rinteen vieressä Hullu Poro, Levi Hotel Spa, K5 Levi.",
-      "Yllas": "Lapland Hotels Äkäshotelli, hirsimökit, ski-in/ski-out.",
-      "Saariselka": "Holiday Club Saariselkä, Santa's Hotel, lasi-iglut lähellä.",
-      "Pyha": "Pyhä Igloos, Hotelli Pyhätunturi, hirsimökkichaletit.",
-      "Ruka": "Scandic Rukahovi rinteen juurella, Rukan Salonki, ski-in-mökit.",
-      "Salla": "Sallatunturin Tuvat, Holiday Club Salla, mökit rinteiden tuntumassa.",
-      "Luosto": "Lapland Hotels Luostotunturi, Luoston hirsimökit.",
-      "IsoSyote": "Hotelli Iso-Syöte huipulla, KIDE-hotelli ja mökit rinteen juurella."
+      "Levi": "Hotelleja ja mökkejä rinteen vieressä.",
+      "Yllas": "Hotelleja ja mökkejä kahdessa kylässä.",
+      "Saariselka": "Hotelleja kylässä ja lasi-igluja lähellä.",
+      "Pyha": "Hotelli, mökkejä ja lasi-igluja.",
+      "Ruka": "Hotelleja ja mökkejä rinteiden juurella.",
+      "Salla": "Mökkejä ja hotelleja rinteiden lähellä.",
+      "Luosto": "Hotelleja ja hirsimökkejä.",
+      "IsoSyote": "Hotelli huipulla ja toinen rinteen juurella."
     },
     "venues": {
       "Hullu Poro Areena": {
-        "type": "Live-musiikkiareena",
-        "desc": "Kiistaton kuningas. 1 700 hengen areena päärinteen juurella. Suomen ykkösartistit, DJ:t ja bändit joka ilta kaudella. Sellaista tunnelmaa, johon muut Lapin keskukset tähtäävät."
+        "type": "Yökerho ja keikkapaikka",
+        "desc": "Sinne mahtuu 1 700 ihmistä, ja siellä on kymmenen baaria. Auki keikkailtoina, joten katso ohjelma."
       },
       "Bar Ihku": {
         "type": "Yökerho",
-        "desc": "Levin legenda. Täynnä jo klo 21 ja menee lujaa kello 2. Karaokea, tanssia, suomalaisia paikallisia ja kansainvälisiä hiihtäjiä: kaikki päätyvät tänne lopulta."
+        "desc": "Karaokea ja tanssia Levin keskustassa. Vilkkainta on myöhään."
       },
       "Bar Alakerta": {
         "type": "Live-musiikkibaari",
-        "desc": "Open Stage Jameja sunnuntaisin. Iltapaikka niille, jotka kuuntelevat mieluummin kitaristia kuin DJ:tä. Aurinkoinen terassi, kunnon tunnelma."
+        "desc": "Livemusiikkia ja aurinkoinen terassi. Sunnuntaina lava on avoin kaikille."
       },
       "Pub Hölmölä": {
         "type": "Pubi",
-        "desc": "\"Levin hauskin pubi.\" Lautapelejä, biljardia, panimo-oluita ja baariruokaa. Rauhoittumisvaihtoehto suuren rinnepäivän jälkeen."
+        "desc": "Lautapelejä, biljardia ja ruokaa. Pelit ovat ilmaisia."
       },
       "Selvä Pyy": {
         "type": "Pubi ja ravintola",
-        "desc": "Äkäslompolon kylän vakiopaikka après-skille vanhassa kauppakeskuksessa. Pienpanimo-oluet, cocktailit ja suomalainen pubiruoka rennossa tunnelmassa. Paikalliset ja matkailijat samassa tilassa, lämmin, helppo, mutkaton."
+        "desc": "Pubi Äkäslompolon vanhassa ostoskeskuksessa. Olutta, cocktaileja ja ruokaa."
       },
       "Pirtukellari Night Club": {
         "type": "Yökerho",
-        "desc": "Lapland Hotels Äkäshotellin yökerho, samassa rakennuksessa Pirtukirkko-ravintolan kanssa. Kun pubit hiljenevät, meno siirtyy alakertaan. Auki vain perjantaisin ja lauantaisin, ja sesonkiöinä paikka täyttyy nopeasti."
+        "desc": "Yökerho Äkäshotellin alakerrassa. Auki talvella viikonloppuisin."
       },
       "Hanki Baari Pyhä": {
         "type": "Baari rinteen juurella",
-        "desc": "Pohjoisrinteiden ala-asemalla. Artisteja ja DJ:itä lähes joka talviviikonloppu. Pyhän toimipiste avautuu kaudelle joulukuussa 2026."
+        "desc": "Pohjoisrinteiden juurella, auki talvella. Usein viikonloppuna on keikka."
       },
       "Mesta": {
         "type": "Rinnebaari ja ravintola",
-        "desc": "Rinteiden keskellä Hotelli Kultakeron vieressä, terassi rinteeseen päin."
+        "desc": "Terassi keskellä rinteitä, Hotel Kultakeron vieressä."
       },
       "Pyhä Dreams Wine Bar": {
         "type": "Viinibaari",
-        "desc": "Pyhätunturin huipulla. Viinilista, ei tanssilattiaa."
+        "desc": "Viinibaari tunturin huipulla. Ylös pääsee hissillä."
       },
       "CAMP Kitchen & Bar PYHÄ": {
         "type": "Ravintola ja baari",
-        "desc": "Kylässä Hotelli Pyhätunturin vieressä. Ravintola 16–21, keittiö sulkeutuu 20.30."
+        "desc": "Ravintola ja baari Hotel Pyhätunturin vieressä."
       },
       "Restaurant Huttuhippu": {
         "type": "Rinneravintola ja pubi",
-        "desc": "Perherinteen vieressä: päivällä rinneravintola, illalla à la carte ja Huttu-Pub. Auki joka päivä 13–22, keittiö 21 asti."
+        "desc": "Perherinteen vieressä. Päivällä lounasta, illalla ruokaa ja pubi."
       },
       "Sport Bar Pyhä": {
         "type": "Urheilubaari",
-        "desc": "Pyhän kauppakeskuksessa. Karaokea, biljardia ja tikkaa, auki 17–00 ja viikonloppuisin 02 asti."
+        "desc": "Ostoskeskuksessa. Karaokea, biljardia ja tikkaa."
       },
       "Bar Ihku Ruka": {
-        "type": "Rinnebaari, karaoke ja yökerho",
-        "desc": "Ski-in Scandic Rukahovissa. Rinnebaari ja terassi auki joka päivä klo 14 alkaen, karaoke klo 21 alkaen, ja yökerho vetää perjantaina ja lauantaina neljään asti."
+        "type": "Karaokebaari ja yökerho",
+        "desc": "Terassi rinteen vieressä iltapäivällä, karaokea illalla. Yökerho on auki perjantaina ja lauantaina."
       },
       "Ravintola Zone": {
         "type": "Ravintola ja baari",
-        "desc": "Auki joka päivä 08–04, karaoke klo 21 alkaen ja yli sata live-iltaa vuodessa. Kattoterassi."
+        "desc": "Ruokaa päivällä, keikkoja ja karaokea illalla."
       },
       "Restaurant Colorado Ruka": {
-        "type": "Bar and grill",
-        "desc": "Live-iltoja lähes joka viikko hiihtokaudella, aurinkoterassi ja biljardia. Auki 14–22, perjantaina ja lauantaina 24 asti."
+        "type": "Baari ja grilli",
+        "desc": "Livemusiikkia lähes joka viikko hiihtokaudella, terassi ja biljardia."
       },
       "Hanki Baari": {
         "type": "Baari",
-        "desc": "Kyläbaari, jossa on myös ruokaa, ja talvisin artisteja ja DJ:itä. Auki arkisin 11–18 ja viikonloppuisin pidempään."
+        "desc": "Ruokaa ja olutta Rukan kylässä. Talvella keikkoja."
       },
       "Rinneravintola Piste": {
         "type": "Rinneravintola",
-        "desc": "Aivan Eturinteiden juurella. Auki joka päivä 11–18."
+        "desc": "Eturinteiden juurella."
       },
       "Lobby Bar Scandic Rukahovi": {
         "type": "Aulabaari",
-        "desc": "Rinteen juurella ski-in ski-out -hotellissa, urheilua ruudulta."
+        "desc": "Hotellin baari rinteen juurella. Urheilua ruudulta."
       },
       "Keloravintola": {
         "type": "Rinneravintola",
-        "desc": "Perherinteiden juurella, aurinkoterassi. Hiihtokeskuksen oma sivu kutsuu täkäläistä menoa after ski -bileiksi. Auki joka päivä 13–20."
+        "desc": "Rinteiden juurella Sallassa. Terassille paistaa aurinko."
       },
       "Papana Pupi": {
         "type": "Pubi",
-        "desc": "Sallatunturin Tuvilla, ja paikka kutsuu itseään after skin sydämeksi. Täällä soittavat suomalaiset rockmuusikot, koirat saavat tulla terassille, auki 08–22 ympäri vuoden."
+        "desc": "Sallatunturin Tuvilla. Musiikkia viikonloppuna, ja koira saa tulla terassille."
       },
       "Rumpu Bar (Rumpubaari)": {
-        "type": "Hotellibistro ja baari",
-        "desc": "Lapland Hotels Luostotunturissa, kiireetön paikka juomalle tai kahville rinnepäivän jälkeen."
+        "type": "Hotellin baari",
+        "desc": "Rauhallinen paikka kahville tai drinkille Luostolla."
       },
       "Nightclub Karhu": {
         "type": "Yökerho",
-        "desc": "Luoston jatkopaikka Lapland Hotels Luostotunturissa, vierailevia artisteja ja karaokea. Auki perjantaisin ja lauantaisin 20–01."
+        "desc": "Luoston yökerho. Karaokea ja bändejä. Kysy aukiolo hotellista."
       },
       "Pärjä Ski Bistro": {
-        "type": "Rinnebistro",
-        "desc": "Takarinteiden hissien tuntumassa. Bistron oma sivu myy Iso-Syötettä after ski -paratiisina, ja keväällä terassille paistaa iltapäiväaurinko."
+        "type": "Bistro rinteessä",
+        "desc": "Takarinteiden hissien vieressä. Keväällä terassille paistaa ilta-aurinko."
       },
       "TunturiPUB": {
         "type": "Pubi",
-        "desc": "Aivan eturinteiden vieressä KIDE-hotellin naapurissa. Auki 12–00, perjantaina ja lauantaina 03 asti, keittiö 21.30 asti."
+        "desc": "Eturinteiden vieressä. Pizzaa, burgereita ja lautapelejä."
       },
       "Restaurant Pirtti": {
         "type": "Ravintola ja baari",
-        "desc": "Santa's Hotel Tunturissa, noin kilometrin päässä rinteiltä. Ravintolan omin sanoin: hyviä juomia, mutkatonta syötävää ja iloinen after ski -tunnelma."
+        "desc": "Pubi Santa's Hotel Tunturissa, noin kilometrin päässä rinteiltä. Auki sesongilla."
       }
-    },
-    "north": {
-      "title": "Hiihtoa pohjoisempana?",
-      "sub": "Saariselkä ja Pyhä ovat rauhallisempia, intiimimpiä après-ski-kohteita kuin Levi tai Ylläs. Pienemmät ruuhkat ja tiheässä olevat revontulipubit tekevät niistä vaivan arvoisia.",
-      "saariselka": "Saariselän hotellit",
-      "pyha": "Pyhän hotellit"
     },
     "cta": {
       "title": "Katso kaikki baarit",
-      "sub": "Selaa baarien ja pubien koko listaus neljältä kohteelta.",
+      "sub": "Katso baarit ja pubit paikkakunnittain.",
       "btn": "Kaikki baarit ja pubit"
     },
-    "notFound": "Olos, Pallas ja Suomu listaavat omilla sivuillaan rinneravintoloita, mutta eivät yhtään baaria, yökerhoa tai after ski -iltaa. Kilpisjärvellä ei ole laskettelurinteitä lainkaan."
+    "notFound": "Oloksella, Pallaksella ja Suomulla on rinneravintoloita, mutta emme löytäneet sieltä baareja. Kilpisjärvellä ei ole laskettelurinteitä."
   },
   "cocktails": {
-    "title": "Lapin cocktailit: hilla ja puolukka",
-    "description": "Kolme arktista cocktailia: Cloudberry Sour, Northern Lights ja Lingonberry Spritz. Villit raaka-aineet hillasta tyrniin ja varattavat maistelut.",
+    "title": "Lapin cocktailit. Hillasta ja puolukasta",
+    "description": "Kolme arktista cocktailia. Cloudberry Sour, Northern Lights ja Lingonberry Spritz. Villit raaka-aineet hillasta tyrniin ja varattavat maistelut.",
     "hero": {
-      "title": "Arktiset cocktailit",
-      "sub": "Samat arktiset olosuhteet, jotka tekevät Lapin villimarjoista poikkeuksellisia, tekevät niistä myös erinomaisia lasissa. Tämä on cocktailkulttuuri, joka rakentuu kerätyille raaka-aineille, niille joita ei saa muualta."
+      "title": "Lapin cocktailit",
+      "sub": "Kolme drinkkiä, joissa on pohjoisen makuja. Kysy baarista myös alkoholiton versio."
     },
     "ingredientsTitle": "Raaka-aineet",
-    "ingredientsSub": "Arktiset olosuhteet tuottavat äärimmäisiä raaka-aineita, kasveja, jotka kehittävät vahvempia makuja ja ravinteita selvitäkseen kylmästä ja loputtomasta kesän auringosta.",
+    "ingredientsSub": "Näitä käytetään Lapin baareissa ja keittiöissä.",
     "stayBand": {
-      "kicker": "Yövy cocktailbaarin lähellä",
-      "title": "Älä aja kotiin, varaa huone vierestä",
-      "sub": "Useimmat parhaista cocktailbaareista ovat Rovaniemellä, Levillä tai Saariselällä. Hotellit kävelymatkan päässä:",
-      "cta": "Etsi hotelleja Lapista"
+      "title": "Yövy kävelymatkan päässä",
+      "sub": "Älä aja, jos olet juonut. Cocktailbaareja on Rovaniemellä, Levillä ja Saariselällä."
     },
     "cocktails": [
       {
         "name": "Cloudberry Sour",
-        "ingredients": "Suomalainen gini · lakkalikööri · sitruunamehu · munanvalkuainen · sokerisiirappi",
-        "description": "Arktisen alueen tunnuscocktail. Hilla, Arktiksen kulta, kypsyy vain 2–3 viikkoa joka heinäkuu subarktisilla soilla. Hunajan makea kirpeys toimii souressa täydellisesti. Munanvalkuaisvaahto kantaa tunturin tuoksun suoraan nenääsi.",
-        "season": "Hilla: heinä–elokuu"
+        "ingredients": "Hillaa, sitruunaa, munanvalkuaista ja sokeria",
+        "description": "Hapan ja makea juoma, jossa on hillaa. Päällä on vaahtoa munanvalkuaisesta, joten kerro baarissa, jos olet allerginen.",
+        "season": "Hilla kypsyy heinäkuussa"
       },
       {
         "name": "Northern Lights",
-        "ingredients": "Suomalainen vodka · blue curaçao · tonic · syötävä kimallus · lime",
-        "description": "Näyttäytymiscocktail. Sinivihreä kimallus pyörii lasissa, tietoinen kunnianosoitus revontulille. Tilataan parhaiten paikassa, jossa ikkuna avautuu pohjoiseen. Kimallus laskeutuu noin 30 sekunnissa; juo se ennen sitä.",
-        "season": "Revontulet: syys–maaliskuu"
+        "ingredients": "Tonicia, limeä ja syötävää kimalletta",
+        "description": "Sinivihreä juoma, jonka väri muistuttaa revontulia. Kimalle laskeutuu pohjalle hetkessä, joten ota kuva heti.",
+        "season": "Revontulia näkyy syyskuusta maaliskuuhun"
       },
       {
         "name": "Lingonberry Spritz",
-        "ingredients": "Prosecco · puolukkamehu · seljankukkalikööri · soodavesi · tuoreita puolukoita",
-        "description": "Syvänpunainen, kirpeä, raikas. Lapin villit puolukat, Suomen suosituin marja poimittavaksi, tasapainottavat kukkaista seljankukkaa kuplia vasten. Yksinkertainen mutta täsmälleen oikein. Sellainen juoma, joka näyttää kauniilta baarin kynttilänvalossa.",
-        "season": "Puolukka: elo–lokakuu"
+        "ingredients": "Kuohuviiniä, puolukkamehua, seljankukkaa, soodavettä ja puolukoita",
+        "description": "Punainen ja kirpeä juoma, jossa on kuplia. Puolukka tuo happamuuden ja seljankukka makeuden.",
+        "season": "Puolukka kypsyy syyskuussa"
       }
     ],
     "ingredients": [
       {
-        "name": "Hilla (lakka)",
-        "note": "Arktisen alueen harvinaisin marja, kasvaa vain subarktisilla soilla, 2–3 viikkoa vuodessa. Käytetään liköörissä, sorbetissa ja sour-mikseissä."
+        "name": "Hilla eli lakka",
+        "note": "Oranssi marja soilta. Siitä tehdään hilloa, juomia ja jälkiruokia."
       },
       {
         "name": "Puolukka",
-        "note": "Suomen rakastetuin villimarja. Kirpeä, maanläheinen, monikäyttöinen. Käytetään mehuissa, liköörissä ja koristeena."
+        "note": "Kirpeä punainen marja metsästä. Sitä on mehuissa, drinkeissä ja lihan kanssa."
       },
       {
         "name": "Koivunmahla",
-        "note": "Kerätään alkukeväällä mahlan virratessa. Puhdas, hentoisen makea. Käytetään pientislaamoiden väkevissä ja cocktailmiksereissä."
+        "note": "Koivusta valutetaan keväällä mahlaa. Se maistuu melkein vedeltä ja on vähän makeaa."
       },
       {
-        "name": "Tunturiajuruoho",
-        "note": "Kerätään tunturien niityiltä. Voimakkaampi kuin viljelty timjami äärimmäisten kasvuolosuhteiden takia."
+        "name": "Ajuruoho",
+        "note": "Pieni yrtti, joka tuoksuu timjamilta."
       },
       {
         "name": "Tyrni",
-        "note": "Kirkkaanoranssit marjat, joissa on grammaa kohden enemmän C-vitamiinia kuin appelsiinissa. Käytetään soureissa ja shoteissa."
+        "note": "Oranssi ja hyvin hapan marja. Se kasvaa meren rannalla, ei Lapin metsissä."
       },
       {
-        "name": "Suomalainen gini",
-        "note": "Useat suomalaiset tislaamot tekevät giniä, jossa on arktisia kasveja, koivua, katajaa, hillaa, kuusenkerkkää."
+        "name": "Kataja",
+        "note": "Havupensas, jonka siniset marjat maistuvat pihkaisilta. Niitä käytetään mausteena ruoassa ja juomissa."
       }
     ]
   },
   "craftBeer": {
-    "title": "Lapin pienpanimot: Tornio ja Rovaniemi",
-    "description": "Kaksi lappilaista panimoa oluineen: Tornion Panimo Ruotsin rajalla ja Lapland Brewery Rovaniemellä. Arktiset oluttyylit sekä kierrokset ja maistelut.",
+    "title": "Lapin panimot ja oluet. Tornio ja Rovaniemi",
+    "description": "Kaksi lappilaista panimoa oluineen. Tornion Panimo Ruotsin rajalla ja Lapland Brewery Rovaniemellä. Arktiset oluttyylit sekä kierrokset ja maistelut.",
     "hero": {
-      "title": "Pienpanimo-olut",
-      "sub": "Suomalainen pienpanimo-olut rakentuu samoille periaatteille kuin suomalainen ruoka: puhdas vesi, villit paikalliset raaka-aineet ja ei oikoteitä. Arktinen tuo oman makunsa jokaiseen pintiin."
+      "title": "Lapin panimot ja oluet",
+      "sub": "Kaksi panimoa, Rovaniemellä ja Torniossa. Kummassakin voit maistella olutta."
     },
-    "featuredKicker": "Toimituksen poiminta",
-    "knownBeers": "Tunnetut oluet",
     "tours": {
-      "kicker": "Kierrokset ja maistelut",
       "title": "Panimo- ja ruokakierroksia varattavissa nyt",
-      "sub": "Reaaliaikainen saatavuus GetYourGuidesta. Panimovierailuja, tislaamomaisteluja ja lappilaisia ruokakokemuksia Rovaniemellä, Saariselällä ja muualla.",
-      "fallback": "Katso kaikki Lapin ruoka- ja juomakokemukset GetYourGuidesta"
+      "sub": "Näet vapaat ajat ja hinnat GetYourGuidesta.",
+      "fallback": "Katso ruoka- ja juomaretket GetYourGuidesta"
     },
     "stay": {
-      "kicker": "Yövy panimon lähellä",
-      "title": "Skippaa taksi, varaa hotelli kävelymatkan päästä",
-      "body": "Tornion Panimo on joen toisella puolella keskustasta. Lapland Brewery sijaitsee Teollisuustien varrella, lyhyen matkan päässä Rovaniemen keskustasta. Valitse panimo ja varaa hotelli, josta pääset helposti takaisin.",
+      "title": "Yövy panimon lähellä",
+      "body": "Tornion Panimo on joen rannalla Torniossa. Lapland Brewery on Rovaniemellä lyhyen ajomatkan päässä keskustasta. Varaa taksi, jos aiot maistella.",
       "ctaRovaniemi": "Rovaniemi (Lapland Brewery)",
       "ctaTornio": "Tornio (Tornion Panimo)"
     },
@@ -1245,161 +761,104 @@
       {
         "name": "Tornion Panimo",
         "location": "Tornio (Ruotsin raja)",
-        "description": "Oluenpano alkoi Tornionjoen rannalla jo vuonna 1873. Hartwall sulki panimon vuonna 2010 ja siirsi tuotannon etelään, mutta vuonna 2016 yli 1 900 pientä sijoittajaa herätti panimon henkiin joukkorahoituksella. Panimo tekee sekä oluita että väkeviä, muun muassa Original Lapland Lageria ja Arctic Pale Alea, ja järjestää maistelukierroksia."
+        "description": "Torniossa on tehty olutta vuodesta 1873. Vanha tehdas suljettiin vuonna 2010, ja uusi panimo aloitti, kun yli 1 900 ihmistä sijoitti siihen. Panimolla voi käydä maistelemassa."
       },
       {
         "name": "Lapland Brewery",
         "location": "Rovaniemi",
-        "description": "Rovaniemen oma panimo Teollisuustiellä. Pubi on tankkien vieressä ja auki tiistaista lauantaihin. Panimokierros on tiistaina ja perjantaina klo 17:00 ja 18:30, ja se maksaa 25 €."
+        "description": "Rovaniemen oma panimo Teollisuustiellä. Pubi on tankkien vieressä ja auki tiistaista lauantaihin. Panimokierros on tiistaina ja perjantaina klo 17.00 ja 18.30, ja se maksaa 25 €."
       }
     ],
     "realBeers": {
       "title": "Oluet, joita täällä oikeasti pannaan",
-      "sub": "Jokainen alla oleva olut on panimon omalla tuotelistalla. Kaksi panimoa, molemmat oikeita: Lapland Brewery Rovaniemellä ja Tornion Panimo Ruotsin rajalla.",
+      "sub": "Kuusi olutta kahdesta panimosta.",
       "items": [
         {
           "name": "Hippu Lapland Golden Pilsner",
           "brewery": "Lapland Brewery · Rovaniemi",
           "abv": "4,3 %",
-          "desc": "Böömiläistyylinen pilsner, 4,3 %. Teollisuustien taproomin arkituoppi."
+          "desc": "Vaalea pils, 4,3 %."
         },
         {
           "name": "Saana Lapland Pale Ale",
           "brewery": "Lapland Brewery · Rovaniemi",
           "abv": "5,5 %",
-          "desc": "Pale ale, jossa on ripaus katajaa, 5,5 %, pantu napapiirillä."
+          "desc": "Pale ale, jossa on vähän katajaa, 5,5 %."
         },
         {
           "name": "Hölmö IPA",
           "brewery": "Lapland Brewery · Rovaniemi",
           "abv": "5,4 %",
-          "desc": "Panimon IPA, 5,4 %: humalainen pää valikoimassa, joka on enimmäkseen lagereita."
+          "desc": "IPA, jossa humala maistuu, 5,4 %."
         },
         {
           "name": "Loimu Savulager",
           "brewery": "Lapland Brewery · Rovaniemi",
           "abv": "",
-          "desc": "Savulager. Loimu on se avotuli, jonka vieressä lohi loimutetaan."
+          "desc": "Savulta maistuva lager. Panimo tekee sitä syksyllä."
         },
         {
           "name": "Lapland Original Lager",
           "brewery": "Tornion Panimo · Tornio",
           "abv": "5,2 %",
-          "desc": "Lippulaiva panimolta, jonka 1 900 piensijoittajaa toi takaisin vuonna 2016. Lager, 5,2 %."
+          "desc": "Vaalea lager, panimon tunnetuin olut, 5,2 %."
         },
         {
           "name": "Routa Imperial Stout Bourbon Oaked",
           "brewery": "Tornion Panimo · Tornio",
           "abv": "8,0 %",
-          "desc": "Bourbon-tammessa kypsytetty imperial stout, 8,0 %. Routa on listan talvinen pää."
+          "desc": "Tumma ja vahva olut, joka on kypsynyt tammessa, 8,0 %."
         }
       ]
     }
   },
   "drinkingCulture": {
-    "title": "Suomalainen juomakulttuuri Lapissa",
-    "description": "Koskenkorva, lonkero, Lapin Kulta, saunakalja ja kalsarikännit: miten suomalaiset oikeasti juovat ja mitä tuoppi maksaa lappilaisessa baarissa.",
+    "title": "Suomalainen juomakulttuuri. Lonkero, saunakalja, kalsarikännit",
+    "description": "Lonkeron historia, suomalaiset oluet, saunakulttuuri ja mitä kalsarikännit tarkoittaa. Juomatavat ja myyntisäännöt Suomessa lyhyesti selitettynä.",
     "hero": {
       "title": "Suomalainen juomakulttuuri",
-      "sub": "Perjantai-illan Koskenkorvasta kalsarikänneihin alusvaatteissa. Opas siitä, miten suomalaiset oikeasti juovat."
+      "sub": "Mitä Suomessa juodaan, milloin ja mitä säännöt sanovat."
     },
     "intro": [
-      "Suomalainen juomakulttuuri rakentuu ristiriidoille. Suomella on yksi Euroopan tiukimmista alkoholilainsäädännöistä, valtiollinen vähittäismyyntimonopoli, rajatut pubien aukioloajat, korkeat verot ja silti Euroopan innokkaimpiin kuuluvat juojat. Alkoholi ei täällä ole taustamelua. Se on tietoinen teko, joka otetaan vakavasti ja usein juhlamenoin.",
-      "Lapissa erityisesti juominen kietoutuu ympäristöön. Juodaan rinnepäivän jälkeen, moottorikelkkaretken jälkeen, revontulijahdin jälkeen. Kylmä tekee lämpimästä juomasta paremman. Pimeä tekee kynttilävalossa olevan pubin lämpimämmäksi. Hiljaisuus tekee naurusta äänekkäämpää."
+      "Suomessa vahvaa alkoholia myydään vain valtion omistamassa Alkossa. Verot ovat korkeat, joten juomat maksavat paljon. Moni juo viikonloppuna, ja yhä useampi jättää alkoholin kokonaan pois.",
+      "Lapissa ilta alkaa usein saunasta tai laskupäivän jälkeen. Voit hyvin tilata alkoholittoman juoman. Niitä on lähes joka baarissa."
     ],
-    "kossu": {
-      "title": "Koskenkorva, kansallisväkevä",
-      "body": [
-        "Jos Suomella on kansallisväkevä, henkisesti ja kirjaimellisesti, se on Koskenkorva. \"Kossu\" kaikille, jotka sen tuntevat. 38 til-% viljaviina, joka tislataan suomalaisesta ohrasta Pohjanmaan Koskenkorvan kylässä vuodesta 1953. Tislaamo pyörii 24 tuntia vuorokaudessa, joka päivä.",
-        "Koskenkorva ei ole vodka, se on nimenomaan viljaviina, hieman karkeamman, omaleimaisemman profiilin omaava kuin suodatettu vodka. Se on kuitenkin äärimmäisen puhdas: tislattu erittäin korkeaan puhtauteen, hyvin vähän sivuaineita. Suomalaiset kertovat, että krapula on lähes olematon halvempiin väkeviin verrattuna. Tämä on joko totta tai erittäin onnistunut suomalainen myytti.",
-        "Miten suomalaiset sitä juovat? Kylmänä, suorana, pienestä lasista. Joskus olutchaserin kanssa (yhdistelmää kutsutaan viinaksi + kaljaksi, klassinen suomalainen työväenluokan pari). Lapissa sitä on tarjolla joka pubissa, useimmiten speed-railissa. Sitä on ollut suomalaisilla pöydillä häissä, hautajaisissa, lauantain saunailloissa ja sunnuntaiaamuissa. Se ei ole glamouria. Se on pointti."
-      ],
-      "factsLabel": "Pikatiedot:",
-      "facts": "Valmistaja Altia (nykyään Anora Group). Yli 10 miljoonaa litraa myydään Suomessa vuosittain. Koskenkorvan kylässä asuu noin 1 500 ihmistä. Tislaamo on yksi maailman tehokkaimmista viljatislaamoista: nollajäte, ja mäski syötetään karjalle."
-    },
-    "finlandia": {
-      "title": "Finlandia Vodka, Suomesta maailmalle",
-      "body": [
-        "Vaikka Koskenkorva on suomalaisille, Finlandia on Suomen lahja muulle maailmalle. Lanseerattu vuonna 1970, samana vuonna kuin ensimmäinen Maan päivä, mikä on joko sattumaa tai erittäin tietoista brändäystä, Finlandia oli yksi ensimmäisistä premium-vodkista, joka markkinoi \"puhtautta\" pääväitteenään.",
-        "Reseptin yksinkertaisuus on tarkoituksellinen: Suomessa kasvanut kuusitahoinen ohra ja jääkautinen lähdevesi Rajamäeltä, noin 50 km Helsingistä pohjoiseen. Vesi on tähti. Suomalainen jääkautinen lähdevesi on yksi maailman pehmeimmistä, vähämineraalinen ja hyvin pehmeä, mikä tuottaa selvästi puhtaan, kevyen vodkan, jossa ei käytännössä ole jälkimakua.",
-        "Finlandia tislataan yli 200 kertaa jatkuvassa tislausprosessissa, ei eräkohtaisesti kuten useimmat premium-väkevät. Tulos on äärimmäisen tasalaatuinen. Se on voittanut kansainvälisiä sokkomaisteluja paljon kalliimpia kilpailijoita vastaan. Suomessa se on edelleen kohtuuhintainen. Ulkomailla se kantaa suomalaista alkuperäänsä premium-laatumerkkinä."
-      ],
-      "factsLabel": "Pikatiedot:",
-      "facts": "Coca-Cola HBC:n omistuksessa vuodesta 2023; sitä ennen omistaja oli Brown-Forman (Jack Daniel'sin emoyhtiö). Saatavilla yli 80 maassa. Ikoninen huurrettu pullomuotoilu on tuskin muuttunut vuodesta 1970. Valmistetaan Rajamäen tislaamolla, joka on tehnyt väkeviä vuodesta 1888."
-    },
     "lapinKulta": {
       "title": "Lapin Kulta, kultaa arktiselta",
       "body": [
-        "Jos jokin olut kuuluu Lapin baarioppaaseen, se on Lapin Kulta. Panimo perustettiin vuonna 1873 Tornioon, Suomen ja Ruotsin rajalle Tornionjoen suulle, ja olut kantoi tuota arktista osoitetta reilusti yli vuosisadan. Hartwall sulki Tornion panimon vuonna 2010 ja siirsi tuotannon Lahteen, joten nimi osoittaa yhä pohjoiseen, vaikka olutta ei enää panna täällä.",
-        "Lapin Kulta on Suomen klassinen pale lager, puhdas, kevyt, maltainen ja mutkaton. Se ei voita pienpanimo-olutpalkintoja eikä yritäkään. Se on olut, joka on ollut suomalaisilla mökkipöydillä, saunalauteilla ja festarialueilla viiden sukupolven ajan. Kun suomalainen sanoo \"otetaan kalja\", tämä on usein se kalja. Lapissa erityisesti Lapin Kullan tilaaminen paikallisesta pubista tuntuu oikealta tavalla, johon mikään tuontilager ei pysty.",
-        "Brändi on vaihtanut omistajia vuosikymmenten mittaan, ja nykyään se kuuluu Hartwallille ja sen emoyhtiölle Royal Unibrew'lle, mutta olut itsessään pysyy suomalaisena perusasiana. Sen löytää joka Lapin baarista, joka kaupasta, joka Alkosta. Se on parhaassa mahdollisessa mielessä täysin tavallinen."
+        "Lapin Kulta on lager, jonka panimo perustettiin Tornioon vuonna 1873. Tornion tehdas suljettiin vuonna 2010, ja olut tehdään nyt Lahdessa.",
+        "Se on vaalea ja mieto peruslager. Jos haluat olutta, joka tehdään Lapissa, kysy Rovaniemen tai Tornion panimon oluita.",
+        "Lapin Kultaa myydään ruokakaupoissa ja monessa baarissa."
       ],
-      "priceTitle": "Suomalainen olut, mitä maksaa",
-      "prices": [
-        {
-          "label": "Lapin Kulta (0,33 l tölkki, kauppa)",
-          "value": "~2,30 €"
-        },
-        {
-          "label": "Karhu lager (0,33 l tölkki, kauppa)",
-          "value": "~2,30 €"
-        },
-        {
-          "label": "Sandels lager (0,33 l tölkki, kauppa)",
-          "value": "~2,20 €"
-        },
-        {
-          "label": "Koff Porter / erikoisuus (0,33 l, Alko)",
-          "value": "~3,50–4,50 €"
-        },
-        {
-          "label": "Hanapintti Lapin baarissa",
-          "value": "~6–8 €"
-        },
-        {
-          "label": "Pienpanimopintti Lapin baarissa",
-          "value": "~7–10 €"
-        }
-      ],
-      "priceFootnote": "Hinnat arvioita vuodelta 2025. Ruokakaupat myyvät olutta enintään 8,0 til-%:iin asti, sitä vahvemmat oluet saa vain Alkosta. Muulla tavalla kuin käymisteitse valmistettuja juomia, kuten väkeviin pohjautuvia sekoitejuomia, kaupat myyvät enintään 5,5 til-%:iin asti.",
-      "otherLabel": "Muita tutustumisen arvoisia suomalaisia lagereita:",
-      "other": "Karhu, Suomen myydyin olut, hieman maltaisempi kuin Lapin Kulta. Sandels, nimetty suomalaisen sotasankarin mukaan, suosittu budjettilager. Olvi, pantu Iisalmessa vuodesta 1878, ainoa suuri suomalainen panimo, joka on yhä suomalaisomistuksessa. Koff, Helsingin vanhin panimobrändi (1819), nykyään Sinebrychoffin/Carlsbergin omistuksessa."
+      "otherLabel": "Muita suomalaisia oluita",
+      "other": "Karhu on vähän maltaisempi. Sandels on nimetty Suomen sodan kenraalin mukaan. Olvi tulee Iisalmesta. Koff on vanha helsinkiläinen merkki."
     },
     "lonkero": {
       "title": "Lonkero, syntyi olympialaisia varten",
       "body": [
-        "Vuonna 1952 Helsinki isännöi kesäolympialaisia, ja vieraita virtasi ympäri maailmaa, enemmän kuin kaupungin harvat anniskelupaikat olisivat ikinä ehtineet palvella. Valtion alkoholimonopoli Alko kääntyi Hartwallin puoleen: tarvittiin valmis juomasekoitus, jota voitaisiin myydä laillisesti kisapaikoilla.",
-        "Hartwallin vastaus oli Original Long Drink: suomalaista giniä ja greippisoodaa, 5,5 til-%. Kevyt, raikas, hieman karvas. Sitä piti valmistaa vain kisojen ajan, mutta yleisö päätti toisin: kysyntä piti juoman tuotannossa olympialaisten jälkeenkin. Lonkero oli syntynyt.",
-        "Tänään lonkero on kulttuuri-instituutio ja kokonainen juomakategoria, jonka kärjessä harmaansininen Original-tölkki kulkee yhä. Kategoria on levinnyt maailmalle asti. Yhdysvalloissa suomalaisyrittäjät tekivät long drinkistä oman brändinsä, ja lonkero lienee suomalaisten juomien historian onnistunein puolivahingossa syntynyt vientituote."
-      ],
-      "brand": {
-        "kicker": "Alkuperäinen vuodesta 1952",
-        "title": "Hartwall Original Long Drink",
-        "facts": [
-          "Kehitetty Helsingin olympialaisiin 1952 Alkon toimeksiannosta",
-          "Suomalaista giniä ja greippiä: sama resepti yhä, 5,5 til-%",
-          "Harmaansininen tölkki on suomalaisten baarien, terassien ja saunailtojen vakiokalustoa"
-        ]
-      }
+        "Helsingissä pidettiin kesäolympialaiset vuonna 1952. Vieraita tuli niin paljon, että tarvittiin valmis juoma, jota oli helppo myydä.",
+        "Juoma tehtiin ginistä ja greipistä. Siinä on 5,5 prosenttia alkoholia. Se oli tarkoitettu vain kisoihin, mutta myynti jatkui.",
+        "Nyt lonkeroa saa lähes joka baarista ja kaupasta. Makuja on monta, ja osa on alkoholittomia."
+      ]
     },
     "kalsarikannit": {
       "title": "Kalsarikännit, alusvaatteissa juomisen taide",
       "body": [
-        "Suomen kielessä on käsite, jolla ei ole suoraa vastinetta missään muussa kielessä: kalsarikännit. Sanoista kalsarit ja känni. Kirjaimellisesti: \"alusvaatteissa kännissä.\" Käytäntö juoda kotona, yksin tai läheisten kanssa, alusvaatteissa, täysin ilman aikomusta lähteä mihinkään.",
-        "Tätä ei pidetä Suomessa häpeällisenä. Sitä ei pidetä epäsosiaalisena. Monet suomalaiset pitävät sitä rentoutumisen huippuna, tietoisena kieltäytymisenä siitä sosiaalisesta esityksestä, jonka baariin meneminen vaatii. Ei pukeutumista. Ei taksin odottelua. Ei pintapuhetta tuntemattomien kanssa. Vain sohva, valitsemasi juoma ja vapaus katsoa mitä haluat televisiosta.",
-        "Vuonna 2018 Suomen ulkoministeriö hyväksyi käsitteen virallisesti osana kansallista kampanjaa selittää suomalaista kulttuuria maailmalle. He julkaisivat kalsarikänni-emojisarjan, alusvaatteissa oleva henkilö juoma kädessään. Kampanja levisi maailmalla kulovalkean tavoin. Suomi oli hetken aikaa eniten keskusteltu maa kansainvälisissä uutisissa syystä, jolla ei ollut mitään tekemistä politiikan kanssa.",
-        "Kalsarikännit ei ole pelkkä vitsi. Se heijastaa jotain aitoa suomalaisesta kulttuurista: yksinolon arvoa, oman kodin mukavuutta ja syvää kansallista epäluuloa esitettyä sosiaalisuutta kohtaan. Lapissa, missä talvet ovat pitkiä, pimeitä ja kylmiä, kalsarikännit on käytännössä selviytymismekanismi."
+        "Kalsarikännit tarkoittaa, että juo kotona alusvaatteissa eikä aio lähteä mihinkään. Sana tulee sanoista kalsarit ja känni.",
+        "Sanaa käytetään usein vitsinä. Monelle ilta sohvalla on tärkeämpi kuin juoma.",
+        "Suomen ulkoministeriö teki sanasta emojin vuonna 2015. Se kuuluu kokoelmaan, jossa selitetään suomalaisia tapoja ja tunteita.",
+        "Voit viettää saman illan myös teen ja hyvän elokuvan kanssa."
       ],
-      "rulesTitle": "Miten harjoittaa kalsarikännejä oikeaoppisesti",
+      "rulesTitle": "Koti-ilta suomalaisittain",
       "rules": [
-        "1. Laita päällesi mukavimmat alusvaatteet, jotka omistat.",
-        "2. Täytä jääkaappi ennen pimeän tuloa (tämä ei ole neuvoteltavissa).",
-        "3. Sammuta puhelimen ilmoitukset.",
-        "4. Istu alas. Älä nouse seisomaan vähintään kahteen tuntiin.",
-        "5. Juo hitaasti. Tämä ei ole kilpailu.",
-        "6. Älä missään olosuhteissa tee suunnitelmia lähteä myöhemmin ulos."
+        "1. Vaihda mukaviin vaatteisiin.",
+        "2. Hae syötävää ja juotavaa ennen iltaa.",
+        "3. Laita puhelin äänettömälle.",
+        "4. Valitse elokuva tai sarja.",
+        "5. Juo hitaasti ja muista myös vesi.",
+        "6. Jää kotiin."
       ],
-      "book": "Käsitteestä on kirjoitettu kirjakin: Miska Rantasen Kalsarikänni (S&S, 2018), joka julkaistiin samana vuonna englanniksi nimellä Pantsdrunk (HarperCollins)."
+      "book": "Aiheesta on myös kirja. Miska Rantasen Kalsarikänni ilmestyi vuonna 2018, ja englanniksi sen nimi on Pantsdrunk."
     },
     "sauna": {
       "title": "Sauna ja sisu, koko kuva",
@@ -1411,56 +870,23 @@
     },
     "cta": {
       "title": "Koe se itse",
-      "sub": "Teoria on mielenkiintoinen. Käytäntö on parempi. Etsi baarit, joissa suomalainen juomakulttuuri elää.",
-      "btnStay": "Etsi majoitus Lapista",
-      "btnExplore": "Tutki kaikki baarit"
+      "sub": "Valitse paikkakunta ja katso, mitä siellä on auki.",
+      "btnStay": "Etsi majoitus",
+      "btnExplore": "Kaikki baarit"
     }
   },
   "about": {
     "title": "Tietoa LaplandBarsista",
-    "description": "Tietoa LaplandBarsista: riippumatonta toimitusta siitä miten ja missä Lappi juo.",
+    "description": "Tietoa LaplandBarsista. Riippumaton opas siihen, miten ja missä Lapissa juodaan.",
     "h1": "Tietoa LaplandBarsista",
     "body": [
-      "LaplandBars on riippumaton toimituksellinen opas Suomen Lapin baareihin, pubeihin, jääbaareihin ja iltakohteisiin, kirjoitettu Suomessa, ei tietokannasta generoitu.",
-      "Jokainen tällä sivustolla listattu kohde on oikea paikka; tiedot on koottu paikkojen omilta sivuilta ja Google-tiedoista. Kattavuus keskittyy Rovaniemeen, Leviin, Ylläkseen ja Saariselälle, Suomen Lapin neljään tärkeimpään kohteeseen ja listaukset päivitetään kun paikkoja avautuu, suljetaan tai muuttuu. Lähteet näkyvillä; korjaukset tervetulleita.",
-      "LaplandBars on osa <1>LaplandVibes</1>-ekosysteemiä, Suomen Lappia kattavaa erikoismatkailusivustojen verkostoa.",
-      "Sivustoa ylläpitää LaPeso Oy (Suomi). Kysymykset tai korjaukset: <1>info@laplandvibes.com</1>",
-      "Osa sivuston linkeistä on kumppanilinkkejä. Saamme pienen palkkion, kun varaat niiden kautta, eikä se maksa sinulle mitään lisää. Tulo kattaa ylläpidon ja sen ajan, joka listausten ajantasaisena pitämiseen menee. Se ei päätä mitkä paikat täällä ovat: komissio tulee hotelli- ja retkikumppaneilta, ei baareilta. Millään näillä sivuilla ei ole maksettua näkyvyyttä: yksikään baari ei maksa listauksesta eikä toimituksen poiminnasta.",
-      "Mikä tämä ei ole: varausalusta. Täällä ei ole reaaliaikaista saatavuutta eikä varausjärjestelmää. Jokainen paikka linkittää omalle sivulleen, ja se on tarkoituksellista: paikka itse on ainoa lähde joka tietää tämän illan aukioloajat ja sen onko terassi auki. Sivujen hinnat ja ajat ovat lähtökohta, loput kannattaa varmistaa ovella."
-    ],
-    "back": "← Takaisin etusivulle"
-  },
-  "newsletter": {
-    "kicker": "<1>#LAPLANDVIBES</1>-uutiskirje",
-    "headlineLine1": "Juomme enimmäkseen Lapissa.",
-    "headlineLine2": "Sitten kirjoitamme mitä opimme.",
-    "sub": "Yksi lyhyt sähköposti silloin kun revontuli-ikkuna aukeaa, kun jääbaarit paljastavat talvensa tai kun après-skin lineup on aidosti lennon arvoinen. Kirjoitettu Suomesta, englanniksi. Vain kun on jotain oikeasti kerrottavaa, ei koskaan aikataulun mukaan.",
-    "benefits": [
-      {
-        "title": "Kun revontulet oikeasti näkyvät",
-        "body": "Seuraamme Ilmatieteen laitoksen ennustetta joka selkeänä iltana. Kun KP osuu, ilmoitamme, jotta voit olla baarissa oikealla ikkunalla kun valot syttyvät."
-      },
-      {
-        "title": "Kun jääbaarit avautuvat",
-        "body": "Arctic SnowHotel ja Lainio rakennetaan uudelleen joka joulukuussa. Kerromme oikeat avajaispäivät ja kumpi vuoden teema on matkan arvoinen, ennen kuin varaussivut täyttyvät."
-      },
-      {
-        "title": "Kuka soittaa après-skillä",
-        "body": "Hullu Poro Areena julkaisee kauden lineupinsa marraskuussa. Välitämme nimet, jotka kannattaa lennättää paikalle, pienet Bar Levi Ihku -illat ja Saariselän keikat."
-      },
-      {
-        "title": "Uudet kierroksen arvoiset baarit",
-        "body": "Uusi kausiolutlista Rovaniemellä. Pop-up-cocktailbaari. Uusi panimo Tornion suunnalla. Kerromme avauksista silloin, kun ne vielä tuntuvat uusilta."
-      }
-    ],
-    "doneMessage": "Selvä. Nähdään revontulien alla.",
-    "emailPlaceholder": "sinun@email.com",
-    "submitIdle": "Lähetä minulle Lappia",
-    "submitLoading": "Lähetetään…",
-    "errorPrefix": "Tilaus ei onnistunut",
-    "errorFallback": "Tilaus ei onnistunut. Yritä uudelleen tai lähetä viesti osoitteeseen info@laplandvibes.com.",
-    "footnote": "Yksi sähköposti silloin kun on jotain sanottavaa. Peruuta yhdellä klikkauksella, ilman kysymyksiä.",
-    "emailLabel": "Sähköposti"
+      "LaplandBars on opas Suomen Lapin baareihin, pubeihin ja jääbaareihin.",
+      "Tiedot tulevat baarien omilta sivuilta ja Googlesta. Mukana on Rovaniemi, kuusi Lapin hiihtokeskusta sekä Ruka ja Iso-Syöte. Kerro meille, jos jokin on väärin.",
+      "LaplandBars kuuluu <1>LaplandVibes</1>-verkostoon, jonka sivustot kertovat Suomen Lapista.",
+      "Sivustoa ylläpitää LaPeso Oy. Kysymykset ja korjaukset osoitteeseen <1>info@laplandvibes.com</1>",
+      "Osa linkeistä on kumppanilinkkejä. Kun varaat hotellin tai retken, saamme pienen palkkion, ja sinä maksat saman hinnan. Baarit eivät maksa paikastaan listalla.",
+      "Täällä ei voi varata pöytää. Mene baarin omalle sivulle ja tarkista, mihin asti se on tänään auki."
+    ]
   },
   "privacy": {
     "title": "Tietosuojaseloste",
@@ -1474,77 +900,62 @@
     "title": "Evästekäytäntö",
     "description": "Miten LaplandBars käyttää evästeitä. Evästeet ovat pieniä tekstitiedostoja, jotka tallentuvat laitteellesi vieraillessasi verkkosivustolla."
   },
-  "heroComponent": {
-    "titleLine1": "Lapin parhaat baarit",
-    "openYearRound": "Avoinna ympäri vuoden",
-    "iceBarsWinter": "Jääbaarit talvikaudella",
-    "exploreVenues": "Tutustu paikkoihin"
-  },
-  "rideBand": {
-    "kicker": "Kotimatka",
-    "title": "Sovi kyyti ennen ensimmäistä tuoppia",
-    "sub": "Juomat on se helppo osa. Mieti ensin miten pääset takaisin mökille, niin illan voi aloittaa rauhassa."
-  },
   "experiences": {
     "barCrawl": {
-      "kicker": "Varaa",
       "rovaniemi": {
-        "title": "Baari- ja panimokierrokset Rovaniemellä",
-        "body": "Haluatko sopia kaiken valmiiksi jo ennen lähtöä? Opastetut panimovierailut, maistelut ja baarikävelyt Rovaniemellä ovat varattavissa nyt, oikeilla saatavuuksilla ja arvosteluilla.",
+        "title": "Baari- ja panimokierroksia Rovaniemellä",
+        "body": "Opas vie sinut panimoon tai muutamaan baariin. Näet hinnan ja vapaat ajat ennen kuin varaat.",
         "cta": "Katso Rovaniemen kierrokset"
       },
       "levi": {
-        "title": "Opastetut illanvietot Levillä",
-        "body": "Levi on tehty tätä varten. Selaa after ski- ja baarielämyksiä, jotka opas hoitaa puolestasi, niin sinun ei tarvitse suunnitella, vaan pääset suoraan paikalle.",
-        "cta": "Katso Levin elämykset"
+        "title": "Iltaretkiä Levillä",
+        "body": "Opas suunnittelee illan puolestasi. Katso, mitä juuri nyt on tarjolla.",
+        "cta": "Katso Levin retket"
       },
       "sectionTitle": "Haluatko opastetun illan? Varaa etukäteen"
     },
     "cocktail": {
-      "kicker": "Tee itse",
       "title": "Drinkki- ja maisteluelämykset",
-      "body": "Osa Lapin parhaista arktisen drinkin ja viinan maistelutuokioista on varattavissa oppaan kanssa. Opi tekemään lakkasour itse lähteellä, ja tilaa se sitten kuin konkari.",
-      "cta": "Katso drinkkielämykset"
+      "body": "Voit oppia tekemään drinkin, jossa on hillaa tai puolukkaa. Kysy myös alkoholitonta vaihtoehtoa.",
+      "cta": "Katso kurssit"
     }
   },
   "cities": {
     "shared": {
-      "kicker": "Missä juoda",
       "countLabel": "{{count}} baaria {{at}}",
       "countLabel_one": "1 baari {{at}}",
-      "bestRated": "Paras arvio {{rating}}",
-      "hoursNote": "Aukioloajat elävät täällä hiihtokauden mukaan. Tarkista baarin oma sivu ennen lähtöä.",
+      "hoursNote": "Aukioloajat muuttuvat hiihtokauden mukaan. Tarkista ne baarin omalta sivulta ennen lähtöä.",
       "stayHeadline": "Yövytkö {{at}}?",
-      "stayLead": "Varaa huone kävelymatkan päästä yllä olevista baareista.",
-      "stayCta": "Etsi majoitus: {{name}}",
+      "stayLead": "Katso huoneet baarien lähellä.",
+      "stayCta": "Etsi majoitus ({{name}})",
       "otherCities": "Baarit muualla Lapissa",
       "allBars": "Kaikki baarit →",
-      "cityPageCta": "{{name}}: baariopas →",
+      "cityPageCta": "Katso baarit ({{name}}) →",
       "eatHere": "Ravintolat {{at}}",
       "nightlifeHere": "Yöelämä {{at}}"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
       "at": "Rovaniemellä",
-      "title": "Baarit Rovaniemellä: pubit, cocktailit ja jääbaari",
-      "description": "Missä juoda Rovaniemellä: keskustan pubit ja cocktailbaarit, panimon taproom ja jääbaari 30 minuutin päässä. Google-arviot, aukioloajat ja hinnat.",
-      "h1": "Baarit Rovaniemellä",
-      "tagline": "Lapin ainoa kaupunki, jossa baarin voi valita kävellen.",
-      "intro": "Rovaniemen baarit ovat tiiviissä ruudukossa Rovakadun, Koskikadun, Korkalonkadun ja Maakuntakadun välissä, joten ilta täällä on kävely, ei taksimatka. Rovakadun Café & Bar 21 on se cocktailpaikka, jonka koko kaupunki mainitsee, Korkalonkadun Uitto Pub on vanha instituutio, Valtakadun Kauppayhtiö yhdistää oluen ja livemusiikin, ja Maakuntakadun Roy Club jatkaa, kun muut sulkevat. Kahden takia kannattaa lähteä keskustasta: Lapland Brewery kaataa omaa oluttaan tankkien vieressä Teollisuustiellä, ja Arctic SnowHotelin jääbaari Sinetässä, noin 30 minuutin päässä, rakennetaan jäästä uudelleen joka joulukuu.",
+      "title": "Rovaniemen baarit. Pubit, cocktailit ja jääbaari",
+      "description": "Missä juoda Rovaniemellä. Keskustan pubit ja cocktailbaarit, panimon taproom ja jääbaari 30 minuutin päässä. Google-arviot, aukioloajat ja hinnat.",
+      "h1": "Rovaniemen baarit",
+      "tagline": "Keskustassa pääset baarista toiseen kävellen.",
+      "intro": "Useimmat baarit ovat keskustassa muutaman kadun alueella. Cocktaileja saa Café & Bar 21:stä Rovakadulta, ja Uitto Pub on Korkalonkadulla. Kauppayhtiössä Valtakadulla on ruokaa ja musiikkia. Roy Club Maakuntakadulla on auki joka yö. Keskustan ulkopuolella ovat Lapland Breweryn panimopubi ja Arctic SnowHotelin jääbaari.",
       "know": [
         "Lapland Breweryyn, Pub Sarveen ja jääbaariin tarvitset taksin tai auton.",
-        "Jääbaari on auki 15.12.–31.3. klo 11:00–22:00. Tarvitset lumihotellin lipun, joka maksaa 35 €.",
-        "Panimokierros on tiistaina ja perjantaina klo 17:00 ja 18:30. Se maksaa 25 €."
+        "Jääbaari on auki 15.12.–31.3. klo 11.00–22.00. Tarvitset lumihotellin lipun, joka maksaa 35 €.",
+        "Panimokierros on tiistaina ja perjantaina klo 17.00 ja 18.30. Se maksaa 25 €."
       ]
     },
     "levi": {
       "name": "Levi",
       "at": "Levillä",
-      "title": "Baarit Levillä: après-ski, pubit ja pitkät illat",
-      "description": "Missä juoda Levillä: Hullu Poro Areena, Bar Ihku ja kylän pubit rinteen juurella sekä tunturin huipun ravintola. Arviot, aukioloajat ja hinnat.",
-      "h1": "Baarit Levillä",
-      "tagline": "Suomen après-ski-pääkaupunki. Hissit pysähtyvät klo 16.00 ja baarit täyttyvät heti perään.",
-      "intro": "Levin baarit ovat tiiviisti eturinteen juurella kylässä, jonka virallinen nimi on Sirkka. Siksi postiosoitteissa lukee Sirkka tai Kittilä. Hissitien Hullu Poro Areena on se iso sali: kaksi kerrosta, kymmenen baaria ja konsertti-iltoina jopa 1 700 ihmistä. Keskuskujan Bar Ihku ja Hiihtäjänkujan Pub Hölmölä hoitavat myöhäisvuoron, Public House Sohva ja Pub Old Mates oluen ja jalkapallon, ja Myllyjoentien Bar Alakerta pitää open stage -jamit sunnuntaisin. Restaurant Tuikku on poikkeus: se on tunturin huipulla ja vetää iltapäivän après-skin, kun hiihtokausi on käynnissä.",
+      "title": "Levin baarit. After ski, pubit ja pitkät illat",
+      "description": "Missä juoda Levillä. Hullu Poro Areena, Bar Ihku ja kylän pubit rinteen juurella sekä tunturin huipun ravintola. Arviot, aukioloajat ja hinnat.",
+      "h1": "Levin baarit",
+      "tagline": "Baarit ovat kylässä rinteen juurella.",
+      "intro": "Levin baarit ovat lähekkäin kylässä. Hullu Poro Areenaan mahtuu 1 700 ihmistä, ja se on auki keikkailtoina. Bar Ihkussa ja Pub Hölmölässä menoa on myöhään. Public House Sohvaan ja Pub Old Matesiin voi mennä oluelle, ja Old Matesissa näkyy urheilua. Bar Alakerrassa on avoin lava sunnuntaina. Restaurant Tuikku on ylhäällä tunturissa.",
       "know": [
         "Tuikku on tunturin päällä. Muihin pääset kävellen.",
         "Hullu Poro Areenan keikoille tarvitset lipun. Katso hinta etukäteen.",
@@ -1554,25 +965,25 @@
     "yllas": {
       "name": "Ylläs",
       "at": "Ylläksellä",
-      "title": "Ylläksen baarit: Äkäslompolo, Ylläsjärvi ja rinnepubit",
-      "description": "Missä juoda Ylläksellä: kyläpubit ja kellariyökerho Äkäslompolossa, rinneravintolat molemmin puolin, järvenrantagrilli Ylläsjärvellä.",
+      "title": "Ylläksen baarit. Äkäslompolo, Ylläsjärvi ja rinnepubit",
+      "description": "Missä juoda Ylläksellä. Kyläpubit ja kellariyökerho Äkäslompolossa, rinneravintolat molemmin puolin, järvenrantagrilli Ylläsjärvellä.",
       "h1": "Ylläksen baarit",
-      "tagline": "Kaksi baarikylää, Äkäslompolo ja Ylläsjärvi, ja rinnepubit molemmin puolin: osoite kertoo, kumpi lista on sinun.",
-      "intro": "Ylläksellä on kaksi baarikylää, ja osoite kertoo kummalla puolella olet. Äkäslompolossa Selvä Pyy osoitteessa Tunturintie 16 on paikallisten ja hiihtäjien pubi, Joiku Pubilla Jakolantiellä on kylän suurin aurinkoterassi ja karaokelava, ja Los Lompolos Sivulantiellä on keskustan pieni cocktailhuone. Kolme paikkaa jakaa saman osoitteen Äkäsentie 10: Ravintola Pirtukirkko, sen vieressä Takka-baari ja alakerrassa Pirtukellari Night Club. Y1 Ski Pub osoitteessa Tunturintie 56 on samalla puolella, lähellä Aurinko-Expressin lähtöasemaa Aurinkokurussa. Ylläsjärvellä Ski pub Ala-Asema ja Bistro Hissi ovat molemmat osoitteessa Iso-Ylläksentie 44, gondolin ala-aseman ja Ylläs Express -hissin vieressä, ja Lapland Hotels Saagan Bistro on numerossa 42. Bar Kaappi ja Taiga Ylläs jakavat osoitteen Vaeltajantie 2 Ylläs Ski Southin rinteen juurella, ja Miilu Bar & Grill on Ylläsjärven rannalla osana Miilu Resortia.",
+      "tagline": "Baareja on kahdessa kylässä, Äkäslompolossa ja Ylläsjärvellä.",
+      "intro": "Äkäslompolossa ovat Selvä Pyy, Joiku Pub ja pieni cocktailbaari Los Lompolos. Äkäshotellissa on aulabaari, tanssiravintola Pirtukirkko ja yökerho Pirtukellari. Ylläsjärvellä ovat Taiga, Bar Kaappi, gondolihissin vieressä Ala-Asema ja järven rannalla Miilu. Kylien välillä tarvitset auton tai taksin.",
       "know": [
         "Katso osoitteesta, kummassa kylässä baari on. Postinumero 95970 on Äkäslompolo ja 95980 Ylläsjärvi.",
         "Aurinkoravintola ja Bistro Hissi ovat auki vain, kun hissit käyvät.",
-        "Hotellien baarit voivat olla kiinni loppusyksyllä ja keväällä. Cafe & Bar Routa sulkee klo 17:00."
+        "Hotellien baarit voivat olla kiinni loppusyksyllä ja keväällä."
       ]
     },
     "saariselka": {
       "name": "Saariselkä",
       "at": "Saariselällä",
-      "title": "Saariselän baarit: kyläpubit, tanssit ja huippulounge",
-      "description": "Missä juoda Saariselällä: kylän keskustan pubit, gastropub, tanssiravintola ja revontulilounge Kaunispään huipulla.",
+      "title": "Saariselän baarit. Kyläpubit, tanssit ja huippulounge",
+      "description": "Missä juoda Saariselällä. Kylän keskustan pubit, gastropub, tanssiravintola ja revontulilounge Kaunispään huipulla.",
       "h1": "Saariselän baarit",
-      "tagline": "Suurin osa juomapaikoista on muutamalla kylän kadulla, yksi baari Kaunispään huipulla ja yksi ladun varressa.",
-      "intro": "Saariselällä baarit ovat pääosin muutamalla kylän kadulla. Gastropub Giitu Revontulentiellä kaataa pienpanimo-oluita joka päivä kello 02 asti, ja keittiö on auki 22 asti. Teerenpesä Saariseläntiellä on kolme paikkaa saman hirsikaton alla: lappilainen ravintola, urheilupubi tikkoineen ja biljardipöytineen sekä yökerho, jossa on paritanssit ja discolattia. Samalla kadulla numerossa 10 Local Pub Panimolla on omat mies- ja naissaunat, ja numerossa 13 Lobby Bar Takka on Lapland Hotels Riekonlinnan takkabaari. Kaunis Jorma Kiveliöntiellä pitää karaokea ja ilmaista bingoa torstaisin kello 19.00, Kieppi Kitchen & Bar Raitopolulla avaa baarinurkkauksensa useita tunteja ennen keittiötä, ja Restaurant Pirtti sekä tanssiravintola Siula jakavat Santa’s Hotel Tunturin ravintolarakennuksen Lutontiellä. Kaksi muuta on ylhäällä Kaunispäällä: Restaurant Kaunis Star Arctic Hotelissa ja huippuravintola, josta tulee Northern Lights Lounge.",
+      "tagline": "Useimpiin baareihin pääset kylässä kävellen.",
+      "intro": "Kylässä ovat Gastropub Giitu, Teerenpesä, Local Pub Panimo ja Kaunis Jorma. Teerenpesässä on pubi ja yökerho, ja talvella disko on auki joka ilta klo 1.30 asti. Panimo on perjantaina ja lauantaina auki klo 3.00 asti. Kaunispäällä ovat Star Arctic Hotelin baari ja huipun ravintola. Mettäbaari on metsässä ladun varrella.",
       "know": [
         "Mettäbaari on kahden kilometrin päässä kylästä. Sinne pääset kävellen tai suksilla.",
         "Kaunispään huipulla voi katsella revontulia talvella keskiviikko- ja lauantai-iltana. Tarvitset lipun.",
@@ -1582,25 +993,24 @@
     "ruka": {
       "name": "Ruka",
       "at": "Rukalla",
-      "title": "Rukan baarit: rinnebaarit, karaoke ja livemusiikki",
-      "description": "Missä juoda Rukalla: karaokea ja livemusiikkia Rukankyläntiellä, vain suksilla saavutettava rinnebaari ja hotelliravintolan baari järven rannalla.",
+      "title": "Rukan baarit. Rinnebaarit, karaoke ja livemusiikki",
+      "description": "Missä juoda Rukalla. Karaokea ja livemusiikkia Rukankyläntiellä, vain suksilla saavutettava rinnebaari ja hotelliravintolan baari järven rannalla.",
       "h1": "Rukan baarit",
-      "tagline": "Kuusi näistä paikoista on yhden kadun varrella, Rukankyläntiellä, eikä yhteen niistä vie tietä lainkaan.",
-      "intro": "Rukan baarikatu on Rukankyläntie Kuusamossa, ja kuusi paikkaa kantaa sen osoitetta. Restaurant Colorado on numerossa 6 kävelykeskustassa, ja siellä on biljardia ja aurinkoterassi, Hanki Baari numerossa 11 kaataa paikallisia oluita ja kiinnittää talven ajaksi live-artisteja ja DJ:itä, Ravintola Zone numerossa 13 kertoo järjestävänsä yli 100 livekeikkailtaa vuodessa ja pitävänsä grillin kuumana kello 04 asti, ja Scandic Rukahovissa numerossa 15 on kaksi tilaa: Lobby Bar ja Bar Ihku, karaokebaari ja yökerho. Rinneravintola Piste on numerossa 17 eturinteiden juurella. Vuosseli on Rukan toinen nimetty osa, ja kolme paikkaa sijoittaa itsensä sinne: Ski Booster Ahon Jussintiellä, CAMP Kitchen & Bar Bistrotiellä ja Rukan Olkkari Jussinkujalla. Neljä jää molempien ulkopuolelle: Rukatonttu 650 metrin päässä kylän keskustasta Talvijärven rannalla, Monomesta eli terassi Pessarin rinteiden alapuolella ilman tieyhteyttä, Rukan Salonki Ice Bar Salongintiellä ja Rukan keilahalli Rukatunturintiellä.",
+      "tagline": "Useimmat baarit ovat kylässä Rukankyläntiellä.",
+      "intro": "Rukankyläntiellä ovat Colorado, Hanki Baari, Zone, Piste ja Scandic Rukahovin kaksi baaria. Bar Ihkussa lauletaan karaokea, ja yökerho on auki viikonloppuna. Vuosselissa ovat Ski Booster, CAMP Kitchen & Bar ja Olkkari. Monomestaan pääsee vain suksilla tai laudalla. Jääbaari ja Rukatonttu ovat järvien rannoilla kylän ulkopuolella.",
       "know": [
         "Monomestaan ei vie tietä. Tarvitset hissilipun, ja takaisin pitää laskea, joten juo maltilla.",
-        "Osaan keikoista tarvitset lipun. Katso hinta baarin sivulta.",
-        "Ski Booster ja keilahalli ovat kiinni maanantaina ja tiistaina."
+        "Osaan keikoista tarvitset lipun. Katso hinta baarin sivulta."
       ]
     },
     "luosto": {
       "name": "Luosto",
       "at": "Luostolla",
-      "title": "Luoston baarit: yksi yökerho, tanssit ja kotabaari",
-      "description": "Missä juoda Luostolla: hotellin yökerho ja Rumpu Bar Luostontiellä, pubi ostoskeskuksessa, kotabaari ja lipulliset tanssi-illat.",
+      "title": "Luoston baarit. Yksi yökerho, tanssit ja kotabaari",
+      "description": "Missä juoda Luostolla. Hotellin yökerho ja Rumpu Bar Luostontiellä, pubi ostoskeskuksessa, kotabaari ja lipulliset tanssi-illat.",
       "h1": "Luoston baarit",
-      "tagline": "Kylässä on yksi yökerho, ja tanssiorkesterit soittavat hirsiravintolassa noin 300 metrin päässä Lapland Hotels Luostotunturista.",
-      "intro": "Luostolla juomia tarjoaa seitsemän paikkaa. Lapland Hotels Luostotunturissa osoitteessa Luostontie 1 on kaksi paikkaa: Nightclub Karhu, jota hotelli kutsuu kylän ainoaksi yökerhoksi, ja Rumpu Bar, joka on Bistro-ravintolan vieressä ja ottaa koirat vastaan. Keloravintola, 220 hengen hirsiravintola, on noin 300 metrin päässä samasta hotellista ja avaa ovensa yleisölle lipullisiin tanssi-iltoihin, joissa soittaa elävä orkesteri. Restaurant Punakettu osoitteessa Luostontie 4 on ostoskeskuksessa ja kutsuu itseään ravintolaksi ja pubiksi, ja listalla on paikallisen pienpanimon osasto ja Teerenpelin viskejä. Restaurant Aurora osoitteessa Luppokeino 1 kuuluu Santa’s Hotel Auroraan kävelymatkan päässä kylän keskustasta, ja hotelli mainitsee ravintolapalveluissaan aulabaarin. Restaurant Vaisko osoitteessa Hartsutie 1 ottaa vieraita vastaan myös pelkälle juomalle. Aarnikota on erillään: lappilainen kota osoitteessa Kerotie 10 Aarniluostossa, noin 1,5 km keskustasta, ja sinne pääsee kävellen, hiihtäen, lumikengillä tai autolla.",
+      "tagline": "Pieni kylä, yksi yökerho ja kota metsässä.",
+      "intro": "Lapland Hotels Luostotunturissa ovat yökerho Karhu ja Rumpu Bar. Tansseja pidetään hirsiravintolassa hotellin lähellä. Ostoskeskuksessa on Punakettu, joka on ravintola ja pubi. Vaiskoon voi tulla myös pelkälle juomalle. Santa's Hotel Aurorassa on aulabaari. Aarnikota on metsässä noin 1,5 kilometrin päässä.",
       "know": [
         "Osa paikoista on kiinni syksyllä ja keväällä. Soita ennen lähtöä.",
         "Karhun karaoke on ilmainen. Bändeihin ja tansseihin tarvitset lipun.",
@@ -1610,25 +1020,24 @@
     "pyha": {
       "name": "Pyhä",
       "at": "Pyhällä",
-      "title": "Pyhän baarit: rinnepubit, huipun viinibaari ja karaoke",
-      "description": "Missä juoda Pyhällä: rinnepubi perherinteen vieressä, viinibaari huipulla ja ympäri vuoden auki oleva urheilubaari karaokella. Ajat ja osoitteet.",
+      "title": "Pyhän baarit. Rinnepubit, huipun viinibaari ja karaoke",
+      "description": "Missä juoda Pyhällä. Rinnepubi perherinteen vieressä, viinibaari huipulla ja ympäri vuoden auki oleva urheilubaari karaokella. Ajat ja osoitteet.",
       "h1": "Pyhän baarit",
-      "tagline": "Kuusi baaria yhden hiihtokeskuksen ympärillä, ja viinibaari on tunturin huipulla.",
-      "intro": "Pyhän kuusi baaria ovat Pyhätunturilla. Kaksi niistä on hotellien kyljessä: Mesta, baari ja terassi keskellä rinteitä Hotel Kultakeron vieressä, ja CAMP Kitchen & Bar PYHÄ osoitteessa Kultakeronkatu 21 Hotel Pyhätunturin vieressä, missä panoraamaikkunat avautuvat tuntureille. Samalla kadulla numerossa 4 Sport Bar Pyhä on Pyhän ostoskeskuksessa, ja siellä on biljardipöytä, karaoke ja Viaplayn urheilukanavat. Restaurant Huttuhippu on osoitteessa Ukonhattu 1 perherinteen vieressä, ja sen Huttu-Pubilla sanotaan olevan hiihtokeskuksen laajin olutvalikoima. Hanki Baari Pyhä on osoitteessa Pohjoisrinteentie 1 Pohjoisrinteiden juurella, ja se on kiinni joulukuuhun 2026 asti. Kuudes ei ole katutasossa lainkaan: Pyhä Dreams Wine Bar on mökissä Pyhätunturin huipulla, ja sinne pääsee maisemahissillä.",
+      "tagline": "Kuusi baaria, joista yksi on tunturin huipulla.",
+      "intro": "Rinteiden juurella ovat Huttuhippu ja Hanki Baari, ja Mesta on rinteiden keskellä. Sport Bar Pyhä on ostoskeskuksessa ja auki ympäri vuoden. CAMP Kitchen & Bar on Hotel Pyhätunturin vieressä. Viinibaari Pyhä Dreams on tunturin huipulla, ja sinne pääsee maisemahissillä.",
       "know": [
-        "Hanki Baarissa ikäraja on 18 klo 21:00 jälkeen, ellei vanhempi ole mukana. Keikoilla ikäraja on aina 18.",
-        "Huttuhippu on auki klo 13–22, CAMP klo 16–21 ja Sport Bar klo 17–24. Muiden aukiolo vaihtelee.",
+        "Hanki Baarissa ikäraja on 18 klo 21.00 jälkeen, ellei vanhempi ole mukana. Keikoilla ikäraja on aina 18.",
         "Varaa viinimaistelu etukäteen. Hissilippu pitää ostaa erikseen."
       ]
     },
     "iso-syote": {
       "name": "Iso-Syöte",
       "at": "Iso-Syötteellä",
-      "title": "Iso-Syötteen baarit: rinnepubi, after ski ja huippubaari",
-      "description": "Missä juoda Iso-Syötteellä: pubi ja hotellibaari Romekievarintiellä, after ski -bistro takahissien vieressä, huippuravintola. Osoitteet ja menut.",
+      "title": "Iso-Syötteen baarit. Rinnepubi, after ski ja huippubaari",
+      "description": "Missä juoda Iso-Syötteellä. Pubi ja hotellibaari Romekievarintiellä, after ski -bistro takahissien vieressä, huippuravintola. Osoitteet ja menut.",
       "h1": "Iso-Syötteen baarit",
-      "tagline": "Täällä ei ole baarikatua: jokainen paikka on hotellin, rinteen tai ruokakaupan yhteydessä, ja viidestä kaksi on tunturin laella.",
-      "intro": "Iso-Syötteellä juodaan hotelleissa, rinteillä ja yhdessä ruokakaupassa, ja postiosoitteissa lukee Syöte tai Pudasjärvi. Viidestä kaksi on Romekievarintiellä eturinteiden juurella: TunturiPUB numerossa 1, joka jakaa tilat Tunturi Market -ruokakaupan kanssa ja pitää lautapelejä nurkassa, ja Bistoria numerossa 4, KIDE Hotelin yhteydessä toimiva ravintola, jossa lasilliset viinit alkavat 8,80 eurosta. TunturiPUB on muutaman kymmenen metrin päässä hotellista, joten näiden kahden väli on lyhyt kävelymatka. Pärjä Ski Bistro on takarinteillä osoitteessa Takarinteentie 4 aivan hissien vieressä, ja sen terassille osuu kevään ilta-aurinko. Ravintola Hilltop on vielä ylempänä: 200 paikkaa Hilltop Hotelin ylimmässä kerroksessa huipulla, ja sama sali toimii Cafe Hilltopina kello 10.30–18.00. Restaurant Kotva on toisella tunturilla, Pikku-Syötteen laella osoitteessa Syötekeskuksentie 126, ja kolmen ruokalajin illallinen maksaa 59 euroa.",
+      "tagline": "Baarit ovat hotelleissa ja rinteillä.",
+      "intro": "TunturiPUB ja Bistoria ovat vierekkäin eturinteiden juurella. Pärjä Ski Bistro on takarinteillä hissien vieressä. Hilltop on Iso-Syötteen huipulla hotellissa. Kotva on toisella tunturilla, Pikku-Syötteen huipulla.",
       "know": [
         "Kotva on auki vain osan vuodesta. Varaa pöytä ja varmista päivä etukäteen.",
         "TunturiPUB on kiinni maanantaina ja tiistaina. Pärjä kertoo aukiolon Facebookissa.",
@@ -1638,16 +1047,33 @@
     "salla": {
       "name": "Salla",
       "at": "Sallassa",
-      "title": "Sallan baarit: hiihtokeskuksen pubit, karaoke ja yömyöhä",
-      "description": "Missä juoda Sallassa: kaksi baaria hiihtokeskuksessa, karaokepubi Hautajärventiellä ja kyläpubi Vallovaarassa. Ajat, osoitteet ja mitä tarkistaa.",
+      "title": "Sallan baarit. Hiihtokeskuksen pubit, karaoke ja myöhäisillat",
+      "description": "Missä juoda Sallassa. Kaksi baaria hiihtokeskuksessa, karaokepubi Hautajärventiellä ja kyläpubi Vallovaarassa. Ajat, osoitteet ja mitä kannattaa tarkistaa.",
       "h1": "Sallan baarit",
-      "tagline": "Neljästä baarista kolmessa on karaokea, ja niistä kolmesta vain yksi on tunturissa.",
-      "intro": "Salla jakautuu kahtia. Kaksi baaria on tunturissa: Papana Pupi on Sallatunturin Tupien oma pubi Sallatunturissa osoitteessa Hangasjärventie 1, samassa rakennuksessa vastaanoton ja Restaurant Kielan kanssa, ja sen seinillä on suomalaisten jääkiekkoilijoiden pelipaitoja ja mailoja. Keloravintola, hirsiravintola osoitteessa Revontulentie 9, on Salla Ski Resortin eturinteiden juurella, ja siellä on täydet anniskeluoikeudet, aurinkoinen terassi ja after ski. Kaksi muuta ovat Ravintola Sallan Maja ja Evakko Pub. Sallan Maja osoitteessa Hautajärventie 32 pyörittää päivisin lounas- ja a la carte -keittiötä ja myöhään omaa pubiaan, Majan Pubia, jossa on karaokea, lautapelejä ja K-18-raja kello 22.00 alkaen. Evakko Pub on Kairalan Kievarin pubi Vallovaaran kylässä osoitteessa Vallovaarantie 209 vanhassa kansakoulurakennuksessa, ja pelihuoneessa on tikkaa ja biljardia.",
+      "tagline": "Kolmessa baarissa neljästä lauletaan karaokea.",
+      "intro": "Kaksi baaria on tunturissa. Papana Pupi on Sallatunturin Tuvilla, ja Keloravintola on rinteiden juurella. Sallan Majassa kylässä on lounasta päivällä ja karaokea viikonloppuna. Evakko Pub on vanhassa koulussa Vallovaaran kylässä.",
       "know": [
         "Sallan Majan pubi on auki perjantaina ja lauantaina. Tarkista kellonaika puhelimella, sillä sivuilla on eri aikoja.",
         "Soita Evakko Pubiin ennen lähtöä. Se ei ole aina auki.",
         "Myös Luostolla on Keloravintola. Sallan ravintola on osoitteessa Revontulentie 9."
       ]
     }
+  },
+  "ui": {
+    "open": "Auki",
+    "closed": "Suljettu",
+    "everyDay": "Joka päivä",
+    "until": "{{date}} asti",
+    "season": "Kausi",
+    "address": "Osoite",
+    "ticket": "Lippu",
+    "child": "Lapsi",
+    "temperature": "Sisällä",
+    "tour": "Kierros",
+    "closeMenu": "Sulje valikko",
+    "hoursRead": "Aukioloajat on luettu baarien omilta sivuilta {{date}}. Pyhinä ne voivat olla erilaiset, joten tarkista ne ennen lähtöä.",
+    "serving": "Anniskelu päättyy Suomessa tavallisesti klo 1.30 ja jatkoajalla viimeistään klo 4.",
+    "ratingsRead": "Arviot ovat Googlesta, luettu {{date}}.",
+    "holiday": "Juhlapyhä, tarkista aukiolo"
   }
 }

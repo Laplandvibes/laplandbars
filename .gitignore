@@ -10,3 +10,6 @@ Thumbs.db
 
 # kontaktiarkki kuvien katselmointiin, generoidaan scripts/_venue-images-sheet.mjs:llä
 scripts/_venue-images-sheet.png
+
+# rakennuksen välitiedosto: paikkakuntien baarit staattiseen HTML:ään (scripts/generate-prerender-meta.mjs)
+scripts/harvest/

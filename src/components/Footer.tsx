@@ -1,27 +1,29 @@
-import type { ComponentProps } from 'react';
-import SharedFooter from '../shared/Footer';
+import { useTranslation } from 'react-i18next';
 import JobNetworkBanner from '../shared/JobNetworkBanner';
+import SharedFooter from '../shared/Footer';
+import { useLocale } from '../i18n/useLocale';
 
 /**
- * Maksetun Network-tason ilmoituskortti tämän sivuston footerin yläpuolella
- * (10.9.2026, Vesa: "kytke banner").
- *
- * 🔴 Footerin sisältöä EI kosketa: alkuperäinen komponentti on yhä SharedFooter ja
- * tämä kääre vain renderöi bannerin sen eteen.
- *
- * 🔴 Kääre asuu sivuston omassa koodissa, EI vendoroidussa src/shared/Footer.tsx:ssä
- * (siirretty sieltä 24.9.2026): jaettu footer on tavu tavulta sama kaikilla
- * sivustoilla, eikä siihen voi kirjoittaa sivustokohtaista siteId:tä. Samalla
- * tavalla kytkevät bannerin 12 muuta sivustoa (src/components/Footer.tsx).
- *
- * Banneri palauttaa null kun tämän sivuston nimeä ei ole ostettu yhteenkään
- * ilmoitukseen, joten näkyvä muutos on nolla ennen ensimmäistä Network-kauppaa.
+ * Verkoston yhteinen alaosa (src/shared/Footer.tsx). Sen tekstit ovat valmiina 12 kielellä, joten sivusto antaa vain omat sivunsa.
+ * Maksettu Network-ilmoitus (10.9.2026) näkyy sen yläpuolella vain, kun sellainen on myyty, muuten kohta on tyhjä.
  */
-export default function FooterWithNetworkJobs(props: ComponentProps<typeof SharedFooter>) {
+const SIVUT = [
+  { key: 'bars', href: '/bars' },
+  { key: 'iceBars', href: '/ice-bars' },
+  { key: 'apresSki', href: '/apres-ski' },
+  { key: 'cocktails', href: '/cocktails' },
+  { key: 'craftBeer', href: '/craft-beer' },
+  { key: 'drinkingCulture', href: '/drinking-culture' },
+] as const;
+
+export default function Footer() {
+  const { t } = useTranslation('nav');
+  const { t: tp } = useTranslation('pages');
+  const { to } = useLocale();
   return (
     <>
       <JobNetworkBanner siteId="laplandbars" />
-      <SharedFooter {...props} />
+      <SharedFooter pillarLinks={[...SIVUT.map((s) => ({ name: t(`links.${s.key}`), href: to(s.href) })), { name: tp('about.h1'), href: to('/about') }]} />
     </>
   );
 }

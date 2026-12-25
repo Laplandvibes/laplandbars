@@ -1,25 +1,10 @@
-import { Star } from 'lucide-react';
 import type { Locale as Lang } from '../i18n/config';
 import ratings from '../data/generated/venue-ratings.json';
 
 /**
- * Googlen arvio paikkakortilla.
- *
- * Vesa 8.9.2026: *"google arvioita paikoista ei ole tuotu tänne eikö myöskään bars sivulle?"*. Data tulee
- * `scripts/sync_venue_ratings.mjs`:stä (Places API New, searchText), ei käsin.
- *
- * 🟢 **Täällä osui 23/23**, koska `bars.ts`:ssä on jokaisella katuosoite ja
- * haku tehtiin sillä. Nightlifessa osui vain 32/44 — siellä datassa on pelkkä
- * nimi ja kaupunki. Osoite on halvin tapa tehdä paikkahausta luotettava.
- *
- * 🔴 **Ei chippiä ilman osumaa.** Väärä arvio on keksitty väite nimetystä
- * yrityksestä; puuttuva arvio on vain puuttuva tieto.
- *
- * 🔴 **Kosketusalue 44 px, pilleri 28 px** — sama ratkaisu kuin laplanddiningissa
- * 7.9.: pilleri sisempään spaniin ja `<a>`:lle läpinäkyvä `p-2.5`, jolloin
- * ankkuri yltää iOS:n HIG-minimiin ilman että kortin ilme muuttuu.
+ * Googlen arviot paikkakortille. Data tulee tiedostosta src/data/generated/venue-ratings.json (Places API, luettu 9.9.2026), ei käsin.
+ * Baari, jota haku ei löytänyt varmasti, jää ilman tähtiä: väärä arvio olisi keksitty väite nimetystä yrityksestä.
  */
-
 type Row = {
   name: string;
   citySlug?: string;
@@ -61,48 +46,10 @@ export function findRating(name: string, citySlug?: string) {
   return row?.matched && typeof row.rating === 'number' ? row : null;
 }
 
-export default function VenueRating({
-  name,
-  citySlug,
-  lang,
-}: {
-  name: string;
-  citySlug?: string;
-  lang: Lang;
-}) {
-  const row = findRating(name, citySlug);
-  if (!row) return null;
-
+/** Arvio ja määrä lukijan kielen numeroin sekä koko lause ruudunlukijalle. */
+export function arvioTeksti(row: Row, lang: Lang) {
   const tag = TAG[lang];
-  const rating = row.rating!.toLocaleString(tag, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-  const count = (row.reviewCount ?? 0).toLocaleString(tag);
-  const label = LABEL[lang](rating, count);
-
-  const pill = (
-    <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 border border-white/15 px-2.5 py-1 text-xs font-medium text-white/90">
-      {/* Vesa 11.9.2026: "miksi arvosteluissa ei lue google edessä?" — lähde
-          näkyviin pilleriin, ei vain aria-labeliin. Nämä ovat Googlen arvioita,
-          eivät meidän. */}
-      <span className="text-white/60 font-semibold tracking-wide">Google</span>
-      <Star size={12} className="text-amber" fill="currentColor" strokeWidth={0} />
-      {rating}
-      <span className="text-white/45">·</span>
-      <span className="text-white/70">{count}</span>
-    </span>
-  );
-
-  if (!row.mapsUri) return <span title={label}>{pill}</span>;
-
-  return (
-    <a
-      href={row.mapsUri}
-      target="_blank"
-      rel="noopener"
-      aria-label={label}
-      title={label}
-      className="relative z-10 -m-2.5 p-2.5 inline-flex rounded-full hover:opacity-80 transition-opacity"
-    >
-      {pill}
-    </a>
-  );
+  const arvio = row.rating!.toLocaleString(tag, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  const maara = (row.reviewCount ?? 0).toLocaleString(tag);
+  return { arvio, maara, teksti: LABEL[lang](arvio, maara) };
 }

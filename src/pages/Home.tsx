@@ -1,83 +1,58 @@
-import { ChevronDown, MapPin, ExternalLink, Snowflake, Music, Beer, Hotel, ArrowUpRight } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
-import { CARDS } from '../data/images';
-import { getFeaturedBars, cities } from '../data/bars';
-import { slugForCity } from '../data/barCities';
+import { getFeaturedBars } from '../data/bars';
+import { barsForCity } from '../data/barCities';
+import { ARVIOT_LUETTU, LUETTU, pitkaPaiva } from '../data/aukiolot';
+import { AD_SLOTS } from '../data/adSlots';
+import type { KuvaNimi } from '../data/kuvat';
+import { venuePhoto } from '../lib/venueImage';
+import { useLocale } from '../i18n/useLocale';
+import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
 import PageSeo from '../components/PageSeo';
 import AffiliateCTA from '../components/AffiliateCTA';
-import AffiliateDisclosure from '../components/AffiliateDisclosure';
-import Newsletter from '../components/Newsletter';
-import HomeAdSlots, { MainPartnerBanner } from '../shared/HomeAdSlots';
-import { AD_SLOTS } from '../data/adSlots';
-import { useLocale } from '../i18n/useLocale';
 import { AppPromoHero } from '../components/AppPromo';
-import BarCard from '../components/BarCard';
-import RelatedSites from '../components/RelatedSites';
+import Baarikortti from '../components/Baarikortti';
 import HeroKylat from '../components/heroKylat/HeroKylat';
+import { KYLAT } from '../components/heroKylat/data';
+import Kuva, { BaarinKuva } from '../components/Kuva';
+import KuvienTekijat from '../components/KuvienTekijat';
+import Newsletter from '../components/Newsletter';
+import PitkaLista from '../components/PitkaLista';
+import RelatedSites from '../components/RelatedSites';
+import { Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
 
-// 🔴 Etusivulla oli 12.9.2026 asti OMA kopio tästä taulusta, ja se oli jäänyt
-// jälkeen: se näytti Teerenpesälle kuvan, jossa lukee keksitty "PUB ÄKÄS"
-// -kyltti (poistettu /bars-sivulta jo 11.7.). Kopio ei anna virhettä, se vain
-// vanhenee — siksi yksi jaettu moduuli.
-import { barImages } from '../data/barCardImages';
-import ImageMark, { photoAlt, PhotoCreditList } from '../components/PhotoCredit';
-import { Erotinrivi, erotinOsat } from '../shared/Erotin';
-
-const categoryCardsMeta = [
-  { image: CARDS.heroIceBars, to: '/ice-bars', icon: Snowflake },
-  { image: CARDS.heroApres, to: '/apres-ski', icon: Beer },
-  // Kategoriakortti saa oman kuvansa; BARS.liveMusic on Bar Ihkun oma kuva
-  // alempana samalla sivulla.
-  { image: CARDS.liveMusicVenue, to: '/bars', icon: Music },
+/** Kolme tapaa viettää iltaa: jokaisella oma valokuva ja oma sivu. */
+const TAVAT: { kuva: KuvaNimi; to: string }[] = [
+  { kuva: 'jaabaari', to: '/ice-bars' },
+  { kuva: 'afterski', to: '/apres-ski' },
+  { kuva: 'livemusiikki', to: '/bars' },
 ];
 
-const stayCardsMeta = [
-  { cityKey: 'Rovaniemi', subKey: 'rovaniemi', sid: 'home_stay_rovaniemi' },
-  { cityKey: 'Levi', subKey: 'levi', sid: 'home_stay_levi' },
-  { cityKey: 'Ylläs', subKey: 'yllas', sid: 'home_stay_yllas' },
-  { cityKey: 'Saariselkä', subKey: 'saariselka', sid: 'home_stay_saariselka' },
-];
+const MAJOITUS = [
+  { key: 'rovaniemi', haku: 'Rovaniemi, Finland' },
+  { key: 'levi', haku: 'Levi, Finland' },
+  { key: 'yllas', haku: 'Äkäslompolo, Finland' },
+  { key: 'saariselka', haku: 'Saariselkä, Finland' },
+] as const;
 
-type CategoryCard = { title: string; desc: string };
-type FaqItem = { q: string; a: string };
+/** Vastauksen alla on linkki sivulle, jossa asiasta kerrotaan lisää (Vesa 7.7.2026). Avaimet ovat nav.links. */
+const REITIT = { bars: '/bars', iceBars: '/ice-bars', apresSki: '/apres-ski', cocktails: '/cocktails', craftBeer: '/craft-beer', drinkingCulture: '/drinking-culture' } as const;
+const UKK_LINKIT: (keyof typeof REITIT)[][] = [['iceBars'], ['apresSki'], ['drinkingCulture'], ['bars'], ['cocktails', 'craftBeer'], ['drinkingCulture']];
 
-// Per-question deep links into the pages that back each FAQ answer
-// (Vesa 2026-07-07: FAQ answers must point to our own supporting content).
-// Keys are nav.links entries → labels come pre-translated in all 11 locales.
-const FAQ_ROUTE = {
-  bars: '/bars',
-  iceBars: '/ice-bars',
-  apresSki: '/apres-ski',
-  cocktails: '/cocktails',
-  craftBeer: '/craft-beer',
-  drinkingCulture: '/drinking-culture',
-} as const;
-const FAQ_LINKS: (keyof typeof FAQ_ROUTE)[][] = [
-  ['iceBars'],                      // 1 what is an ice bar
-  ['apresSki'],                     // 2 Levi/Ylläs après-ski
-  ['drinkingCulture'],              // 3 drinking outdoors law
-  ['bars', 'drinkingCulture'],      // 4 opening hours
-  ['cocktails', 'craftBeer'],       // 5 local drinks (lakka, craft beer)
-  ['drinkingCulture'],              // 6 Alko / where to buy
-];
+type Kortti = { title: string; desc: string };
+type Kysymys = { q: string; a: string };
+
+/** Poiminnat: jääbaarilla on oma korttinsa heti alla, joten se ei ole tässä. Kahdeksan täyttää kaksi riviä. */
+const POIMINNAT = getFeaturedBars().filter((b) => !b.tour?.gygProductPath).slice(0, 8);
+/** Pääkumppanin banneri näkyy vain myytynä: tyhjää mainospaikkaa ei näytetä kävijälle. HomeAdSlots on tyhjänä jo itse piilossa. */
+const PAAKUMPPANI = AD_SLOTS.mainPartner ?? AD_SLOTS.sponsors?.[0] ?? null;
 
 export default function Home() {
-  const featured = getFeaturedBars();
   const { t } = useTranslation('pages');
   const { t: tNav } = useTranslation('nav');
   const { to, locale } = useLocale();
-  const categoryCards = (t('home.categories.cards', { returnObjects: true }) as CategoryCard[]) || [];
-  const faqItems = (t('home.faq.items', { returnObjects: true }) as FaqItem[]) || [];
-
-  const faqPageSchema = {
-    '@type': 'FAQPage',
-    mainEntity: faqItems.map((f) => ({
-      '@type': 'Question',
-      name: f.q,
-      acceptedAnswer: { '@type': 'Answer', text: f.a },
-    })),
-  };
+  const tavat = (t('home.categories.cards', { returnObjects: true }) as Kortti[]) || [];
+  const kysymykset = (t('home.faq.items', { returnObjects: true }) as Kysymys[]) || [];
 
   return (
     <>
@@ -86,251 +61,109 @@ export default function Home() {
         descriptionKey="home.description"
         path="/"
         jsonLd={[
-          {
-            '@type': 'WebPage',
-            name: 'LaplandBars: Best Bars, Pubs & Ice Bars in Finnish Lapland',
-            url: 'https://laplandbars.com/',
-            description: 'Definitive guide to bars and nightlife in Finnish Lapland.',
-          },
-          faqPageSchema,
+          { '@type': 'WebPage', name: t('home.hero.title'), url: 'https://laplandbars.com/', description: t('home.description') },
+          { '@type': 'FAQPage', mainEntity: kysymykset.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
         ]}
       />
-      {/* Aloitus (7.12.2026): Minne iltaa istumaan? Yhdeksän paikkakuntaa, sää nyt, yksi majoitusnappi. */}
       <HeroKylat />
 
-      {/* PÄÄKUMPPANI-banneri heti heron alla — sivun paras mainospaikka,
-          tyhjänä kompakti house-ad → LV Media -portaali */}
-      <MainPartnerBanner config={AD_SLOTS} locale={locale} className="bg-night" />
+      {PAAKUMPPANI && <MainPartnerBanner config={AD_SLOTS} locale={locale} surface="light" />}
 
-      {/* Featured bars */}
-      <section className="bar-depth py-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-14">
-            <h2 className="font-heading text-4xl sm:text-5xl text-white tracking-wide mb-4">
-              {t('home.featured.title')}
-            </h2>
-            <p className="text-white/75 text-lg max-w-2xl mx-auto max-lg:w-fit max-lg:text-left">
-              {t('home.featured.sub')}
-            </p>
-          </div>
-
-          {/* Sama BarCard kuin /bars- ja /city-sivuilla. Vesa 11.9.: kulman
-              "Vaatii"/"Olut"-lätkä oli hintatekstin ENSIMMÄINEN SANA eikä arvio,
-              ja 10 korttia jätti yhden orvoksi omalle rivilleen ⇒ 9 = 3 × 3. */}
-          {/* Kahdessa sarakkeessa (640–1023 px) pariton viimeinen kortti keskelle muiden levyisenä, ei venytetä (gate:tabletti laaja 9.11.2026). */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-10 sm:max-lg:[&>*:last-child:nth-child(odd)]:col-span-2 sm:max-lg:[&>*:last-child:nth-child(odd)]:justify-self-center sm:max-lg:[&>*:last-child:nth-child(odd)]:w-[calc(50%_-_16px)]">
-            {featured.slice(0, 9).map((bar) => (
-              <BarCard
-                key={bar.name}
-                bar={bar}
-                image={barImages[bar.name]}
-                locale={locale}
-                campaign="home_featured"
-                showCity
-              />
-            ))}
-          </div>
-
-          <div className="text-center mt-10">
-            <Link
-              to={to('/bars')}
-              className="lv-tap inline-flex items-center gap-2 text-amber hover:text-amber/80 font-semibold transition-colors no-underline"
-            >
-              {t('home.featured.viewAll')}
-              <ExternalLink size={16} />
-            </Link>
-          </div>
+      <section className="ev-osio" style={taustat('jaa', 'lumi')}>
+        <div className="ev-sisus">
+          <OsionOtsikko otsikko={t('home.featured.title')} johdanto={t('home.featured.sub')}>
+            <Link to={to('/bars')} className="ev-nappi ev-nappi--toinen" data-umami-event="hero_cities_kaikki">{t('home.featured.viewAll')}<Nuoli /></Link>
+          </OsionOtsikko>
+          <PitkaLista avain="etusivu-poiminnat" className="ev-kortit lb-paikat">
+            {POIMINNAT.map((bar) => <Baarikortti key={bar.name} bar={bar} campaign="home_featured" kaupunki />)}
+          </PitkaLista>
         </div>
       </section>
 
-      {/* Kumppaniosio ylhäällä: kakkospääkumppani + 6 premium-paikkaa —
-          pääkumppanit eivät näy vierekkäin (banneri heron alla ↑) */}
-      <HomeAdSlots config={AD_SLOTS} locale={locale} className="bg-night" />
+      <HomeAdSlots config={AD_SLOTS} locale={locale} surface="light" wide />
 
-      {/* Category highlights */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-night/95 aurora-glow">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-14">
-            <h2 className="font-heading text-4xl sm:text-5xl text-white tracking-wide mb-4">
-              {t('home.categories.title')}
-            </h2>
-          </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {categoryCardsMeta.map((meta, i) => {
-              const Icon = meta.icon;
-              const card = categoryCards[i] || { title: '', desc: '' };
-              return (
-                <Link
-                  key={meta.to}
-                  to={to(meta.to)}
-                  className="bar-card bar-card-hover group relative overflow-hidden aspect-[16/10] no-underline block"
-                >
-                  <img
-                    src={meta.image}
-                    alt={photoAlt(meta.image, card.title, locale)}
-                    loading="lazy"
-                    decoding="async"
-                    className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                  />
-                  {/* 18.10.2026: tummennus vain tekstin alle (alareunan ~55 %), ei koko kuvan päälle:
-                      via-night/60 himmensi kuvan yläosankin, ja jääbaarikortti näytti sumuiselta. */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-night via-night/55 via-45% to-transparent to-80%" />
-                  {/* Koko ruutu on linkki: krediitti tekstinä, linkit sivun kuvaluettelossa. */}
-                  <ImageMark src={meta.image} linked={false} />
-                  <div className="relative z-10 h-full flex flex-col justify-end p-6">
-                    <div className="w-12 h-12 bg-amber/20 rounded-xl flex items-center justify-center mb-3">
-                      <Icon size={24} className="text-amber" />
-                    </div>
-                    <h3 className="font-heading text-2xl text-white tracking-wide mb-2">{card.title}</h3>
-                    <p className="text-white/80 text-sm leading-relaxed">{card.desc}</p>
-                  </div>
-                </Link>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-      {/* App launch block, directly under the site's own opening. At the foot
-          of the page it measured 81 % down a 33 000 px front page, and an
-          announcement nobody scrolls to is not an announcement. */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <AppPromoHero />
-      </div>
-
-      {/* By city */}
-      <section className="relative py-24 px-4 sm:px-6 lg:px-8 bg-night overflow-hidden">
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-amber/5 rounded-full blur-[120px] animate-[aurora-drift_10s_ease-in-out_infinite]" />
-        <div className="absolute bottom-1/4 right-1/4 w-80 h-80 bg-ice/5 rounded-full blur-[100px] animate-[aurora-drift_14s_ease-in-out_infinite_reverse]" />
-
-        <div className="relative z-10 max-w-7xl mx-auto text-center">
-          <h2 className="font-heading text-4xl sm:text-5xl text-white tracking-wide mb-4">
-            {t('home.destinations.title')}
-          </h2>
-          <p className="text-white/75 text-lg max-w-2xl mx-auto max-lg:w-fit max-lg:text-left mb-12">
-            {t('home.destinations.sub')}
-          </p>
-          <div className="flex flex-wrap justify-center gap-4">
-            {cities.map((city, i) => (
-              <Link
-                key={city}
-                to={to(slugForCity(city) ? `/city/${slugForCity(city)}` : `/bars#${city.toLowerCase().replace(/[^a-z]/g, '')}`)}
-                className="group px-6 py-3 bg-white/5 border border-white/10 rounded-full text-white hover:bg-amber/10 hover:border-amber/40 hover:text-amber hover:scale-105 transition-all duration-300 font-medium no-underline"
-                style={{ animationDelay: `${i * 50}ms` }}
-              >
-                <MapPin size={14} className="inline mr-2 -mt-0.5 group-hover:text-amber transition-colors" />
-                {city}
+      <section className="ev-osio" style={taustat('lumi', 'jaa')}>
+        <div className="ev-sisus">
+          <OsionOtsikko otsikko={t('home.categories.title')} />
+          <div className="ev-kortit ev-kortit--3 ev-kortit--rivit">
+            {TAVAT.map((k, i) => (
+              <Link key={k.to} to={to(k.to)} className="ev-kortti" data-umami-event={k.to === '/ice-bars' ? 'hero_cities_jaabaarit' : undefined}>
+                <div className="ev-kortti-kuva"><Kuva nimi={k.kuva} sizes="(min-width: 1024px) 470px, (min-width: 640px) 50vw, 120px" /></div>
+                <div className="ev-kortti-sisus">
+                  <h3>{tavat[i]?.title}</h3>
+                  <p className="ev-kortti-teksti">{tavat[i]?.desc}</p>
+                </div>
               </Link>
             ))}
           </div>
-
-          {/* 18.10.2026: lukulaatat (86 kohdetta · 9 kohdetta · 3 jääbaaria) poistettu: niitä ei voinut
-              klikata eivätkä ne kertoneet mitään, mitä kohdenapit yllä eivät jo kerro. Sama vikaluokka
-              kuin diningin KPI-laatat (Vesa 12.9.: "tyhjät ikonilaatikot"). */}
+          <div className="lb-sovellus" style={{ marginTop: 'calc(var(--ev-vali) / 2)' }}><AppPromoHero /></div>
         </div>
       </section>
 
-      {/* Stay near the action — lodging-first affiliate band */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-night-light/40 border-t border-white/5">
-        <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-12">
-            <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-amber/10 border border-amber/30 text-amber text-xs font-semibold tracking-widest uppercase mb-4">
-              <Hotel size={12} />
-              {t('home.stayBand.kicker')}
-            </div>
-            <h2 className="font-heading text-4xl sm:text-5xl text-white tracking-wide mb-4">
-              {t('home.stayBand.title')}
-            </h2>
-            <p className="text-white/80 text-lg max-w-2xl mx-auto max-lg:w-fit max-lg:text-left">
-              {t('home.stayBand.sub')}
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
-            {stayCardsMeta.map((d) => (
-              <AffiliateCTA
-                key={d.cityKey}
-                partner="hotels"
-                sid={d.sid}
-                destination={`${d.cityKey === 'Ylläs' ? 'Äkäslompolo' : d.cityKey}, Finland`}
-                className="bar-card bar-card-hover group p-6 no-underline flex flex-col"
-              >
-                <div className="flex items-center gap-2 text-amber/80 group-hover:text-amber text-xs uppercase tracking-widest mb-3 transition-colors">
-                  <MapPin size={12} />
-                  {d.cityKey}
-                </div>
-                <h3 className="font-heading text-2xl text-white tracking-wide mb-1.5 group-hover:text-amber transition-colors">
-                  {t('home.stayBand.cardCtaLabel', { city: d.cityKey })}
-                </h3>
-                <Erotinrivi className="text-sm text-white/75 leading-relaxed mb-4 flex-1" osat={erotinOsat(t(`home.stayBand.subs.${d.subKey}`))} />
-                <div className="flex items-center gap-1.5 text-amber text-sm font-semibold">
-                  {t('home.stayBand.browseCta')}
-                  <ExternalLink size={14} />
-                </div>
-              </AffiliateCTA>
-            ))}
-          </div>
-
-          <p className="text-white/80 text-xs text-center mt-8 max-w-2xl mx-auto leading-relaxed">
-            {t('home.stayBand.disclaimer')}
-          </p>
-        </div>
-      </section>
-
-      {/* 18.10.2026: "Sovi kyyti ennen ensimmäistä tuoppia" -osio poistettu. Sen kyytimainos
-          (Welcome Pickups) oli poistunut aiemmin, ja jäljelle jäi otsikko ja ingressi ilman yhtään
-          linkkiä tai nappia (Vesa: "jokainen kohta pitää olla syy miksi asiakas klikkaisi"). */}
-
-      {/* FAQ — visible Q&A, mirrored by FAQPage JSON-LD in PageSeo above */}
-      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-night border-t border-white/5">
-        <div className="max-w-3xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="font-heading text-4xl sm:text-5xl text-white tracking-wide mb-4">
-              {t('home.faq.title')}
-            </h2>
-            <p className="text-white/75 text-lg max-w-2xl mx-auto max-lg:w-fit max-lg:text-left">
-              {t('home.faq.sub')}
-            </p>
-          </div>
-          <div className="space-y-4">
-            {faqItems.map((f, faqIndex) => (
-              <details
-                key={f.q}
-                className="bar-card group px-5 sm:px-6 py-4"
-              >
-                <summary className="flex items-center justify-between gap-4 cursor-pointer list-none font-heading text-xl sm:text-2xl text-white tracking-wide group-open:text-amber transition-colors">
-                  {f.q}
-                  <ChevronDown size={20} className="shrink-0 text-amber transition-transform duration-300 group-open:rotate-180" />
-                </summary>
-                <p className="text-white/80 leading-relaxed mt-3">
-                  {f.a}
-                </p>
-                {(FAQ_LINKS[faqIndex] ?? []).length > 0 && (
-                  <div className="flex flex-wrap gap-x-5 gap-y-2 mt-4 mb-1">
-                    {FAQ_LINKS[faqIndex].map((key) => (
-                      <Link
-                        key={key}
-                        to={to(FAQ_ROUTE[key])}
-                        className="lv-tap inline-flex items-center gap-1.5 text-xs sm:text-sm font-semibold uppercase tracking-wider text-amber hover:text-white transition-colors"
-                      >
-                        {tNav(`links.${key}`)} <ArrowUpRight className="w-3.5 h-3.5 shrink-0" />
-                      </Link>
-                    ))}
+      <section className="ev-osio" style={taustat('jaa', 'lumi')}>
+        <div className="ev-sisus">
+          <OsionOtsikko otsikko={t('home.destinations.title')} />
+          <ul className="lb-laatat">
+            {KYLAT.map((k) => (
+              <li key={k.slug}>
+                <Link to={to(`/city/${k.slug}`)} className="ev-kortti">
+                  {venuePhoto(k.kuvaBaari) && <BaarinKuva nimi={k.kuvaBaari} />}
+                  <div className="ev-kortti-sisus">
+                    <h3>{t(`cities.${k.slug}.name`)}</h3>
+                    <p>{t('cities.shared.countLabel', { count: barsForCity(k.city).length, at: t(`cities.${k.slug}.at`) })}</p>
+                    <p className="lb-vain-iso">{t(`cities.${k.slug}.tagline`)}</p>
                   </div>
-                )}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="ev-osio" style={taustat('lumi', 'jaa')}>
+        <div className="ev-sisus">
+          <OsionOtsikko otsikko={t('home.stayBand.title')} johdanto={t('home.stayBand.sub')} />
+          <div className="lb-paneeli">
+            <ul className="lb-rivilista lb-rivilista--kaksi">
+              {MAJOITUS.map((m) => (
+                <li key={m.key}>
+                  <AffiliateCTA partner="hotels" sid={`home_stay_${m.key}`} destination={m.haku}>
+                    <b>{t('bars.stayBand.cta', { city: t(`cities.${m.key}.name`) })}</b>
+                    <span>{t(`home.stayBand.subs.${m.key}`)}</span>
+                    <Nuoli suunta="ulos" />
+                  </AffiliateCTA>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section className="ev-osio" style={taustat('jaa', 'lumi')}>
+        <div className="ev-sisus">
+          <OsionOtsikko otsikko={t('home.faq.title')} />
+          <div className="lb-ukk">
+            {kysymykset.map((f, i) => (
+              <details key={f.q}>
+                <summary><span>{f.q}</span><i aria-hidden="true" /></summary>
+                <div>
+                  <p>{f.a}</p>
+                  <div className="lb-ukk-linkit">
+                    {(UKK_LINKIT[i] ?? []).map((k) => <Link key={k} to={to(REITIT[k])}>{tNav(`links.${k}`)}<Nuoli /></Link>)}
+                  </div>
+                </div>
               </details>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Verkostolinkit: jaettu RelatedSites, sama kortti kuin /bars ja /city.
-          Oli oma kopio samasta lohkosta — kaksi paikkaa yllapidettavana. */}
-      <RelatedSites />
-      <div className="bg-night pb-16 px-4 sm:px-6 lg:px-8">
-        <AffiliateDisclosure variant="full" className="text-white/75 max-w-2xl mx-auto" />
-      </div>
-
-      <PhotoCreditList etusivulla />
+      <RelatedSites yla="lumi" ala="jaa" />
+      <KuvienTekijat
+        etusivu
+        kumppanit
+        lisa={[t('ui.serving'), t('ui.hoursRead', { date: pitkaPaiva(LUETTU, locale) }), t('ui.ratingsRead', { date: pitkaPaiva(ARVIOT_LUETTU, locale) })]}
+      />
       <Newsletter />
     </>
   );

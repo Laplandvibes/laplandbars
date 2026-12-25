@@ -1,940 +1,481 @@
 {
   "home": {
-    "title": "Bars in Lapland: pubs, ijsbars en après-ski",
-    "description": "Zorgvuldig gekozen bars, pubs, ijsbars en après-ski in Rovaniemi, Levi, Ylläs en Saariselkä. Plus Arctische cocktails, speciaalbier en hoe Finnen echt drinken.",
-    "eyebrow": "Fins Lapland",
+    "title": "Bars in Lapland, pubs, ijsbars en après-ski",
+    "description": "Bars, pubs, brouwerijen, ijsbars en après-ski in Lapland, plaats voor plaats. Openingstijden, beoordelingen en kaart. Rovaniemi, Levi, Ylläs en meer.",
     "hero": {
-      "headlineLine1": "Hef het glas,",
-      "headlineLine2": "proost op de poolcirkel",
-      "sub": "IJsbars uitgehakt in sneeuw, legendarische après-ski-arena's, knusse pubs met noorderlicht voor het raam. De bars die we in Fins Lapland écht aanraden, met zorg gekozen.",
-      "subSummer": "Terrassen aan het meer en rooftopbars onder de middernachtzon. Terrassen die ook na middernacht licht blijven, livemuziek en zomerfestivals. De bars die we in Fins Lapland écht aanraden, met zorg gekozen.",
-      "ctaStay": "Zoek een overnachting in de buurt",
-      "ctaBrowse": "Bekijk bars"
+      "title": "Bars in Lapland"
     },
     "heroCities": {
       "title": "Waar borrelen we vanavond?",
-      "lead": "Bars in Rovaniemi en acht fjälldorpen, plus de temperatuur nu en de kans op noorderlicht vannacht.",
+      "lead": "U ziet de bars van Rovaniemi en acht dorpen, de temperatuur en de kans op noorderlicht vannacht.",
       "listLabel": "Plaatsen",
       "noWeather": "Geen weergegevens op dit moment.",
-      "pictured": "Op de foto: {{name}}",
-      "priceAt": "Prijzen en beschikbaarheid: {{partner}}",
       "read": "Fins Meteorologisch Instituut en NOAA, opgehaald om {{d}}",
-      "disclosure": "Affiliate-link: als u boekt, ontvangen wij een kleine commissie. U betaalt niets extra."
+      "disclosure": "Dit is een partnerlink. Wij krijgen een kleine commissie op uw boeking, en u betaalt dezelfde prijs."
     },
     "featured": {
       "title": "Uitgelicht",
-      "sub": "Een redactionele selectie van bars en ervaringen die symbool staan voor het Laplandse nachtleven.",
-      "viewAll": "Bekijk alle bars"
+      "sub": "Bars uit verschillende delen van Lapland.",
+      "viewAll": "Alle bars"
     },
     "categories": {
       "title": "Drie manieren om te drinken in Lapland",
       "cards": [
         {
           "title": "IJsbars",
-          "desc": "Bars gehakt uit sneeuw en ijs, glazen van ijs. Elke winter opnieuw opgebouwd, een echt Arctische beleving."
+          "desc": "De bar, de stoelen en de glazen zijn van ijs. Binnen is het ongeveer −5 °C, dus kleed u warm aan."
         },
         {
           "title": "Après-ski",
-          "desc": "Van de Hullu Poro Areena met 1.700 plaatsen tot kleine bergpubs: Laplandse après-ski is niet voor niets legendarisch."
+          "desc": "Direct van de piste gaan eten, naar een band luisteren of dansen op skischoenen."
         },
         {
           "title": "Livemuziek",
-          "desc": "Open-mic-sessies, livebands, karaoke in blokhutten. De beste muziekavonden in Lapland beginnen pas nadat het noorderlicht is verschenen."
+          "desc": "Bands, open podia en karaoke. Bekijk het programma op de website van de bar zelf."
         }
       ]
     },
     "destinations": {
-      "title": "Bekijk per bestemming",
-      "sub": "Kies een skigebied en bekijk wat er vanavond open is.",
-      "statVenues": "geselecteerde adressen",
-      "statDestinations": "bestemmingen",
-      "statIceBars": "ijsbars"
+      "title": "Bars in Lapland per plaats"
     },
     "stayBand": {
-      "kicker": "Slaap dichtbij",
       "title": "Slaap op loopafstand van de bar",
-      "sub": "Kies de plek waar u wilt drinken en boek een kamer er pal naast. Realtime beschikbaarheid via Trip.com.",
-      "cardCtaLabel": "Overnacht in {{city}}",
-      "browseCta": "Bekijk hotels",
+      "sub": "Als uw hotel dichtbij is, kunt u ’s nachts naar huis lopen. Vrije kamers en prijzen ziet u op de website van onze partner.",
       "subs": {
-        "rovaniemi": "Bars & ijsbars · vlak bij het vliegveld",
-        "levi": "Hullu Poro skifeest · aan de piste",
-        "yllas": "Lainio Snow Village · bospubs",
-        "saariselka": "Noorderlicht-pubs · bij Inari / Kakslauttanen"
-      },
-      "disclaimer": "De hotellinks gaan naar onze partner Trip.com. Wij krijgen een kleine commissie als u boekt, zonder extra kosten voor u."
+        "rovaniemi": "Bars in het centrum",
+        "levi": "Bars naast de piste",
+        "yllas": "Pubs in twee dorpen",
+        "saariselka": "Pubs in het dorpscentrum"
+      }
     },
     "faq": {
       "title": "Bars in Lapland, vragen en antwoorden",
-      "sub": "Wat bezoekers vragen voordat ze in Fins Lapland de avond in gaan.",
       "items": [
         {
           "q": "Wat is een ijsbar in Lapland?",
           "a": "Een ijsbar is gemaakt van ijs en sneeuw. Ook de glazen zijn van ijs. Binnen is het ongeveer −5 °C, dus kleed u warm aan. De meeste worden elke winter opnieuw gebouwd en zijn open van december tot in de lente. In Kemi is het hele jaar een ijsbar binnen."
         },
         {
-          "q": "Waar vindt u de beste après-ski-bars in Levi en Ylläs?",
-          "a": "In Levi ligt Hullu Poro Areena aan de voet van de hoofdpiste en er passen tot 1.700 mensen op twee verdiepingen, met tien bars en Finse liveacts; Bar Ihku en Pub Hölmölä nemen de late uren over. Aan de Ylläs-kant is Selvä Pyy in het dorp Äkäslompolo het verzamelpunt na een dag op de fjäll (heuvel), en de nachtclub van Lapland Hotels Äkäshotelli neemt het over zodra de pubs sluiten. De liften sluiten rond 16.00 uur en daarna lopen de bars vol."
+          "q": "Waar is er après-ski in Levi en Ylläs?",
+          "a": "Ga in Levi naar Bar Ihku of V'inkkari onder aan de piste. In Hullu Poro Areena zijn concerten, en er passen 1.700 mensen in. In Ylläs vindt u Selvä Pyy in Äkäslompolo en Taiga in Ylläsjärvi. De tijden van de liften wisselen, dus controleer ze op de dag zelf."
         },
         {
           "q": "Mag u in Finland buiten alcohol drinken?",
           "a": "Op straat mag u in een stad of dorp niet drinken. In een park mag het als u anderen niet stoort. In bars is de leeftijdsgrens 18 jaar. Bij Alko moet u 20 zijn om sterkedrank te kopen."
         },
         {
-          "q": "Wat zijn de gebruikelijke openingstijden van bars in Lapland?",
-          "a": "De meeste pubs gaan in de middag open en schenken doordeweeks tot rond middernacht, met een latere sluiting, vaak 2.00 of 4.00 uur, op vrijdag en zaterdag in de skigebieden. De Finse alcoholwet staat alcoholverkoop toe tot 1.30 uur; om later te schenken is een vergunning voor verlengde schenktijden nodig. De tijden verschuiven met het seizoen: bars in skigebieden blijven tijdens de wintermaanden lang open en hanteren kortere tijden in de rustige tussenseizoenen, informeer daarom vóór vertrek even rechtstreeks bij de zaak."
+          "q": "Wanneer zijn de bars open?",
+          "a": "Veel pubs gaan in de middag open. Er wordt tot 01:30 uur alcohol geschonken, maar sommige zaken mogen doorgaan tot 04:00 uur. In de skigebieden zijn de bars in de winter het langst open. In de herfst en de lente zijn er veel dicht, dus controleer de openingstijden voordat u gaat."
         },
         {
-          "q": "Welke lokale drankjes moet ik in Lapland proberen?",
-          "a": "Zoek naar lakka, een likeur van de amberkleurige arctische kruipbraam die elke zomer maar een paar weken rijpt, vaak koud geschonken of verwerkt in een cocktail. Lokaal speciaalbier is ook de moeite waard: Lapland Brewery in Rovaniemi en Tornion Panimo in Tornio brouwen allebei met arctisch water. Als klassieker geldt Lapin Kulta, in 1873 in Tornio opgericht, al verhuisde de productie in 2010 naar Lahti, en Koskenkorva is het alledaagse Finse graandistillaat."
+          "q": "Welke lokale drankjes kan ik proeven?",
+          "a": "Vraag om bosbessensap of vossenbessensap als u geen alcohol drinkt. Rovaniemi en Tornio hebben hun eigen brouwerijen, en hun bier is in veel bars te krijgen."
         },
         {
-          "q": "Waar kunt u in Finland buiten de bars alcohol kopen?",
-          "a": "Supermarkten en buurtwinkels verkopen gegiste dranken zoals bier, cider en lichte wijn tot 8,0% alcohol, en dranken die op een andere manier zijn gemaakt, zoals mixdranken op basis van sterkedrank, tot 5,5% alcohol, meestal tot 21.00 uur. Alles wat daarboven zit, dus sterke drank, zwaardere wijnen en bieren van meer dan 8%, wordt alleen verkocht bij Alko, de staatsketen, die overdag open is en op zaterdag vroeg sluit. De meeste Alko-winkels zijn op zondag dicht, al zijn sommige filialen sinds de zomer van 2026 ook op zondag open; controleer dus de openingstijden van de winkel bij u in de buurt. In kleinere Laplandse dorpen kan de dichtstbijzijnde Alko een eind weg zijn, dus sla op tijd in voordat u naar een afgelegen hut vertrekt."
+          "q": "Waar kan ik alcohol kopen?",
+          "a": "In de supermarkt koopt u bier, cider en wijn met maximaal 8 procent alcohol. Dat kan van 09:00 tot 21:00 uur. Sterkere drank krijgt u alleen bij Alko. Alko sluit vroeg, en veel filialen zijn op zondag dicht. Vanuit een klein dorp kan het ver zijn naar de dichtstbijzijnde Alko."
         }
       ]
     },
     "related": {
-      "eyebrow": "Waarheen daarna",
       "title": "Plan de rest van uw reis door Lapland",
-      "sub": "LaplandBars maakt deel uit van het LaplandVibes-netwerk. Voor alles rond de drankjes gaan deze zusgidsen dieper.",
       "links": [
         {
-          "anchor": "Nachtleven en late bars in Lapland",
-          "desc": "Clubs, noorderlichtbars en wat open blijft nadat de pubs sluiten.",
+          "anchor": "Nachtleven in Lapland",
+          "desc": "Nachtclubs en zaken die tot laat open zijn.",
           "href": "https://laplandnightlife.com"
         },
         {
           "anchor": "Waar te eten in Lapland",
-          "desc": "Rendier, Arctische fine dining en de restaurants die locals reserveren.",
+          "desc": "Restaurants per plaats.",
           "href": "https://laplanddining.com"
         },
         {
           "anchor": "Plan uw reis naar Lapland",
-          "desc": "Seizoenen, bestemmingen en hoe u de hele reis samenstelt.",
+          "desc": "Wanneer u kunt komen, waar u heen kunt en hoe u er komt.",
           "href": "https://laplandvisit.com"
         }
       ]
     }
   },
   "bars": {
-    "title": "Bars in Fins Lapland, Ruka en Syöte",
-    "description": "De bars waar men hier echt drinkt, van Rovaniemi en Levi tot Ylläs, Saariselkä, Ruka, Pyhä, Luosto, Salla en Iso-Syöte. Tijden, prijzen, beoordelingen.",
+    "title": "Alle bars en kroegen in Lapland, Ruka en Syöte",
+    "description": "Bars en pubs per plaats, van Rovaniemi en Levi tot Ylläs, Saariselkä, Ruka, Pyhä, Luosto, Salla en Iso-Syöte. Openingstijden, prijzen en beoordelingen.",
     "hero": {
-      "title": "Bars & pubs",
-      "sub": "Elke bar op deze lijst bestaat echt, is open en uw avond waard. Geen betaalde plaatsingen, geen opvulling, gewoon de echte drinkcultuur van Lapland, Ruka en Syöte."
+      "title": "Alle bars en kroegen in Lapland, Ruka en Syöte",
+      "sub": "Kies een plaats. U ziet de openingstijden, de beoordelingen en een link naar de website van de bar zelf. Bars betalen niet voor hun plek op de lijst."
     },
-    "featuredBadge": "Redactiekeuze",
-    "venueWebsite": "Website",
-    "checkBook": "Bekijk beschikbaarheid en boek",
+    "venueWebsite": "Website van de bar",
+    "checkBook": "Bekijk tijden en boek",
     "bookDirect": "Direct boeken",
     "stayBand": {
-      "headline": "Slaap op loopafstand van deze bars in {{city}}",
-      "sub": "Realtime beschikbaarheid via Trip.com, boek rechtstreeks, zonder extra kosten.",
       "cta": "Hotels in {{city}}"
     },
-    "disclaimer": "Prijzen en openingstijden wisselen per seizoen. Neem voor uw bezoek altijd contact op met de zaak. Deze gids houden wij zo actueel mogelijk, maar hij is geen realtime boekingsplatform.",
+    "disclaimer": "Prijzen en openingstijden veranderen per seizoen. Controleer ze op de website van de bar zelf voordat u gaat.",
     "cityVibes": {
-      "Rovaniemi": "De arctische hoofdstad na zonsondergang, ambachtelijke brouwerij-pubs, cocktailbars en een echte bar volledig opgetrokken uit ijs.",
-      "Levi": "De après-ski-hoofdstad van Finland. Hullu Poro Areena heeft plek voor 1.700 mensen. De piste sluit om 16:00 en het feest begint om 16:01.",
-      "Yllas": "Stiller dan Levi, warmer dan waar dan ook. Gezellige bergpubs waar locals en bezoekers ongedwongen samenkomen.",
-      "Saariselka": "Afgelegen, donker en verrassend goed voorzien. Gastropub Giitu heeft een speciaalbierkaart die de reis zo ver noordwaarts waard is.",
-      "Ruka": "Het fjällresort van Kuusamo in Koillismaa, niet in Lapland. Dertien zaken in het skigebied zelf: pistebars, een ijsbar, een bar in de bowlinghal en twee nachtclubs.",
-      "Pyha": "Zes zaken in een compact fjällresort: pistepubs, een wijnbar en een sportbar. Meerdere ervan hanteren alleen winteropeningstijden.",
-      "Luosto": "Zeven zaken rond één hoteldorp: hotelbars, een café-bar in een hut aan het eind van Kerotie, en een blokhutrestaurant waarvan de publieksavonden dansavonden met kaartverkoop en live orkesten zijn.",
-      "Salla": "Vier zaken: een blokhutrestaurant aan de voet van de pistes, een après-skipub en karaoke in de andere twee.",
-      "Iso-Syote": "Op de Syöte-fjällen in Pudasjärvi, niet in Lapland. Vijf zaken: een pub, een après-skibistro, een bar op de top en een wijnrestaurant."
+      "Rovaniemi": "Pubs en cocktailbars in het centrum, een brouwerij en een ijsbar verder weg.",
+      "Levi": "Bars onder aan de piste. In Hullu Poro Areena passen 1.700 mensen.",
+      "Yllas": "Rustiger dan Levi. Er zijn pubs in twee dorpen.",
+      "Saariselka": "Een klein dorp waar u van bar naar bar kunt lopen.",
+      "Ruka": "In Kuusamo, ten zuiden van de grens van Lapland. Bars aan de piste, karaoke en twee nachtclubs.",
+      "Pyha": "Zes zaken in een klein skigebied. Sommige zijn alleen in de winter open.",
+      "Luosto": "Zeven zaken in een klein dorp, waaronder een nachtclub en een houten hut (kota) in het bos.",
+      "Salla": "Vier zaken. In drie ervan wordt karaoke gezongen.",
+      "Iso-Syote": "In Pudasjärvi, ten zuiden van de grens van Lapland. Vijf zaken op de pistes en op de top van de fjäll."
     },
     "venues": {
       "Café & Bar 21": {
         "type": "Cocktailbar",
-        "description": "Rovakatu 21, midden in het hart van Rovaniemi. De meest genoemde bar van de stad, overdag koffiebar, 's avonds een cocktailbar. Creatieve drankjes, een zorgvuldig samengestelde wijnkaart en een verfijnd publiek. Een favoriet van locals en bezoekers die meer willen dan een gewone pub.",
-        "highlights": [
-          "Creatieve cocktails",
-          "Wijnselectie",
-          "Locatie in het centrum"
-        ]
+        "description": "Café en cocktailbar aan de Rovakatu in het centrum. Overdag kunt u er terecht voor koffie en eten, ’s avonds voor cocktails."
       },
       "Uitto Pub": {
         "type": "Traditionele pub",
-        "description": "Een legendarisch instituut in Rovaniemi. \"Comfortabel, ontspannen en legendarisch\", Uitto schenkt al decennia kwaliteitsbieren, drankjes, snacks en maaltijden aan de locals. Zonder kapsones, gewoon een goede Finse pub die doet waar een goede Finse pub voor is.",
-        "highlights": [
-          "Lokaal instituut",
-          "Volledige menukaart",
-          "Tapbieren"
-        ]
+        "description": "Pub aan de Korkalonkatu. Op de kaart staan tapbier, drankjes en eten."
       },
       "Nook Lounge": {
         "type": "Bar & lounge",
-        "description": "Een gezellige hybride café-bar waar drankjes met aandacht worden gemaakt en gesprekken lang duren. De bartenders weten waar ze mee bezig zijn. Geliefd bij reizigers die de hele dag op de been zijn geweest en een warme, rustige plek met de juiste verlichting zoeken.",
-        "highlights": [
-          "Loungesfeer",
-          "Met zorg bereide drankjes",
-          "Late avonden"
-        ]
+        "description": "Café en bar in één. Een goede plek om rustig te zitten als u de hele dag hebt gelopen."
       },
       "Bull Bar & Grill": {
         "type": "Bar & grill",
-        "description": "Gevestigd in het Arctic City Hotel, een grillbar in Amerikaanse stijl met een levendige avondsfeer. Goede burgers, prima drankjes, sport op het scherm. Het type plek dat na negen uur volloopt en tot laat doorgaat.",
-        "highlights": [
-          "Grillmenu",
-          "Sportbar",
-          "Hotellocatie"
-        ]
+        "description": "Grill in Amerikaanse stijl in het gebouw van Arctic City Hotel. Er zijn hamburgers, en op de schermen ziet u sport."
       },
       "Ice Bar @ Arctic SnowHotel": {
-        "type": "IJsbar-belevenis",
-        "description": "Elke winter helemaal opnieuw gebouwd: deze ijsbar wordt door kunstenaars uitgehakt en krijgt elk seizoen een nieuw thema. Gelegen bij het Arctic SnowHotel aan het Lehtojärvi-meer, 30 minuten van het centrum van Rovaniemi. Drankjes worden geserveerd in glazen van ijs. Temperatuur binnen: −5 °C. Thermische pakken zijn inbegrepen.",
-        "highlights": [
-          "Elk jaar een nieuw thema",
-          "IJsglazen",
-          "Thermisch pak inbegrepen",
-          "-5°C binnen"
-        ],
+        "type": "IJsbar",
+        "description": "De bar is gemaakt van ijs en sneeuw, en de drankjes krijgt u in ijsglazen. De bar ligt in Lehtojärvi, ongeveer een half uur rijden van Rovaniemi. U hebt een kaartje voor het sneeuwhotel nodig, dat € 35 kost voor volwassenen en € 17 voor kinderen. Hotelgasten hebben geen kaartje nodig. Kleed u warm aan.",
         "tour": {
-          "label": "IJsbar-bezoek + thermisch pak",
-          "schedule": "Dagelijks 11:00–22:00 (15 dec – 31 mrt)",
-          "hint": "Rondleiding door het Snowhotel, incl. toegang tot de ijsbar.",
-          "priceFrom": "Actuele prijs op GetYourGuide"
+          "label": "Bezoek aan het sneeuwhotel en de ijsbar",
+          "schedule": "Open van 15 december tot en met 31 maart, van 11:00 tot 22:00 uur"
         }
       },
       "Hullu Poro Areena": {
-        "type": "Livemuzieklocatie & après-ski",
-        "description": "De grote zaal van Levi, aan de voet van de hoofdpiste. Tot 1.700 mensen op twee verdiepingen, tien bars en een ruime dansvloer. Finse headliners en dj’s het hele skiseizoen. Draait sinds 2001.",
-        "highlights": [
-          "1.700 personen",
-          "Tien bars, twee verdiepingen",
-          "Direct aan de piste",
-          "Open sinds 2001"
-        ]
+        "type": "Nachtclub en concertzaal",
+        "description": "Nachtclub en concertzaal in het dorp Levi. Er passen 1.700 mensen in, en er zijn tien bars. Open op concertavonden, dus bekijk het programma vooraf."
       },
       "Bar Ihku": {
         "type": "Nachtclub & bar",
-        "description": "Al een legende onder de feestgangers van Levi. Ihku heeft door de jaren heen ontelbare verhalen verzameld over late nachten in Lapland. Karaoke, dansen, Finse locals en internationale skiërs die dezelfde dansvloer delen. Een van die plekken die tot 23:00 onopvallend lijkt, daarna begrijpt u waarom iedereen erover praat.",
-        "highlights": [
-          "Instituut voor de late uurtjes",
-          "Karaoke-avonden",
-          "Favoriet bij locals"
-        ]
+        "description": "Nachtclub in Levi met karaoke en dansen. Laat op de avond is het er het drukst."
       },
       "Pub Hölmölä": {
         "type": "Pub",
-        "description": "\"De grappigste pub van Levi.\" Hölmölä schenkt de beste speciaalbieren en cocktails, gevolgd door eerlijke pubkost. Bordspellen, tafelvoetbal en biljart zijn gratis te gebruiken. Een pub die zichzelf niet te serieus neemt en juist daarom zo goed is.",
-        "highlights": [
-          "Bordspellen & biljart",
-          "Ambachtelijke bieren",
-          "Pubkost",
-          "Zonder kapsones"
-        ]
+        "description": "Pub in het dorp Levi. U kunt er gratis bordspellen doen, tafelvoetballen en poolen. Er is ook eten."
       },
       "Bar Alakerta": {
         "type": "Livemuziekbar",
-        "description": "Zonnig terras, livemuziek en de legendarische Open Stage Jams op zondag. Alakerta trekt muzikanten en muziekliefhebbers, zowel locals als reizende artiesten die over de zondagsessies hebben gehoord. Ongedwongen, warm en met de sfeer die ontstaat wanneer mensen écht houden van wat ze doen.",
-        "highlights": [
-          "Open Stage Jams op zondag",
-          "Livemuziek",
-          "Zonnig terras"
-        ]
+        "description": "Livemuziek en een zonnig terras in Levi. Op zondag mag iedereen het podium op om te spelen."
       },
       "Pub Old Mates": {
         "type": "Britse pub",
-        "description": "Een echte pub in Britse stijl, neergezet midden in Fins Lapland. Old Mates schenkt zijn pints zoals het hoort, laat voetbal zien en biedt een hoekje vertrouwde gezelligheid voor wie dat na een lange dag op de piste nodig heeft. Beter dan de meeste pubs in Groot-Brittannië, want Fins bier is gewoon goed.",
-        "highlights": [
-          "Britse pubstijl",
-          "Sport op het scherm",
-          "Pints zoals het hoort"
-        ]
+        "description": "Pub in Britse stijl in Levi. Op de schermen ziet u voetbal en andere sporten."
       },
       "Selvä Pyy": {
         "type": "Pub & restaurant",
-        "description": "De vaste pub van Äkäslompolo aan de Ylläs-kant, te vinden in het oude winkelcentrum van het dorp. Selvä Pyy serveert ambachtelijke bieren, cocktails en stevige Finse pubkost in een warme, gemoedelijke sfeer. Na een dag op de fjäll (heuvel) komen hier locals en skiërs samen, ongedwongen, met goede drankjes en prettig gezelschap.",
-        "highlights": [
-          "Dorp Äkäslompolo",
-          "Ambachtelijke bieren",
-          "Finse pubkost",
-          "Oud winkelcentrum"
-        ]
+        "description": "Pub in het oude winkelcentrum van Äkäslompolo. Op de kaart staan craftbier, cocktails en pubgerechten."
       },
       "Pirtukellari Night Club": {
         "type": "Nachtclub",
-        "description": "De nachtclub van Lapland Hotels Äkäshotelli, in hetzelfde gebouw als restaurant Pirtukirkko. Als de pubs sluiten, verhuist het feest naar beneden: dj’s, dansen en een vloer die in het hoogseizoen snel volloopt.",
-        "highlights": [
-          "In Lapland Hotels Äkäshotelli",
-          "Dj’s en dansen",
-          "Late weekenduren"
-        ]
+        "description": "Nachtclub op de benedenverdieping van Äkäshotelli in Äkäslompolo. In het skiseizoen is de club in het weekend open. Vraag het hotel naar de openingstijden."
       },
       "Gastropub Giitu": {
-        "type": "Gastropub & ambachtelijk bier",
-        "description": "De beste bar van Saariselkä, een volwaardige gastropub met een indrukwekkende speciaalbierkaart en een menu dat veel verder gaat dan de gemiddelde pubkost. Giitu serveert door Lapland geïnspireerde gerechten naast een wisselende tapkaart. De sfeer is warm en modern, en precies wat u zoekt na een jacht op het noorderlicht.",
-        "highlights": [
-          "Speciaalbierkaart",
-          "Laplandse keuken",
-          "Moderne gastropub"
-        ]
+        "type": "Pub en restaurant",
+        "description": "Pub en restaurant in Saariselkä. Er zijn wisselende craftbieren van de tap, en op de kaart staan gerechten uit Lapland."
       },
       "Lapland Brewery": {
         "type": "Brouwerij en pub",
         "description": "De brouwerij van Rovaniemi ligt aan de Teollisuustie, een korte rit van het centrum. U kunt het bier drinken in de pub naast de tanks. Open rondleidingen zijn er op dinsdag en vrijdag om 17:00 en 18:30 uur. Ze kosten € 25, inclusief proeverij.",
-        "highlights": [
-          "Eigen bieren",
-          "Pub naast de tanks",
-          "Rondleiding € 25"
-        ],
         "tour": {
           "label": "Rondleiding en proeverij, € 25",
           "schedule": "Dinsdag en vrijdag om 17:00 en 18:30 uur",
-          "hint": "Koop een kaartje in de webshop van de brouwerij.",
           "directLabel": "Boek op de website van de brouwerij"
         }
       },
       "Public House Sohva": {
         "type": "Bier-restaurant",
-        "description": "Een warm en behulpzaam bier-restaurant aan de hoofdstraat van Levi. Sohva is het type plek waar u binnenloopt met het idee voor één drankje, en drie uur later weer naar buiten stapt. Goede bierkaart, prima eten, vriendelijke bediening. Het dagpubliek loopt naadloos over in het avondpubliek.",
-        "highlights": [
-          "Aan de hoofdstraat",
-          "Bierselectie",
-          "Eetkaart"
-        ]
+        "description": "Biercafé aan de hoofdstraat van Levi. Er zijn veel bieren, en u kunt er eten."
       },
       "Kauppayhtiö": {
-        "type": "Bar & livemuziek",
-        "description": "Valtakatu 24: deels bar, deels marktplaats, deels kunstgalerie. Uit de keuken komen pizza uit de houtoven en burgers, dj's draaien tot diep in de nacht, tweedehands meubels staan te koop en aan de muren hangt de Edge Gallery met street art en pop art. Iets vergelijkbaars vindt u in Rovaniemi niet.",
-        "highlights": [
-          "Dj's & livemuziek",
-          "Pizza uit de houtoven",
-          "Street-art-galerie"
-        ]
+        "type": "Bar en livemuziek",
+        "description": "Bar en restaurant aan de Valtakatu. Er zijn pizza’s en burgers, en ’s avonds is er een dj of livemuziek. U kunt er oude meubels kopen en straatkunst bekijken."
       },
       "Rovaniemen Oluthuone": {
-        "type": "Bierbar",
-        "description": "De “Bierkamer” aan de voetgangersstraat van Rovaniemi, een warm bierrestaurant met een brede keuze aan binnenlandse en geïmporteerde bieren, plus cocktails en snacks. In de zomer gaan het terras en de biertuin open onder de middernachtzon. Een eenvoudige, goed geleide zaak waar locals blijven terugkomen.",
-        "highlights": [
-          "Brede bierkeuze",
-          "Biertuin in de zomer",
-          "Aan de voetgangersstraat"
-        ]
+        "type": "Biercafé",
+        "description": "Biercafé in de voetgangersstraat. Op de kaart staan Finse en buitenlandse bieren. In de zomer is het terras open."
       },
       "MustaKissa Kuppila": {
         "type": "Cocktailbar",
-        "description": "Een klein, gezellig hol voor craftcocktails en lokaal bier, met drankjes die arctisch en seizoensgebonden zijn. MustaKissa is tegelijk galerie en concertruimte: wisselende exposities aan de muren, op sommige avonden livemuziek. Een ingetogen plek die stamgasten een beetje voor zichzelf houden.",
-        "highlights": [
-          "Arctische seizoensdrinks",
-          "Lokaal craftbier",
-          "Galerie & livemuziek"
-        ]
+        "description": "Kleine cocktailbar in Rovaniemi. In de drankjes zitten bessen en kruiden uit het noorden. Aan de muren zijn exposities te zien, en op sommige avonden zijn er concerten."
       },
       "Pub Sarvi": {
-        "type": "Traditionele pub",
-        "description": "Een warme, met hout beklede buurtpub weg van de drukte in het centrum. Craftbier van de tap, eerlijke shots en regelmatig livemuziek die locals trekt die elkaar bij naam kennen. Ongedwongen en eenvoudig: een pub waar u de avond doorbrengt in plaats van even langs te lopen.",
-        "highlights": [
-          "Craftbier van de tap",
-          "Livemuziek",
-          "Buurtpub"
-        ]
+        "type": "Pub",
+        "description": "Pub buiten het centrum. Er is craftbier van de tap en vaak livemuziek."
       },
       "Roy Club": {
-        "type": "Karaokebar & nachtclub",
-        "description": "De legendarische karaokebar en nachtclub van Rovaniemi, in bedrijf sinds 1985. Twee verdiepingen: op de ene pakt u de microfoon, op de andere de dansvloer. Het gaat laat open en nog later dicht - hier eindigt een avond uit in Rovaniemi meestal, of u dat nu van plan was of niet.",
-        "highlights": [
-          "Karaoke sinds 1985",
-          "Twee verdiepingen",
-          "Club tot laat"
-        ]
+        "type": "Karaokebar en nachtclub",
+        "description": "Karaokebar en nachtclub aan de Maakuntakatu in Rovaniemi. De club bestaat sinds 1985 en is elke nacht open."
       },
       "V'inkkari": {
         "type": "Après-skibar",
-        "description": "Een après-ski-instituut in Levi aan de voet van de pistes, tot ver buiten Lapland bekend. In het skiseizoen spelen er bijna dagelijks livebands en uiteindelijk danst het publiek in skischoenen op de tafels. 's Middags ontspannen, 's avonds luid en vol: pure Levi-après.",
-        "highlights": [
-          "Dagelijks livebands",
-          "Après aan de piste",
-          "Dansen in skischoenen"
-        ]
+        "description": "Bar onder aan de pistes van Levi. In het skiseizoen spelen er bands, en u mag er dansen op skischoenen."
       },
       "Restaurant Tuikku": {
-        "type": "Toprestaurant & après-ski",
-        "description": "Levi's oudste restaurant op de fjäll, boven op de top met panoramisch uitzicht over de fjälls van West-Lapland. Te bereiken op ski's, met de sneeuwscooter, te voet of per helikopter via de topweg. Overdag lunch, 's middags de “Master of After Ski” wanneer het winterseizoen loopt.",
-        "highlights": [
-          "Panorama vanaf de top",
-          "Per ski of helikopter",
-          "Legendarische après-ski"
-        ]
+        "type": "Fjällrestaurant",
+        "description": "Restaurant boven op de fjäll van Levi. Overdag is er lunch, en in het skiseizoen is er ’s middags après-ski. U komt boven op ski’s, te voet of over de weg."
       },
       "Bar Kaappi": {
         "type": "Après-skibar",
-        "description": "Een après-skibar in loungestijl in het hart van Ylläsjärvi, met een brede drankenkaart, speciaalbieren en cocktails en de bekende mocktail “Hattivatti” waarvoor gezinnen voor 22.00 uur langskomen. In de winter zijn er avonden met livemuziek en pubquizzen. Voor de deur staat de Ford Sierra uit de films Lapland Odyssey.",
-        "highlights": [
-          "Hattivatti-mocktail",
-          "Speciaalbier & cocktails",
-          "Livemuziek & quizzen"
-        ]
+        "description": "Bar in het dorp Ylläsjärvi. Er zijn bieren, cocktails en alcoholvrije drankjes. In de winter zijn er muziekavonden en quizzen."
       },
       "Teerenpesä": {
-        "type": "Restaurant, pub & nachtclub",
-        "description": "Drie zaken onder één blokhutdak in het centrum van Saariselkä: een restaurant met Laplandse keuken en seizoensgebonden noordelijke gerechten, een sportpub met schermen, darts en pool, en een nachtclub met zowel traditionele paardansen als een discovloer. Wat het gezelschap ook van een avond wil, hier is het te vinden.",
-        "highlights": [
-          "Drie zaken in één",
-          "Laplandse keuken",
-          "Dansen & disco"
-        ]
+        "type": "Restaurant, pub en nachtclub",
+        "description": "Restaurant, pub en nachtclub in één gebouw in het centrum van Saariselkä. In de pub kunt u poolen, darten en sport kijken op de schermen. In de winter is de disco elke avond open van 21:00 tot 01:30 uur."
       },
       "Bar Ihku Ruka": {
         "type": "Karaokebar en nachtclub",
-        "description": "Een karaokebar, nachtclub en après-skilocatie in hotel Scandic Rukahovi in het dorp Ruka. De pistebar en het terras openen in de middag, er is elke avond karaoke en de nachtclub is open op vrijdag en zaterdag. De zaak houdt ook wekelijks quiz- en bingoavonden en neemt tafelreserveringen aan.",
-        "highlights": [
-          "Elke avond karaoke",
-          "Après-skiterras aan de piste",
-          "Nachtclub vr-za"
-        ]
+        "description": "Karaokebar en nachtclub in Scandic Rukahovi in het dorp Ruka. Het terras ligt naast de piste. Er is elke avond karaoke, en de nachtclub is open op vrijdag en zaterdag."
       },
       "Ravintola Zone": {
         "type": "Nachtclub en livemuziekrestaurant",
-        "description": "Een restaurant in het dorp Ruka dat overdag ontbijt, lunch en grillgerechten serveert en 's avonds een muziek- en danslocatie wordt. De eigen site meldt meer dan 100 live-avonden per jaar, van gevestigde Finse artiesten tot nieuwere namen, en elke avond begint de karaoke om 21 uur. Op het dak ligt het Panorama Terrace, dat privé te boeken is.",
-        "highlights": [
-          "Meer dan 100 live-avonden per jaar",
-          "Dagelijks karaoke vanaf 21 uur",
-          "Grillkeuken tot 04 uur"
-        ]
+        "description": "Restaurant in het dorp Ruka. Overdag krijgt u er ontbijt, lunch en grillgerechten. ’s Avonds zijn er concerten en wordt er gedanst, en om 21:00 uur begint de karaoke."
       },
       "Rinneravintola Piste": {
         "type": "Pistebar",
-        "description": "Een pisterestaurant en bar aan de voet van de voorste pistes van Ruka; de eigen site noemt koude dranken, warme dranken en eten. De Spring Break-site van Ruka noemt het het feestinstituut en herkenningspunt van het skigebied, met de hele dag muziek en een terras met uitzicht over de pistes en de pond skim-evenementen in het voorjaar.",
-        "highlights": [
-          "Aan de voet van de voorste pistes",
-          "Terras boven de pistes",
-          "De hele dag muziek in het seizoen"
-        ]
+        "description": "Restaurant en bar onder aan de voorste pistes van Ruka. Vanaf het terras kijkt u uit op de pistes, en overdag is er muziek."
       },
       "Hanki Baari": {
         "type": "Bar",
-        "description": "Een bar en restaurant in het dorp Ruka dat zichzelf 'uw lokale huiskamer in het arctische gebied' noemt. De eigen site noemt lokale bieren, ambachtelijke drankjes, wijnen en koffie naast eenvoudig eten, en de hele winter door staat er een wisselende agenda met live-artiesten en dj's, van folk tot alternatief. Honden zijn welkom en tafelreserveringen worden niet aangenomen.",
-        "highlights": [
-          "Lokale bieren en ambachtelijke drankjes",
-          "Livemuziek en dj-avonden",
-          "Honden welkom"
-        ]
+        "description": "Bar in het dorp Ruka. U krijgt er lokaal bier, wijn, koffie en eten. In de winter treden er artiesten en dj’s op. Uw hond mag mee, maar een tafel reserveren kan niet."
       },
       "Lobby Bar Scandic Rukahovi": {
         "type": "Lobbybar van het hotel",
-        "description": "De lobbybar van hotel Scandic Rukahovi in het centrum van het dorp Ruka. De eigen pagina van het hotel beschrijft het als een gezellige plek voor verfrissende drankjes en kleine hapjes, met sport op het grote scherm. De koffieservice begint om 7 uur 's ochtends en de bar loopt door tot in de kleine uurtjes.",
-        "highlights": [
-          "Sport op het grote scherm",
-          "Drankjes en kleine hapjes",
-          "Open tot 01:30"
-        ]
+        "description": "Lobbybar van een hotel midden in het dorp Ruka. ’s Ochtends is er vanaf 07:00 uur koffie, en op een groot scherm ziet u sport."
       },
       "Restaurant Colorado Ruka": {
         "type": "Bar en grill",
-        "description": "Een bar en grill in Amerikaanse stijl in het voetgangerscentrum van Ruka. De eigen pagina combineert het eten met 'rockmuziek' en beschrijft een aangrenzende bar met bijna elke week livemuziek in het skiseizoen, spellen, biljart en een zonneterras. Het vlees wordt gegrild in een houtskooloven en de burgerschijven worden in eigen huis gemaakt.",
-        "highlights": [
-          "Livemuziek de meeste weken in het skiseizoen",
-          "Sportschermen en biljart",
-          "Zonneterras"
-        ]
+        "description": "Grill en bar in Amerikaanse stijl in het dorp Ruka. Het vlees wordt bereid in een houtskooloven. In de bar kunt u poolen, en in het skiseizoen is er bijna elke week livemuziek."
       },
       "Monomesta": {
         "type": "Pistebar",
-        "description": "Een pistebar met terras aan de voet van de Pessari-pistes in een beschut dal, alleen op ski's te bereiken met een geldig liftkaartje, want er is geen weg naartoe. De eigen sites van Ruka noemen het een legendarisch terras en beschrijven een après-skiterras voor maximaal duizend gasten, met live-optredens, dj's, meerdere bars en nevenwedstrijden tijdens Spring Break. De optredens overdag zijn gratis en het schenkgedeelte is 18+.",
-        "highlights": [
-          "Alleen op ski's bereikbaar",
-          "Terras voor maximaal duizend gasten",
-          "Après-ski livepodium"
-        ]
+        "description": "Terras onder aan de Pessari-pistes in Ruka. U komt er alleen op ski’s of een snowboard, en u hebt een skipas nodig. In de lente zijn er concerten. In het gedeelte waar alcohol wordt geschonken, is de leeftijdsgrens 18 jaar. Als u drinkt, bedenk dan dat u weer naar beneden moet skiën."
       },
       "Ski Booster": {
         "type": "Bar, café en grill",
-        "description": "Een bar, café en grill in het Vuosseli-deel van Ruka, geregistreerd als pub- en barbedrijf onder de onderneming Ruka Booster Oy. Aan het begin van de week is de zaak gesloten en op vrijdag- en zaterdagavond loopt het door tot laat.",
-        "highlights": [
-          "Bar, café en grill",
-          "Late avonden vr-za",
-          "Gesloten ma-di"
-        ]
+        "description": "Bar, café en grill in Vuosseli in Ruka. Controleer de openingstijden voordat u gaat."
       },
       "Rukan Salonki Ice Bar": {
         "type": "IJsbar",
-        "description": "Een volledig van ijs gebouwde bar bij Rukan Salonki Chalets, aan het meer buiten het dorp Ruka. Er worden zowel warme als koude dranken geschonken: warme chocolademelk en dampend sap om op te warmen, of ijskoude cocktails en mocktails.",
-        "highlights": [
-          "Gebouwd van ijs",
-          "Cocktails en mocktails",
-          "Ook warme dranken"
-        ]
+        "description": "IJsbar aan een meer buiten het dorp Ruka. U krijgt er warme chocolademelk, warm sap en cocktails. Sommige drankjes zijn alcoholvrij."
       },
       "CAMP Kitchen & Bar": {
         "type": "Restaurantbar",
-        "description": "Een restaurant en bar aan de Vuosseli-kant van Ruka, in Ruka Valley. De eigen site beschrijft internationale gerechten 'van Turku tot Thailand, van Nuorgam tot New York', geserveerd naast de drankjes, en noemt de bar in de eigen naam.",
-        "highlights": [
-          "Bar in de eigen naam van de zaak",
-          "Internationale kaart",
-          "In Ruka Valley, Vuosseli"
-        ]
+        "description": "Restaurant en bar in Ruka Valley. Op de kaart staan gerechten uit Finland en uit de rest van de wereld."
       },
       "Rukan keilahalli": {
         "type": "Bar in de bowlinghal",
-        "description": "Een bowlinghal op de onderste verdieping van winkelcentrum Kumpare in het dorp Ruka, te bereiken via de trap tussen de informatiebalie en Subway. De eigen site zegt dat de bar een brede keuze aan betaalbare drankjes heeft. Er staan ook twee pooltafels en drie dartborden.",
-        "highlights": [
-          "Bar in winkelcentrum Kumpare",
-          "Twee pooltafels en drie dartborden",
-          "Glow bowlingbanen"
-        ]
+        "description": "Bowlingbaan en bar op de benedenverdieping van winkelcentrum Kumpare. Er zijn ook twee pooltafels en drie dartborden."
       },
       "Rukan Olkkari": {
         "type": "Après-skibar en café",
-        "description": "Een caférestaurant in het Vuosseli-gebied van Ruka met als eigen slogan 'Van de piste rechtstreeks naar de bank'. De site noemt warme dranken, hartige en zoete wafels, eten, après-skidrankjes en karaoke, en de zaak verzorgt ook catering. Op de kaart staan burgers, vegetarische gerechten, friet en voorgerechten. Huisdieren zijn welkom.",
-        "highlights": [
-          "Après-skidrankjes",
-          "Karaoke",
-          "Huisdieren welkom"
-        ]
+        "description": "Café en bar in Vuosseli in Ruka. Er zijn wafels, burgers en warme dranken, en ’s avonds kunt u karaoke zingen. Uw huisdier mag mee."
       },
       "Hotelli-ravintola Rukatonttu": {
         "type": "Hotelrestaurant met bar",
-        "description": "Een hotelrestaurant met een beglaasd terras aan de oever van het meer Talvijärvi, 650 meter van het dorpscentrum van Ruka en ongeveer 20 meter van de dichtstbijzijnde piste en langlaufloipe. Restaurant en terras bieden plaats aan 120 gasten. De eigen site heeft een rubriek 'Ravintola & baari' en zegt dat de après-ski bij de open haard in het restaurant wordt doorgebracht.",
-        "highlights": [
-          "Ski-in ski-out",
-          "Après-ski bij de open haard",
-          "Beglaasd terras, 120 plaatsen"
-        ]
+        "description": "Hotelrestaurant met bar aan het meer Talvijärvi, 650 meter van het dorp Ruka. Een piste en een langlaufloipe liggen ernaast. U kunt bij de open haard zitten."
       },
       "TunturiPUB": {
         "type": "Pub",
-        "description": "Tunturi Pub ligt onder de voorste pistes van Iso-Syöte, een paar tientallen meters van KIDE Hotel, en deelt het pand met de supermarkt Tunturi Market; de eigen site van het bedrijf noemt het \"samoissa tiloissa toimiva ravintola Tunturi Pub\". De keuken maakt pizza's, burgers, salades en kleinere hapjes plus een aparte kinderkaart, ter plekke te eten of vooraf telefonisch te bestellen en af te halen. De restaurantpagina van het skigebied noemt koude tapdranken en veganistische opties, en de eigen pagina van de pub zegt dat de avond met een vergunning ook in nattere sferen kan worden doorgebracht. In de hoek ligt een stapel bordspellen.",
-        "highlights": [
-          "Deelt het pand met supermarkt Tunturi Market",
-          "Koude tapdranken (isosyote.fi)",
-          "Bordspellen in de hoek"
-        ]
+        "description": "Pub onder aan de voorste pistes van Iso-Syöte, in hetzelfde gebouw als een supermarkt. Er zijn pizza’s, burgers en kindergerechten. U kunt er ook bordspellen doen."
       },
       "Bistoria Iso-Syöte": {
         "type": "Restaurantbar",
-        "description": "Bistoria is het restaurant bij KIDE Hotel aan de voet van de fjäll Iso-Syöte, met ontbijt en diner naast wat de eigen site een ontspannen bar voor de avond noemt; lunch is op reservering vooraf voor groepen. De keuken combineert lokale ingrediënten met internationale, Italiaans getinte gerechten en noemt vlees-, vegetarische en glutenvrije opties. De wijnkaart loopt per glas en per fles, vanaf 8,80 euro. De restaurantpagina van het skigebied noemt daarnaast een buitenterras en een loungehoek.",
-        "highlights": [
-          "Bar bij KIDE Hotel",
-          "Wijn per glas vanaf 8,80 euro",
-          "Buitenterras en lounge (isosyote.fi)"
-        ]
+        "description": "Restaurant en bar in KIDE Hotel aan de voet van Iso-Syöte. U krijgt er ontbijt en diner, met Italiaanse smaken op de kaart. Groepen kunnen een lunch bestellen."
       },
       "Pärjä Ski Bistro": {
         "type": "Après-skibistro",
-        "description": "Pärjä Ski Bistro staat direct naast de liften op de achterste pistes van Iso-Syöte. De eigen site presenteert de zaak als \"Iso-Syötteen after ski taivas\", de après-skihemel van Iso-Syöte, en belooft eten, drinken en vermaak. De kaart is ingedeeld in burgers, pizza, internationale gerechten, een kinderkaart en desserts, met ribs en wings en veganistische opties volgens de restaurantpagina van het skigebied. Het terras vangt de voorjaarsavondzon.",
-        "highlights": [
-          "Direct naast de liften op de achterste pistes",
-          "Gepresenteerd als de après-skiplek van Iso-Syöte",
-          "Terras in de voorjaarsavondzon"
-        ]
+        "description": "Bistro naast de liften op de achterste pistes van Iso-Syöte. Er zijn burgers, pizza’s en kindergerechten. In de lente schijnt de avondzon op het terras."
       },
       "Ravintola Hilltop": {
         "type": "Restaurantbar op de top",
-        "description": "Een panoramisch restaurant met 200 plaatsen op de bovenste verdieping van het Hilltop Hotel op de top van de fjäll Iso-Syöte. De keuken combineert wat zij zuivere noordelijke smaken noemt met lokale ingrediënten: gesprokkelde paddenstoelen, bessen en rendier uit de buurt. Dezelfde ruimte draait tussen 10:30 en 18:00 als Cafe Hilltop, en het fotobijschrift in de bestemmingsgids toont een bar- en lobbygedeelte bij de ingang van het restaurant.",
-        "highlights": [
-          "200 plaatsen op de top van de fjäll",
-          "Noordelijke ingrediënten: gesprokkelde paddenstoelen, bessen, rendier",
-          "Cafe Hilltop 10:30-18 in dezelfde ruimte"
-        ]
+        "description": "Restaurant op de bovenste verdieping van het hotel op de top van Iso-Syöte. Op de kaart staan paddenstoelen, bessen en rendier. Overdag is dezelfde zaal een café."
       },
       "Restaurant Kotva": {
-        "type": "Fine dining wijnrestaurant",
-        "description": "Een klein restaurant met Noordse gastronomie op de top van de fjäll Pikku-Syöte, onderdeel van Ski Resort & Hotel Pikku-Syöte. De gerechten zijn opgebouwd rond ingrediënten uit de regio. De drankenkaart is wat het restaurant een doordachte verzameling verrassende wijnen van kleine producenten en Finse dranken noemt. Alleen diner, op vrijdag en zaterdag, en alleen in het seizoen dat de zaak zelf bekendmaakt.",
-        "highlights": [
-          "Wijnen van kleine producenten en Finse dranken",
-          "Drie gangen 59 euro, vijf gangen 79 euro",
-          "Op de top van de fjäll Pikku-Syöte"
-        ]
+        "type": "Restaurant en wijn",
+        "description": "Klein restaurant op de top van Pikku-Syöte. U krijgt er diners van meerdere gangen, en er is wijn. Het is maar een deel van het jaar open, dus reserveer vooraf."
       },
       "Hanki Baari Pyhä": {
         "type": "Pistebar (winterseizoen)",
-        "description": "Een bar onderaan de Noordpistes van Pyhä. De eigen site belooft eenvoudig eten, drankjes, lokale bieren, goede wijnen en koffie. In het winterseizoen staan er bijna elk weekend artiesten en dj's op de agenda, van folk en Finse rap tot alternatieve muziek. Na 21 uur geldt 18+, behalve voor minderjarigen in gezelschap van een ouder; evenementenavonden zijn altijd 18+. Vanaf december 2026 weer open.",
-        "highlights": [
-          "Aan de voet van de Noordpistes",
-          "Lokale bieren en live-artiesten bijna elk weekend in het winterseizoen",
-          "18+ na 21 uur"
-        ]
+        "description": "Bar onder aan de noordelijke pistes van Pyhä, open in de winter. U krijgt er bier, wijn, koffie en eten. In het weekend is er vaak een concert. Na 21:00 uur is de leeftijdsgrens 18 jaar, tenzij er een ouder bij is."
       },
       "Mesta": {
         "type": "Pistebar",
-        "description": "Een bar met terras midden tussen de pistes naast Hotel Kultakero, met uitzicht over het Laplandse landschap van zonsopgang tot noorderlicht. De eigen toeristensite van Pyhä plaatst de zaak onder Bar/After ski en Pisterestaurant en noemt smaken, muziek en uitzicht. Een festivalpagina op dezelfde site situeert het achteraan het parkeerterrein van Hotel Pyhätunturi, naast het gebouw Kultakero 2, en noemt het een plek om te ontspannen met drankjes en pubgerechten.",
-        "highlights": [
-          "Terras met uitzicht op de fjälls",
-          "Muziek",
-          "Pubgerechten"
-        ]
+        "description": "Bar en terras midden op de pistes van Pyhä, naast Hotel Kultakero. Er zijn drankjes en pubgerechten."
       },
       "Pyhä Dreams Wine Bar": {
         "type": "Wijnbar",
-        "description": "Wijnbar in de uitzichthut Pyhä Dreams op de top van Pyhätunturi, waar u met de panoramalift naartoe gaat. Het zomerseizoen loopt van 19.6.2026 tot 20 september en het winterseizoen van eind november tot ongeveer begin mei. De zaak organiseert ook een begeleide wijnproeverij voor groepen van maximaal acht personen: vijf witte, rode en mousserende wijnen met hartige en zoete hapjes, duur ongeveer twee uur. De ruimte is beperkt, dus vooraf reserveren is verstandig.",
-        "highlights": [
-          "Op de top van de fjäll, aan de panoramalift",
-          "Begeleide wijnproeverij met 5 wijnen, max. 8 personen",
-          "Liftkaartje niet inbegrepen bij de proeverij"
-        ]
+        "description": "Wijnbar op de top van Pyhätunturi. U gaat omhoog met de panoramalift. U kunt een wijnproeverij boeken, die ongeveer twee uur duurt. Er is weinig plek, dus boek op tijd."
       },
       "CAMP Kitchen & Bar PYHÄ": {
         "type": "Hotelrestaurant met bar",
-        "description": "Een restaurant en bar naast Hotel Pyhätunturi, met gerechten die de zaak omschrijft als lopend van Turku tot Thailand en van Nuorgam tot New York. Panoramaramen kijken uit op het landschap van de fjälls, en de toeristensite van Pyhä vermeldt dat u aan het eind van de dag kunt binnenlopen voor een drankje of kunt blijven voor een volledig diner. Honden zijn welkom, en tafelreserveringen en cadeaubonnen zijn mogelijk.",
-        "highlights": [
-          "Naast Hotel Pyhätunturi",
-          "Panoramisch uitzicht op de fjälls",
-          "Honden welkom"
-        ]
+        "description": "Restaurant en bar naast Hotel Pyhätunturi. Door de ramen kijkt u uit op de fjälls. U kunt komen eten of alleen iets drinken, en uw hond mag mee."
       },
       "Restaurant Huttuhippu": {
         "type": "Pistepub",
-        "description": "Een restaurant naast de familiepiste van Pyhä dat overdag als pisterestaurant werkt en 's avonds als à-la-carterestaurant, met rendier van boerderijen uit de buurt en bessen en paddenstoelen uit de bossen in de omgeving. De aangrenzende Huttu-Pub staat bekend om producten van ambachtelijke brouwerijen en een breed aanbod bieren, whisky's en rums; de toeristensite van Pyhä noemt het de lokale pub met de grootste bierkeuze van het skigebied. Op donderdag is er bingo, en de pub heeft bordspellen en uitzicht over de pistes.",
-        "highlights": [
-          "Grootste bierkeuze van het skigebied",
-          "Naast de familiepiste",
-          "Bingo op donderdag"
-        ]
+        "description": "Restaurant en pub naast de familiepiste van Pyhä. Overdag luncht u tussen het skiën door, ’s avonds eet u rendier en andere gerechten. De pub heeft veel bieren, en op donderdag wordt er bingo gespeeld."
       },
       "Sport Bar Pyhä": {
         "type": "Sportbar",
-        "description": "Een bar in het winkelcentrum van Pyhä die de uitbater omschrijft als een huiskamerachtige plek in het hart van het centrum van het skigebied, het hele jaar open van de middag tot laat. Er staan een pooltafel, een flipperkast, een dartbord, airhockey en bordspellen, en er is karaoke van evergreens tot nieuwere nummers. De keuken serveert pubgerechten van burgers tot wings, ook om mee te nemen, en het zenderpakket van Viaplay verzorgt de sportuitzendingen.",
-        "highlights": [
-          "Karaoke en biljart",
-          "Viaplay-sportzenders",
-          "Het hele jaar open"
-        ]
+        "description": "Bar in het winkelcentrum van Pyhä, het hele jaar open. U kunt er poolen, darten, flipperen en karaoke zingen. Er zijn burgers en kippenvleugels."
       },
       "Papana Pupi": {
         "type": "Après-skipub",
-        "description": "De huispub van Sallatunturin Tuvat in Sallatunturi, in hetzelfde gebouw als de receptie en Restaurant Kiela. De eigen pagina zegt dat de drankenkaart loopt van eigen signature cocktails en mocktails tot bieren en wijnen, veel ervan gemaakt met producten van lokale producenten, naast koffies op espressobasis. In de winterweken zijn er karaoke, een muziekquiz en bingo, en in het weekend spelen wisselende live-artiesten. Aan de muren hangen wedstrijdshirts en sticks van Finse ijshockeyspelers, en het grote terras is huisdiervriendelijk.",
-        "highlights": [
-          "Signature cocktails",
-          "Livemuziek en karaoke",
-          "IJshockeymemorabilia"
-        ]
+        "description": "Pub bij Sallatunturin Tuvat. In de winter kunt u er karaoke zingen, bingo spelen en meedoen aan quizzen, en in het weekend is er livemuziek. Aan de muren hangen shirts van ijshockeyers."
       },
       "Keloravintola": {
         "type": "Pisterestaurant met bar",
-        "description": "Een blokhutrestaurant aan de voet van de voorste pistes van Salla Ski Resort. De eigen site zegt dat het restaurant een volledige drankvergunning heeft en gegrilde gerechten, pizza en à-la-carteschotels serveert die vanaf de basis worden bereid met Laplandse grondstoffen. Salla Ski Resort beschrijft hier een zonnig terras en après-skibijeenkomsten, en Visit Salla en de Salla-producthandleiding uit 2025 noemen daarnaast avonden met livemuziek.",
-        "highlights": [
-          "Volledige drankvergunning",
-          "Après-ski en livemuziek",
-          "Aan de voorste pistes"
-        ]
+        "description": "Blokhutrestaurant onder aan de voorste pistes van Salla. Er zijn grillgerechten en pizza’s. De zon schijnt op het terras, en soms is er livemuziek."
       },
       "Ravintola Sallan Maja": {
         "type": "Karaokepub",
-        "description": "Een restaurant en pub in Salla met een lunch- en à-la-cartekeuken naast de eigen pub, Majan Pubi. De pubpagina zegt dat u er karaoke kunt zingen, bordspellen kunt spelen en tot in de vroege uurtjes in gezelschap kunt drinken, en noemt een leeftijdsgrens van 18+ vanaf 22:00, met legitimatie op verzoek. De keuken werkt met ingrediënten uit de regio Lapland en het gebak en de pizzabodems komen van kleine lokale bakkerijen, waaronder Kursulainen.",
-        "highlights": [
-          "Karaoke en bordspellen in Majan Pubi",
-          "18+ vanaf 22:00, legitimatie op verzoek",
-          "Lunchbuffet ma-do 13,50 euro, inclusief saladebuffet en koffie"
-        ]
+        "description": "Restaurant en pub in het dorp Salla. Overdag is er lunch. In het weekend wordt er in de pub karaoke gezongen en worden er bordspellen gespeeld. Na 22:00 uur is de leeftijdsgrens 18 jaar."
       },
       "Evakko Pub": {
         "type": "Karaokepub in het dorp",
-        "description": "Een pub bij Kairalan Kievari in het dorp Vallovaara, gevestigd in een oud schoolgebouw. Visit Salla zegt dat de pub in het weekend zo nodig tot in de vroege uurtjes open is en een gevarieerd livemuziekaanbod heeft. De eigen pagina van de zaak beschrijft een spelkamer met darts en biljart en noemt alcoholische dranken, koffie, frisdrank en warme chocolademelk. De accommodatiesite van Kairalan Kievari noemt het een populaire karaokepub en de plaatselijke uitgaansplek voor de avond.",
-        "highlights": [
-          "Karaoke en livemuziek",
-          "Darts en biljart",
-          "Oud schoolgebouw"
-        ]
+        "description": "Pub in een oude school in het dorp Vallovaara. U kunt er karaoke zingen, darten en poolen, en soms is er livemuziek. Bel voordat u gaat en vraag of de pub open is."
       },
       "Nightclub Karhu": {
         "type": "Nachtclub",
-        "description": "Karhu is de nachtclub van Lapland Hotels Luostotunturi en, in de bewoordingen van het hotel zelf, de enige nachtclub van het dorp. 's Avonds klinkt er karaoke en op artiestenavonden gaat het feest door tot in de kleine uurtjes; in het voorjaar wordt er tot 04.00 gedanst op orkesten en gastartiesten. De agenda voor het najaar van 2026 noemt karaoke op de meeste avonden, twee Ruska-pubquizavonden en livebands, waaronder PIENIsuuriBÄNDI en Toni Jaatinen Band.",
-        "highlights": [
-          "Volgens de eigen site van het hotel de enige nachtclub in het dorp Luosto",
-          "Karaoke gratis, 18+",
-          "Livebands 10 euro op artiestenavonden"
-        ]
+        "description": "De nachtclub van Luosto, in Lapland Hotels Luostotunturi. Karaoke is gratis. Op avonden met een band hebt u een kaartje nodig, en in de lente wordt er op orkestmuziek gedanst. De leeftijdsgrens is 18 jaar."
       },
       "Rumpu Bar (Rumpubaari)": {
         "type": "Hotelbar",
-        "description": "Rumpu Bar ligt naast het à-la-carterestaurant Bistro in Lapland Hotels Luostotunturi. Het hotel beschrijft het als een plek voor een kop warme drank of een verfrissend drankje. Honden zijn welkom in de bar.",
-        "highlights": [
-          "Naast het à-la-carterestaurant Bistro van het hotel",
-          "Honden welkom",
-          "Langer open dan de keuken van Bistro"
-        ]
+        "description": "Hotelbar in Lapland Hotels Luostotunturi, naast restaurant Bistro. U kunt er met uw hond terecht voor koffie of een drankje."
       },
       "Restaurant Punakettu": {
         "type": "Restaurant en pub",
-        "description": "Punakettu is een familierestaurant in het winkelcentrum van Luosto dat de eigen Engelstalige site omschrijft als \"a restaurant and a pub\". Op de gepubliceerde drankenkaart staan tapbier, longdrinks en cider, een rubriek met lokaal ambachtelijk bier, wijnen per glas en per fles, een volledige cocktail- en mocktailkaart met eigen creaties, en whisky's van Teerenpeli. Aan de eetkant zijn er burgers, pizza's en Laplandse gerechten, en het restaurant heeft een Green Key-certificaat.",
-        "highlights": [
-          "Eigen site noemt het \"a restaurant and a pub\"",
-          "Rubriek lokaal ambachtelijk bier op de drankenkaart",
-          "Whisky's van Teerenpeli"
-        ]
+        "description": "Restaurant en pub in het winkelcentrum van Luosto. Er zijn burgers, pizza’s, gerechten uit Lapland en lokaal bier."
       },
       "Restaurant Vaisko": {
         "type": "Restaurant en cocktailbar",
-        "description": "Vaisko is een Eat Lappi-restaurant in Luosto dat is opgebouwd rond lokale ingrediënten en producten uit het bos. De eigen pagina geeft de drankjes evenveel ruimte: een wijnkast met foodpairings en glazen om samen te delen, een kleine selectie binnenlandse en buitenlandse bieren, en een cocktailkaart met klassiekers plus eigen creaties van het huis. De site stelt dat u bij Vaisko ook alleen voor een drankje welkom bent, en de vide boven biedt plaats aan ongeveer dertig gasten voor groepen.",
-        "highlights": [
-          "Eigen site nodigt gasten uit voor alleen een drankje",
-          "Wijnkast met pairing per gerecht",
-          "Eigen cocktails naast klassiekers"
-        ]
+        "description": "Restaurant in Luosto. In de gerechten zitten paddenstoelen, bessen en andere ingrediënten uit de omgeving. U kunt ook alleen voor een glas wijn of een cocktail komen."
       },
       "Aarnikota": {
         "type": "Hutcafé en bar",
-        "description": "Aarnikota noemt zichzelf een \"Hut Café and Bar\", een kleine traditionele Laplandse hut in Aarniluosto, ongeveer 1,5 km van het centrum van Luosto, te bereiken te voet, op ski's, op sneeuwschoenen of met de auto. Overdag worden er crêpes en ketelkoffie geserveerd, en de eigen pagina zegt dat er dranken voor volwassenen en voor kinderen zijn. Het hart van de hut is een open vuurplaats met plaats voor twintig personen; 's avonds gaat de hut op aanvraag open voor groepen tot twintig personen.",
-        "highlights": [
-          "Noemt zichzelf hutcafé en bar; schenkt dranken voor volwassenen",
-          "Open vuurplaats voor twintig personen",
-          "Vanuit het dorp te voet, op ski's of op sneeuwschoenen bereikbaar"
-        ]
+        "description": "Een kota, een kleine houten hut met een vuur in het midden, in het bos op ongeveer 1,5 kilometer van het centrum van Luosto. Rond het vuur passen twintig mensen. Er zijn pannenkoeken, op het vuur gezette koffie en andere dranken. Controleer de openingstijden voordat u gaat."
       },
       "Restaurant Aurora": {
         "type": "Restaurant en lobbybar",
-        "description": "Restaurant Aurora is het restaurant van Santa's Hotel Aurora, op loopafstand van het dorpscentrum van Luosto. Er is een open keuken met een lavasteengrill, een open haard en ramen die op het bos uitkijken, en de kaart is opgebouwd rond traditionele smaken, internationale invloeden en een geselecteerde wijnkaart. Het hotel noemt een lobbybar bij zijn horecavoorzieningen, en de restaurantpagina beschrijft de zacht verlichte sfeer van de lobbybar als decor voor een ontspannen gesprek.",
-        "highlights": [
-          "Lobbybar genoemd op de eigen dienstenlijst van het hotel",
-          "Lavasteengrill in een open keuken",
-          "Geselecteerde wijnkaart"
-        ]
+        "description": "Restaurant en lobbybar in Santa's Hotel Aurora in Luosto. Door de ramen kijkt u het bos in, en in de zaal is een open haard."
       },
       "Keloravintola (Log Restaurant Kelo)": {
         "type": "Dans- en feestrestaurant",
-        "description": "Keloravintola is een sfeervol blokhutrestaurant op ongeveer 300 meter van Lapland Hotels Luostotunturi, met plaats voor 220 gasten. Het hotel meldt dat de zaak buiten de thema-avonden alleen op reservering open is en als feestlocatie bruiloften en verjaardagen verzorgt. De publieke avonden zijn dansavonden met kaartverkoop en live dansorkesten: de agenda voor het najaar van 2026 noemt Toni Jaatinen Band, Alina Liikola & Afrodite, Marko Maunuksela & Fantasia, Tomi Markkola & Kipinä en Tanssiorkesteri Ässät. Het hotel noemt hier ook karaoke, livemuziek en bingo.",
-        "highlights": [
-          "Blokhutrestaurant met 220 plaatsen",
-          "Dansavonden met kaartverkoop en live orkesten, 15-20 euro",
-          "Karaoke, livemuziek en bingo"
-        ]
+        "description": "Blokhutrestaurant op ongeveer 300 meter van Lapland Hotels Luostotunturi. Het is open op reservering. Voor de dansavonden kan iedereen een kaartje kopen."
       },
       "Local Pub Panimo Saariselkä": {
         "type": "Pub",
-        "description": "Een pub in het centrum van Saariselkä die zichzelf \"uw huiskamer in Saariselkä\" noemt en een lokale en internationale drankenselectie schenkt. Naast de bar draait de keuken elke dag. De pub heeft ook aparte heren- en damessauna's die gasten tijdens de openbare uren kunnen gebruiken of privé kunnen boeken.",
-        "highlights": [
-          "Karaoke en livemuziek",
-          "Bingo en pubquiz",
-          "Openbare sauna"
-        ]
+        "description": "Pub in het centrum van Saariselkä. Op het programma staan karaoke, bingo, quizzen en livemuziek. De keuken is open van 14:00 tot 20:30 uur. De pub heeft ook twee sauna’s, die open zijn van 16:00 tot 20:00 uur. De sauna kost € 10."
       },
       "Kaunis Jorma Saariselkä": {
         "type": "Pub",
-        "description": "Een kleine pub in het centrum van Saariselkä, in een pand dat eind 2023 is opgeleverd, het hele jaar open. Er zijn een open haard, een terras, karaoke en een drankenselectie naast pubgerechten. Elke donderdag om 19:00 is er gratis bingo.",
-        "highlights": [
-          "Karaoke",
-          "Gratis bingo op donderdag",
-          "Terras"
-        ]
+        "description": "Kleine pub in het centrum van Saariselkä, het hele jaar open. De pub heeft een open haard, een terras en karaoke. Op donderdag om 19:00 uur wordt er gratis bingo gespeeld."
       },
       "Kieppi Kitchen & Bar": {
         "type": "Restaurant en bar",
-        "description": "Het restaurant van Wilderness Hotel Kieppi in het centrum van Saariselkä, met Laplandse keuken en moderne accenten. De à-la-cartekaart omvat steaks, lokale vis, burgers en panpizza's. Een barhoek schenkt drankjes en gaat enkele uren voor de keuken open.",
-        "highlights": [
-          "Bar open vanaf 09 uur",
-          "Panpizza's en lokale vis",
-          "Centrum van Saariselkä"
-        ]
+        "description": "Hotelrestaurant met bar in het centrum van Saariselkä. Op de kaart staan steaks, lokale vis, burgers en pizza’s. De bar gaat eerder open dan de keuken."
       },
       "Lobby Bar Takka": {
         "type": "Lobbybar",
-        "description": "De lobbybar met open haard in Lapland Hotels Riekonlinna, naast Restaurant Linnansali. Er worden drankjes en warme dranken geschonken, en honden zijn welkom. In het najaar en het vroege voorjaar spelen er troubadours in de bar, met gratis toegang.",
-        "highlights": [
-          "Bar met open haard",
-          "Live troubadours",
-          "Honden welkom"
-        ]
+        "description": "Lobbybar in Lapland Hotels Riekonlinna. U kunt bij de open haard zitten, en uw hond mag mee. In de herfst en de lente is er livemuziek."
       },
       "Restaurant Pirtti": {
         "type": "Pub",
-        "description": "De pub in het restaurantgebouw van Santa's Hotel Tunturi. Het hotel omschrijft het als een ontspannen, gezellige huiskamer waar u na een dag buiten binnendrijft, met de warme sfeer van een traditionele Laplandse pub, houten interieur, een open haard en een après-skigevoel. De eigen pagina begint met goede drankjes en eenvoudig comfortfood. Lapland North vermeldt dat de pub alleen in het hoogseizoen open is, en noch het hotel noch Lapland North publiceert dagelijkse openingstijden, dus bel voordat u gaat.",
-        "highlights": [
-          "Open haard en houten interieur",
-          "Après-skisfeer",
-          "Drankjes en eenvoudig comfortfood"
-        ]
+        "description": "Pub in Santa's Hotel Tunturi in Saariselkä. U vindt er een open haard, drankjes en eten. De pub is alleen in het hoogseizoen open, dus bel voordat u gaat."
       },
       "Restaurant Siula": {
         "type": "Dansrestaurant",
-        "description": "Het dansrestaurant in het restaurantgebouw van Santa's Hotel Tunturi, door het hotel beschreven als een legendarisch dansrestaurant waar muziek, gelach en dans de avonden vullen. In het winterseizoen wordt in dezelfde ruimte 's ochtends het ontbijt geserveerd.",
-        "highlights": [
-          "Dansvloer",
-          "Avonden met livemuziek",
-          "Grote evenementenzaal"
-        ]
+        "description": "Dansrestaurant in Santa's Hotel Tunturi. ’s Avonds is er muziek en wordt er gedanst. Vraag het hotel naar het programma."
       },
       "Mettäbaari": {
         "type": "Bosbar",
-        "description": "Een bar in het bos naast de trimbaan en langlaufloipe van Saariselkä, twee kilometer richting Laanila, in een groep oude blokhutten waarvan de eigenaren zeggen dat ze een kleurrijke geschiedenis hebben. Na een paar stille jaren heropenden nieuwe eigenaren de zaak als Mettäbaari. De bar heeft een volledige drankvergunning (A-oikeudet) en de eigen slogan is dat u zo van de loipe naar binnen stapt. De eenvoudige kaart bestaat uit pannenkoeken, bekende frisse en warme dranken en lokale lekkernijen zoals gerookte marene uit het Inarimeer. Twee keer per jaar, in het voorjaar en het najaar, wordt de oude paardenstal omgebouwd tot danszaal voor de Monotanssit-skischoenendansen met livemuziek, en tussen de sets door kunnen zangers karaoke doen.",
-        "highlights": [
-          "Volledige drankvergunning (A-oikeudet)",
-          "Zo van de loipe naar binnen, 2 km richting Laanila",
-          "Pannenkoeken en gerookte marene uit het Inarimeer"
-        ]
+        "description": "Bar in het bos langs de loipe, twee kilometer van Saariselkä in de richting van Laanila. Er zijn pannenkoeken, warme dranken en gerookte marene. U kunt er zo op ski’s naartoe."
       },
       "Restaurant Kaunis": {
         "type": "Restaurant en loungebar",
-        "description": "Het restaurant van Star Arctic Hotel op de fjäll Kaunispää, met arctische keuken opgebouwd rond rendier, vis uit het Inarimeer en arctische bessen. De Lounge Bar met open haard schenkt wijnen en eigen cocktails gemaakt met bessen uit de omgeving, die volgens het hotel alleen in deze bar te krijgen zijn.",
-        "highlights": [
-          "Laplandse bessencocktails",
-          "Loungebar met open haard",
-          "Hotel aan de fjäll"
-        ]
+        "description": "Restaurant en bar van Star Arctic Hotel op Kaunispää. Op de kaart staan rendier en vis, en in de cocktails zitten bessen uit de streek."
       },
       "Northern Lights Lounge": {
         "type": "Noorderlicht-loungebar",
-        "description": "Op woensdag- en zaterdagavond draait het toprestaurant op Kaunispää tijdens het donkere seizoen als de Northern Lights Lounge. De bar schenkt cocktails, wijnen, bieren en frisdrank en serveert kleine hapjes, en gasten speuren naar het noorderlicht vanaf de uitkijkplekken buiten op de top of vanuit de warme lounge binnen. Een kaartje omvat de toegang, één warme drank met snacks en een gastheer voor de avond; overige dranken en eten koopt u ter plaatse. Retourtransfers vanuit Saariselkä kunnen in het kaartje worden opgenomen.",
-        "highlights": [
-          "Noorderlicht kijken vanaf de top van Kaunispää",
-          "Cocktails, wijnen en bieren op 438 m",
-          "Kaartje met warme drank, snacks en gastheer"
-        ]
+        "description": "Het restaurant op de top van Kaunispää is in de winter ook op woensdag- en zaterdagavond open voor mensen die het noorderlicht willen zien. Bij het kaartje horen een warm drankje en een hapje. U kunt er vervoer vanuit Saariselkä bij kopen. Het noorderlicht kan niemand beloven."
       },
       "Igloo Bar": {
         "type": "Cocktailbar",
-        "description": "Een bar in het Aurora Restaurant in het West Village van Kakslauttanen Arctic Resort. Er worden cocktails geschonken in een ruimte die traditionele blokhutarchitectuur combineert met glazen iglo's en die uitkijkt over het omliggende landschap.",
-        "highlights": [
-          "Omgeving met glazen iglo's",
-          "Cocktailkaart",
-          "In het Aurora Restaurant"
-        ]
+        "description": "Cocktailbar met een glazen dak in het westelijke dorp van Kakslauttanen. Bel voordat u gaat als u er niet overnacht."
       },
       "Piano Bar at East Village Restaurant": {
         "type": "Pianobar",
-        "description": "Een bar in het East Village Restaurant van Kakslauttanen Arctic Resort, waarover het resort zegt dat er live pianomuziek klinkt. Het East Village Restaurant zelf is een kelo-blokhutrestaurant en het belangrijkste eetadres aan die kant van het resort.",
-        "highlights": [
-          "Live pianomuziek",
-          "Kelo-blokhut",
-          "Zaak van het resort"
-        ]
+        "description": "Bar in het restaurant van het oostelijke dorp van Kakslauttanen. Volgens het hotel wordt er piano gespeeld."
       },
       "Bistro & Café Kuukkeli": {
         "type": "Cafébar",
-        "description": "Een caférestaurant in het Kuukkeli Shopping Center in het centrum van Saariselkä. De eigen pagina van de zaak beschrijft een bar met open haard waar gasten iets kunnen drinken. Het eetaanbod bestaat uit ontbijt, een lunchbuffet op weekdagen en pizza's, burgers, gestoofd rendier en soep.",
-        "highlights": [
-          "Bar met open haard",
-          "Lunchbuffet ma-za",
-          "In Kuukkeli Shopping Center"
-        ]
+        "description": "Café, restaurant en bar in winkelcentrum Kuukkeli in Saariselkä. U krijgt er ontbijt, lunch, pizza en gebakken rendierreepjes (poronkäristys)."
       },
       "Joiku Pub": {
         "type": "Pub",
-        "description": "Joiku Pub is de dorpspub van Äkäslompolo, gerund door hetzelfde bedrijf als pizzeria Eväskori ernaast (beide onder bedrijfsnummer 3090445-7). De eigen site noemt het de legendarische avondzaak van Ylläs: een ontspannen ruimte met goede muziek, karaoke en een dansvloer die tot laat in de nacht volloopt. Het grootste zonneterras van het dorp hoort bij de pub en is open van het vroege voorjaar tot laat in het najaar, en buiten het seizoen staat er een biljarttafel in de pub. Tafelreserveringen alleen voor groepen boven de 10 personen.",
-        "highlights": [
-          "Karaoke en dansvloer",
-          "Grootste zonneterras van het dorp",
-          "Biljarttafel buiten het seizoen"
-        ]
+        "description": "Pub in Äkäslompolo naast pizzeria Eväskori. Er wordt karaoke gezongen en gedanst, en van de lente tot de herfst is er een groot zonneterras. Een tafel reserveren kan voor groepen van meer dan tien personen."
       },
       "Los Lompolos": {
         "type": "Cocktailbar",
-        "description": "Een kleine bar in het centrum van Äkäslompolo. De eigen omschrijving van één regel, die zowel de toeristendienst van Ylläs als Visit Finland woordelijk overneemt, luidt: tiny bar fulfilled with crossover music, cocktails and food, come as you are.",
-        "highlights": [
-          "Cocktails en crossovermuziek",
-          "In het dorpscentrum",
-          "Eten 10–25 €"
-        ]
+        "description": "Kleine bar in het centrum van Äkäslompolo. Er zijn cocktails en eten, en u hoort er allerlei soorten muziek."
       },
       "Miilu Bar & Grill": {
         "type": "Bar en grill",
-        "description": "Miilu Bar & Grill staat aan de oever van het meer Ylläsjärvi en maakt deel uit van Miilu Resort. De open vuurgrill, gestookt op eigen houtskoolgloed, is het hart van de keuken, en in de vermelding van de zaak staat dat seizoensingrediënten worden gecombineerd met een drankenselectie. Grote ramen kijken uit op het meer. De zaak is bereikbaar met de auto, te voet, op ski's, op de fiets of met de sneeuwscooter.",
-        "highlights": [
-          "Open vuurgrill",
-          "Meerzicht en noorderlicht door grote ramen",
-          "Ook per ski of sneeuwscooter te bereiken"
-        ]
+        "description": "Bar en grill aan het meer Ylläsjärvi. Het eten wordt op open vuur bereid. Door de grote ramen kijkt u uit op het meer."
       },
       "Taiga Ylläs": {
         "type": "Pistepub",
-        "description": "Taiga Ylläs omschrijft zichzelf op de eigen site als restaurant, pub en pisterestaurant aan de voet van de piste Ylläs Ski South in Ylläsjärvi, met Laplands eten, lokale dranken, livemuziek en een ontspannen après-skisfeer. De eigen vermelding van het skigebied voegt toe dat Taiga Pub is opgebouwd rond een wisselend bieraanbod en gerechten van de houtskoolgrill, met livemuziek op artiestenavonden en stand-upoptredens in het voorjaarsseizoen. De zaak is het hele jaar open.",
-        "highlights": [
-          "Aan de voet van de piste, après-ski",
-          "Wisselend bieraanbod",
-          "Livemuziek op artiestenavonden"
-        ]
+        "description": "Restaurant, pub en nachtclub onder aan de piste in Ylläsjärvi. Er zijn gerechten uit Lapland en wisselende bieren. Op avonden met een optreden is er livemuziek. Het hele jaar open."
       },
       "Y1 Ski Pub": {
         "type": "Pistepub",
-        "description": "Y1 Ski Pub maakt deel uit van de Y1-restaurantwereld bij Ylläs Ski Resort aan de kant van Äkäslompolo, vlak bij het dalstation van de stoeltjeslift Aurinko-Express in Aurinkokuru. Lapland Hotels noemt het het restaurant dat als eerste opengaat en als laatste sluit, met een traditionele, warme pubachtige ruimte, een open haard om tijdens of na het skiën bij te zitten, artiesten door het hele seizoen heen en een terras. De keuken serveert bistrogerechten zoals burgers, pitabroodjes en ramensoepen naast een brede keuze warme en koude dranken.",
-        "highlights": [
-          "Gaat als eerste open, sluit als laatste",
-          "Open haard en terras",
-          "Artiesten het hele seizoen"
-        ]
+        "description": "Pub onder aan de pistes aan de kant van Äkäslompolo. Er zijn burgers, ramennoedels en warme dranken. De pub heeft een open haard en een terras, en in de winter zijn er optredens."
       },
       "Takka bar": {
         "type": "Lobbybar van het hotel",
-        "description": "De lobbybar van Lapland Hotels Äkäshotelli, in hetzelfde gebouw als en naast Restaurant Pirtukirkko. Het hotel beschrijft het als de plek voor zijn fjällpizza's, een koffie of een verfrissend drankje, en er is een soeplunch van 12 tot 15 uur.",
-        "highlights": [
-          "Fjällpizza's",
-          "Soeplunch 12–15",
-          "Naast Pirtukirkko"
-        ]
+        "description": "De lobbybar van Äkäshotelli in Äkäslompolo. Er zijn pizza’s, koffie en drankjes, en overdag is er een soeplunch."
       },
       "Ravintola Pirtukirkko": {
         "type": "Dansrestaurant",
-        "description": "Het restaurant van Lapland Hotels Äkäshotelli, bekend om zijn kerkachtige buitenkant, met noordelijke smaken en klassieke gerechten van ontbijt tot à-la-cartediner, en een buffet in het hoogseizoen. De eigen pagina zet de avondkant voorop: in het najaar en het vroege voorjaar worden er dansavonden gehouden met een gepubliceerde artiestenagenda, en de toegang zit bij de kamerprijs inbegrepen. Pirtukellari Night Club zit in de kelder van hetzelfde gebouw, en de Pirtun Parvi op de verdieping erboven gaat op artiestenavonden door tot in de vroege uurtjes.",
-        "highlights": [
-          "Dansavonden en artiestenagenda",
-          "Toegang bij de kamerprijs inbegrepen",
-          "Nachtclub in hetzelfde gebouw"
-        ]
+        "description": "Het restaurant van Äkäshotelli, dat er van buiten uitziet als een kerk. In de herfst en de lente wordt er gedanst. Nachtclub Pirtukellari zit op de benedenverdieping van hetzelfde gebouw."
       },
       "Bistro (Lapland Hotels Saaga)": {
         "type": "Bistrobar van het hotel",
-        "description": "Een van de drie restaurants van Lapland Hotels Saaga in Ylläsjärvi, naast buffetrestaurant Biegga en à-la-carterestaurant Tsohka. De eigen pagina van het hotel zegt dat u in de zomer bij het ontspannen en gezellige Bistro kunt genieten van cocktails van de bartender of van een koud drankje op het zonnige terras; het eten is hapjesstijl, zoals zalmsoep. Het hotel ligt naast de zuidelijke pistes van Ylläs, met de gondel er direct naast.",
-        "highlights": [
-          "Cocktails van de bartender",
-          "Zonneterras",
-          "Naast de gondel"
-        ]
+        "description": "Bar en bistro in een hotel in Ylläsjärvi, naast de gondellift. Er zijn cocktails, zalmsoep en andere kleine gerechten. In de zomer is het terras open."
       },
       "Lobby Bar (Lapland Hotels Ylläskaltio)": {
         "type": "Lobbybar van het hotel",
-        "description": "De bar naast de receptie van Lapland Hotels Ylläskaltio in Äkäslompolo. Het hotel zegt dat er verfrissende dranken en warme dranken worden geschonken met een Snacks-kaart en dat honden welkom zijn, en de soeplunch van het hotel wordt hier van 12 tot 15 uur geserveerd. In de herfst- en voorjaarsweken worden er dansavonden gehouden in het restaurant van het hotel, met de toegang inbegrepen bij de kamerprijs.",
-        "highlights": [
-          "Honden welkom",
-          "Soeplunch in de lobbybar",
-          "Dansavonden in najaar en voorjaar"
-        ]
+        "description": "Lobbybar van een hotel in Äkäslompolo. Er zijn drankjes en hapjes, en overdag is er een soeplunch. Uw hond mag mee."
       },
       "Ski pub Ala-Asema": {
         "type": "Skipub",
-        "description": "Ski pub Ala-Asema ligt naast het dalstation van de gondel van Ylläs aan de kant van Ylläsjärvi. De pisterestaurantpagina van het skigebied en de eigen vermelding van de zaak beschrijven een ontspannen skipub met biljart, darts, bordspellen en karaoke, waar drankjes en pubgerechten worden geserveerd. In het seizoen is er een terras in gebruik.",
-        "highlights": [
-          "Naast het dalstation van de gondel",
-          "Biljart, darts en karaoke",
-          "Terras in het winterseizoen"
-        ]
+        "description": "Pub naast het dalstation van de gondellift in Ylläsjärvi. U kunt er poolen, darten, bordspellen doen en karaoke zingen. U kunt er ook pubgerechten eten."
       },
       "Cafe & Bar Routa": {
-        "type": "Cafébar (overdag, sluit 17)",
-        "description": "Cafe & Bar Routa is een café en bar in het hart van Äkäslompolo, in het gebouw van K-Market Jounin kauppa. De pagina van de toeristendienst van Ylläs beschrijft het als een levendig café op de drukste plek van het dorp en noemt een prijsklasse van 3–18 euro. De zaak sluit om 17 uur en is dus eerder een dagadres dan een avondbar.",
-        "highlights": [
-          "Op de drukste plek van het dorp",
-          "Gerechten 3–18 €",
-          "Het hele jaar open"
-        ]
+        "type": "Café en bar",
+        "description": "Café en bar in Äkäslompolo in het gebouw van de supermarkt. Controleer de openingstijden voordat u gaat."
       },
       "Aurinkoravintola Ylläs": {
         "type": "Pistebar",
-        "description": "Aurinkoravintola is een traditioneel pisterestaurant op de Aurinko-piste aan de Ylläsjärvi-kant van Ylläs, in het skiseizoen open volgens de liftentijden. De pagina van de toeristendienst van Ylläs zegt dat er koude en warme dranken en eetporties worden geserveerd en dat het grote terras zonzoekers in de voorjaarswinter bedient. Gasten skiën tot aan de deur.",
-        "highlights": [
-          "Groot terras in de voorjaarszon",
-          "Op ski's tot aan de deur",
-          "Open volgens de liftentijden"
-        ]
+        "description": "Pisterestaurant aan de piste Aurinkorinne aan de kant van Ylläsjärvi. Het is in het skiseizoen open als de liften draaien. Het grote terras ligt in de lentezon."
       },
       "Bistro Hissi": {
         "type": "Bistrobar aan de piste",
-        "description": "Bistro Hissi ligt aan de voet van de pistes aan de kant van Ylläsjärvi, bij de stoeltjeslift Ylläs Express. De eigen site zegt dat er pizza's, burgers, salades en snacks worden geserveerd en dat de zaak open is wanneer de liften draaien; de pisterestaurantpagina van het skigebied voegt toe dat er warme en koude dranken bij de open haard worden geschonken. Hetzelfde bedrijf verhuurt ook sneeuwscooters.",
-        "highlights": [
-          "Aan de voet van de piste",
-          "Open haard en warme dranken",
-          "Sneeuwscooterverhuur uit hetzelfde huis"
-        ]
+        "description": "Bistro onder aan de pistes in Ylläsjärvi. Er zijn pizza’s, burgers en warme dranken bij de open haard. De bistro is open als de liften draaien."
       },
       "Wanha Mestari Keskusta Rovaniemi": {
         "type": "Pub",
-        "description": "Een pub aan de Koskikatu in het centrum van Rovaniemi, onderdeel van de keten Wanha Mestari. De zaak belooft een ruime drankenkeuze en goede muziek op elke dag van de week; open vanaf de middag, op zaterdag al vanaf twaalf uur. Vroeger zat hier een Hemingway's, en op het tapbierbord achter de bar staat nog de oude naam.",
-        "highlights": [
-          "Elke dag open, zaterdag vanaf twaalf uur",
-          "Ruime drankenkeuze",
-          "Koskikatu, centrum"
-        ]
+        "description": "Pub aan de Koskikatu in het centrum van Rovaniemi. De pub is elke dag open, op zaterdag al vanaf het middaguur."
       },
       "Kultahippu Ivalo": {
         "type": "Hotelrestaurant met bar",
-        "description": "Restaurant, bar en nachtclub van Hotel Kultahippu in Ivalo, zo'n 30 km ten noorden van Saariselkä over de weg (ongeveer 25 minuten), dus niet in het dorp zelf. Volgens het hotel staat het restaurant bekend om zijn eten: de à-la-cartekaart loopt van noordelijke specialiteiten tot de paradepaardjes van de chef, en op werkdagen is er van 11 tot 15 uur een lunchbuffet. De vernieuwde nachtclub gaat open op evenementavonden.",
-        "highlights": [
-          "In Ivalo, zo'n 30 km ten noorden van Saariselkä",
-          "À la carte met noordelijke specialiteiten",
-          "Nachtclub op evenementavonden"
-        ]
+        "description": "Hotelrestaurant met bar en nachtclub in Ivalo, ongeveer 30 kilometer ten noorden van Saariselkä. Op werkdagen is er lunch. De nachtclub is open op avonden met een evenement."
       }
     },
     "cityNav": {
@@ -945,26 +486,22 @@
     "venueMap": "Kaart"
   },
   "iceBars": {
-    "title": "IJsbars in Lapland",
-    "description": "De drie ijsbars van Lapland: SnowVillage in Lainio, Arctic SnowHotel bij Rovaniemi en Snowman World in Santa Claus Village. Seizoenen, prijzen en kleding.",
+    "title": "IJsbars in Lapland. Rovaniemi en SnowVillage",
+    "description": "IJsbars in Lapland. SnowVillage in Lainio, Arctic SnowHotel bij Rovaniemi en Snowman World in Santa Claus Village. Seizoenen, prijzen en kleding.",
     "hero": {
-      "title": "IJsbars",
-      "sub": "Elke winter opnieuw gebouwd in sneeuw en ijs, smelten ze in de lente en verdwijnen ze tot de volgende december. Geen themabar: een seizoensgebonden Arctisch fenomeen."
+      "title": "IJsbars in Lapland",
+      "sub": "De bar, de stoelen en de glazen zijn van ijs. De meeste ijsbars zijn open van december tot in de lente."
     },
     "intro": [
-      "Elke herfst trekken teams van ijskunstenaars en bouwvakkers naar de sneeuwdorpen van Fins Lapland. Ze zagen ijsblokken uit bevroren meren, persen tonnen sneeuw in mallen en hakken bars, stoelen, bogen en figuren met de hand. In december is het resultaat klaar: volwaardige bars die werken bij -5°C, waar elk oppervlak, muren, toog, glazen, uit ijs bestaat.",
+      "IJsbars worden aan het begin van de winter gebouwd van sneeuw en ijs. Bij SnowVillage in Lainio komt het ijs uit de rivier vlakbij. De muren, de bar en de glazen zijn van ijs, en binnen is het ongeveer −5 °C.",
       "De sculpturen zijn elke winter anders. In de lente smelt de bar. Wilt u op een ander moment een ijsbar bezoeken, ga dan naar Kemi. Daar is er het hele jaar een binnen."
     ],
-    "iceBarKicker": "IJsbar",
-    "bookKicker": "Boek het bezoek",
-    "bookCta": "Bekijk en boek",
-    "stayKicker": "Verblijf ter plaatse",
-    "stayCta": "Boek een kamer in de buurt",
-    "venueWebsite": "Website van de zaak",
+    "bookCta": "Bekijk data en boek",
+    "stayCta": "Bekijk kamers in de buurt",
+    "venueWebsite": "Website van de ijsbar",
     "band": {
-      "kicker": "Slaap in de sneeuw",
-      "title": "Kom niet alleen op bezoek. Slaap in een sneeuwkamer.",
-      "body": "De sneeuwsuites bij Arctic SnowHotel, Lainio Snow Village en Kakslauttanen worden elke december opnieuw gebouwd. -5 °C binnen, een thermisch geteste slaapzak en ontbijt in het warme restaurant. Eén nacht is genoeg, u herinnert het zich nog jaren.",
+      "title": "U kunt ook in een sneeuwkamer slapen",
+      "body": "Arctic SnowHotel en SnowVillage hebben sneeuwkamers. U slaapt in een warme slaapzak, ook al vriest het in de kamer. Neem een muts en wollen sokken mee. In SnowHotel kunt u vanaf 21:00 uur in uw kamer terecht.",
       "ctaArctic": "Kamers Arctic SnowHotel",
       "ctaLainio": "Lainio Snow Village"
     },
@@ -973,15 +510,15 @@
       "items": [
         {
           "title": "Temperatuur",
-          "body": "Rond -5°C binnen. Alle ijsbars verstrekken thermische capes, pakken of jassen die zijn inbegrepen bij de entreeprijs. Trek er laagjes onder aan."
+          "body": "Binnen is het ongeveer −5 °C. Draag een winterjas, een muts, handschoenen en warme schoenen. Vraag of u ter plekke een cape kunt lenen."
         },
         {
           "title": "Duur",
-          "body": "De meeste bezoekers brengen 20–45 minuten binnen door. Genoeg voor 1–2 drankjes en foto's. Uw vingers vertellen u vanzelf wanneer het tijd is om te vertrekken."
+          "body": "De meeste mensen blijven minder dan een uur. Ga u opwarmen als uw vingers koud worden."
         },
         {
           "title": "Drankjes",
-          "body": "Klassieke cocktails, warme glühwein en arctisch geïnspireerde specials. Geserveerd in bekers of glazen van ijs, ja, u drinkt uit ijs."
+          "body": "U krijgt cocktails en alcoholvrije drankjes in ijsglazen. Houd uw handschoenen aan als u het glas vasthoudt."
         },
         {
           "title": "Seizoen",
@@ -991,253 +528,232 @@
     },
     "venues": {
       "SnowVillage IceBar": {
-        "description": "Elke winter volledig uitgehakt uit sneeuw en ijs door internationale ijskunstenaars. Elk seizoen een nieuw thema en nieuwe sculpturen. Drankjes worden geserveerd in glazen van puur arctisch ijs. Onderdeel van het sneeuwdorp-complex, combineer het met een overnachting in een sneeuwsuite.",
-        "highlight": "Elke winter nieuwe ijssculpturen",
-        "stayHint": "Sneeuwsuites + blokhutten ter plaatse"
+        "description": "Sneeuwdorp in Lainio, tussen Levi en Ylläs. Het wordt elke winter opnieuw gebouwd, en deze winter is Ice Age het thema van de sculpturen. Open van 25 december 2026 tot en met 4 april 2027, van 10:00 tot 22:00 uur. Drie keer per dag rijdt er een bus vanuit Levi en Ylläs. U kunt ook in een sneeuwkamer overnachten."
       },
       "Arctic SnowHotel IceBar": {
-        "description": "Gelegen bij het Arctic SnowHotel aan de oevers van het Lehtojärvi-meer. Elke winter opnieuw opgebouwd met nieuwe artistieke thema's, uitgehakt door Finse en internationale kunstenaars. Thermische pakken worden verstrekt. Door de ligging aan het meer is dit een van de sfeervolste ijsbars ter wereld.",
-        "highlight": "Thermische pakken inbegrepen",
-        "stayHint": "Sneeuwkamers, glazen iglo's, blokhutten"
+        "description": "De bar van het sneeuwhotel aan het meer Lehtojärvi, ongeveer een half uur rijden van Rovaniemi. U hebt een kaartje voor het sneeuwhotel nodig. Dat kost € 35 voor volwassenen en € 17 voor kinderen. De bar is open van 11:00 tot 22:00 uur."
       },
       "Snowman World Ice Bar": {
-        "description": "Binnen het legendarische Snowman World in het Kerstmandorp, een ander soort ijsbarervaring, gezinsvriendelijker en toegankelijker. Warme dranken en koude cocktails geserveerd tussen sneeuwsculpturen. Goede optie als u de ijsbar combineert met een bezoek aan de Kerstman.",
-        "highlight": "Locatie Kerstmandorp",
-        "stayHint": "Santa Holiday Village + Nova Skyland in de buurt"
+        "description": "IJsbar in het Kerstmandorp. De bar is ook geschikt voor kinderen, want met hetzelfde kaartje mag u ook van de glijbanen en op de schaatsbaan. Een kaartje kost € 35, en kinderen onder de 2 jaar mogen gratis naar binnen. Open van 6 december 2026 tot en met 17 maart 2027, als het weer het toelaat."
       }
     },
-    "verifiedNote": "Gegevens gecontroleerd op de sites van de locaties op 10-07-2026. Prijzen en tijden kunnen per seizoen wijzigen."
+    "verifiedNote": "De prijzen en tijden zijn op 25 december 2026 overgenomen van de eigen websites van de ijsbars. Ze kunnen veranderen."
   },
   "apresSki": {
-    "title": "Après-ski in Lapland: Levi, Ylläs, Pyhä, Ruka, Salla, Luosto",
-    "description": "Het feest begint zodra de liften sluiten: Levi, Ylläs, Pyhä, Ruka, Salla, Luosto, Iso-Syöte, Saariselkä.",
+    "title": "Après-ski in Lapland. Levi, Ylläs, Pyhä, Ruka, Salla, Luosto",
+    "description": "Het feest begint zodra de liften sluiten. Levi, Ylläs, Pyhä, Ruka, Salla, Luosto, Iso-Syöte, Saariselkä.",
     "hero": {
-      "title": "Après-ski",
-      "sub": "In Lapland sluiten de pistes om 16:00 en begint het feest om 16:01. Finse après-ski is luider, warmer en eerlijker dan waar dan ook."
+      "title": "Après-ski in Lapland",
+      "sub": "Waar u na een dag skiën kunt eten, bij de open haard kunt zitten en kunt dansen."
     },
     "pillars": [
       {
         "title": "Aan de piste",
-        "body": "De beste après-ski-bars liggen letterlijk aan de voet van de piste. Skiën tot de deur, ski's op het rek, biertje in de hand."
+        "body": "Veel bars liggen onder aan de piste. U kunt uw ski’s in het rek zetten en op skischoenen naar binnen gaan."
       },
       {
         "title": "Livemuziek",
-        "body": "Geen dj's met een laptop, maar echte bands. Finse rock, folk en pop, gespeeld in houten zalen met fatsoenlijke podiumverlichting."
+        "body": "In het skiseizoen spelen er bands en dj’s. In veel zaken is er ook karaoke."
       },
       {
         "title": "Finse mentaliteit",
-        "body": "Geen kapsones. Finse après-ski is voor iedereen: locals, toeristen, gezinnen, groepen. De sfeer is de attractie."
+        "body": "U kunt in uw buitenkleding komen, en niemand let op uw schoenen. Ski eerst en drink pas daarna, en ga lopend of met een taxi naar huis."
       }
     ],
-    "topInResort": "#1 in {{resort}}",
-    "stayKicker": "Verblijf in {{resort}}",
-    "findHotel": "Vind een hotel",
     "stayHints": {
-      "Levi": "Aan de piste bij Hullu Poro, Levi Hotel Spa, K5 Levi.",
-      "Yllas": "Lapland Hotels Äkäshotelli, blokhutten, ski-in/ski-out.",
-      "Saariselka": "Holiday Club Saariselkä, Santa's Hotel, glazen iglo's in de buurt.",
-      "Pyha": "Pyhä Igloos, Hotel Pyhätunturi, blokhutchalets.",
-      "Ruka": "Scandic Rukahovi aan de voet van de piste, Rukan Salonki, ski-inhutten.",
-      "Salla": "Sallatunturin Tuvat, Holiday Club Salla, hutten bij de pistes.",
-      "Luosto": "Lapland Hotels Luostotunturi, blokhutten in Luosto.",
-      "IsoSyote": "Hotel Iso-Syöte op de top, hotel KIDE en hutten aan de voet van de piste."
+      "Levi": "Hotels en huisjes naast de piste.",
+      "Yllas": "Hotels en huisjes in twee dorpen.",
+      "Saariselka": "Hotels in het dorp en glazen iglo’s in de buurt.",
+      "Pyha": "Een hotel, huisjes en glazen iglo’s.",
+      "Ruka": "Hotels en huisjes onder aan de pistes.",
+      "Salla": "Huisjes en hotels vlak bij de pistes.",
+      "Luosto": "Hotels en blokhutten.",
+      "IsoSyote": "Eén hotel op de top en één onder aan de piste."
     },
     "venues": {
       "Hullu Poro Areena": {
-        "type": "Livemuziekarena",
-        "desc": "De onbetwiste koning. Een zaal met plek voor 1.700 mensen aan de voet van de hoofdpiste. Toonaangevende Finse artiesten, dj's en livebands tijdens het skiseizoen, elke avond. De après-ski waar andere Lapland-resorts naar streven."
+        "type": "Nachtclub en concertzaal",
+        "desc": "Er passen 1.700 mensen in, en er zijn tien bars. Open op concertavonden, dus bekijk het programma."
       },
       "Bar Ihku": {
         "type": "Nachtclub",
-        "desc": "Een legende in Levi. Om 21:00 al vol en om 02:00 nog op volle kracht. Karaoke, dansen, Finse locals en internationale skiërs, uiteindelijk komt iedereen hier terecht."
+        "desc": "Karaoke en dansen in het centrum van Levi. Laat op de avond is het er het drukst."
       },
       "Bar Alakerta": {
         "type": "Livemuziekbar",
-        "desc": "Open Stage Jams op zondag. De après-ski voor wie liever naar een gitarist luistert dan naar een dj. Zonnig terras, echte sfeer."
+        "desc": "Livemuziek en een zonnig terras. Op zondag is het podium open voor iedereen."
       },
       "Pub Hölmölä": {
         "type": "Pub",
-        "desc": "\"De grappigste pub van Levi.\" Bordspellen, biljart, brouwerijbieren en pubkost. De rustige optie na een grote dag op de piste."
+        "desc": "Bordspellen, pool en eten. De spellen zijn gratis."
       },
       "Selvä Pyy": {
         "type": "Pub & restaurant",
-        "desc": "De vaste après-ski-stop van Äkäslompolo, in het oude winkelcentrum van het dorp. Ambachtelijke bieren, cocktails en Finse pubkost in een gemoedelijke sfeer. Finse locals en resortbezoekers delen dezelfde ruimte, warm, ongedwongen, zonder kapsones."
+        "desc": "Pub in het oude winkelcentrum van Äkäslompolo. Bier, cocktails en eten."
       },
       "Pirtukellari Night Club": {
         "type": "Nachtclub",
-        "desc": "De nachtclub van Lapland Hotels Äkäshotelli, in hetzelfde gebouw als restaurant Pirtukirkko. Als de pubs sluiten, verhuist het feest naar beneden. Alleen vr–za, en in het hoogseizoen loopt het snel vol."
+        "desc": "Nachtclub op de benedenverdieping van Äkäshotelli. In de winter in het weekend open."
       },
       "Hanki Baari Pyhä": {
         "type": "Bar aan de voet van de piste",
-        "desc": "Aan de voet van de noordhellingen. De meeste winterweekenden treden er artiesten en dj's op. De bar in Pyhä opent in december 2026 weer voor het seizoen."
+        "desc": "Onder aan de noordelijke pistes, open in de winter. In het weekend is er vaak een concert."
       },
       "Mesta": {
         "type": "Pistebar en restaurant",
-        "desc": "Midden in de pistes naast Hotel Kultakero, met een terras aan de piste."
+        "desc": "Terras midden op de pistes, naast Hotel Kultakero."
       },
       "Pyhä Dreams Wine Bar": {
         "type": "Wijnbar",
-        "desc": "Boven op de fjäll van Pyhä. Een wijnkaart in plaats van een dansvloer."
+        "desc": "Wijnbar op de top van de fjäll. U gaat met de lift omhoog."
       },
       "CAMP Kitchen & Bar PYHÄ": {
         "type": "Restaurant en bar",
-        "desc": "In het dorp naast Hotel Pyhätunturi. Restaurant 16–21, de keuken sluit om 20:30."
+        "desc": "Restaurant en bar naast Hotel Pyhätunturi."
       },
       "Restaurant Huttuhippu": {
         "type": "Pisterestaurant en pub",
-        "desc": "Naast de familiepiste: overdag pisterestaurant, 's avonds à la carte en de Huttu-Pub. Dagelijks open van 13–22, keuken tot 21."
+        "desc": "Naast de familiepiste. Overdag lunch, ’s avonds eten en een pub."
       },
       "Sport Bar Pyhä": {
         "type": "Sportbar",
-        "desc": "In het winkelcentrum van Pyhä. Karaoke, biljart en darts, open van 17–00 en in het weekend tot 02."
+        "desc": "In het winkelcentrum. Karaoke, pool en darts."
       },
       "Bar Ihku Ruka": {
-        "type": "Pistebar, karaoke en club",
-        "desc": "Ski-in bij Scandic Rukahovi. Pistebar en terras gaan elke dag om 14 open, karaoke vanaf 21, en de club draait op vrijdag en zaterdag tot 04."
+        "type": "Karaokebar en nachtclub",
+        "desc": "’s Middags een terras naast de piste, ’s avonds karaoke. De nachtclub is open op vrijdag en zaterdag."
       },
       "Ravintola Zone": {
         "type": "Restaurant en bar",
-        "desc": "Elke dag open van 08–04, karaoke vanaf 21 en meer dan honderd liveavonden per jaar. Er is een dakterras."
+        "desc": "Overdag eten, ’s avonds concerten en karaoke."
       },
       "Restaurant Colorado Ruka": {
         "type": "Bar en grill",
-        "desc": "Bijna elke week liveavonden tijdens het skiseizoen, een zonneterras en biljart. Open van 14–22, op vrijdag en zaterdag tot 24."
+        "desc": "In het skiseizoen bijna elke week livemuziek, een terras en pool."
       },
       "Hanki Baari": {
         "type": "Bar",
-        "desc": "Dorpsbar met eten, en in de winter artiesten en dj's. Doordeweeks open van 11–18 en in het weekend langer."
+        "desc": "Eten en bier in het dorp Ruka. In de winter concerten."
       },
       "Rinneravintola Piste": {
         "type": "Pisterestaurant",
-        "desc": "Pal aan de voet van de voorste pistes. Dagelijks open van 11–18."
+        "desc": "Onder aan de voorste pistes."
       },
       "Lobby Bar Scandic Rukahovi": {
         "type": "Lobbybar",
-        "desc": "In het ski-in-ski-outhotel aan de voet van de piste, met sport op het scherm."
+        "desc": "Hotelbar onder aan de piste. Sport op het scherm."
       },
       "Keloravintola": {
         "type": "Pisterestaurant",
-        "desc": "Aan de voet van de familiepistes, met een zonneterras. De site van het skigebied noemt wat hier gebeurt après-skifeesten. Dagelijks open van 13–20."
+        "desc": "Onder aan de pistes in Salla. De zon schijnt op het terras."
       },
       "Papana Pupi": {
         "type": "Pub",
-        "desc": "Bij Sallatunturin Tuvat, en de zaak noemt zichzelf het hart van de après-ski. Finse rockmuzikanten spelen hier, honden mogen op het terras, het hele jaar open van 08–22."
+        "desc": "Bij Sallatunturin Tuvat. In het weekend muziek, en uw hond mag mee op het terras."
       },
       "Rumpu Bar (Rumpubaari)": {
-        "type": "Hotelbistro en bar",
-        "desc": "In Lapland Hotels Luostotunturi, een rustige plek voor een drankje of een koffie na de piste."
+        "type": "Hotelbar",
+        "desc": "Rustige plek voor koffie of een drankje in Luosto."
       },
       "Nightclub Karhu": {
         "type": "Nachtclub",
-        "desc": "De late optie van Luosto, in Lapland Hotels Luostotunturi, met gastartiesten en karaoke. Open op vrijdag en zaterdag van 20–01."
+        "desc": "De nachtclub van Luosto. Karaoke en bands. Vraag het hotel naar de openingstijden."
       },
       "Pärjä Ski Bistro": {
-        "type": "Pistebistro",
-        "desc": "Bij de liften van de achterste pistes. De eigen pagina van de bistro presenteert Iso-Syöte als een après-skiparadijs, en in het voorjaar vangt het terras de middagzon."
+        "type": "Bistro aan de piste",
+        "desc": "Naast de liften van de achterste pistes. In de lente schijnt de avondzon op het terras."
       },
       "TunturiPUB": {
         "type": "Pub",
-        "desc": "Pal naast de voorste pistes, naast hotel KIDE. Open van 12–00, op vrijdag en zaterdag tot 03, keuken tot 21:30."
+        "desc": "Naast de voorste pistes. Pizza’s, burgers en bordspellen."
       },
       "Restaurant Pirtti": {
         "type": "Restaurant en bar",
-        "desc": "In Santa's Hotel Tunturi, ongeveer een kilometer van de pistes. In de woorden van het restaurant zelf: goede drankjes, eenvoudig eten en een vrolijke après-skisfeer."
+        "desc": "Pub in Santa's Hotel Tunturi, ongeveer een kilometer van de pistes. Open in het hoogseizoen."
       }
-    },
-    "north": {
-      "title": "Verder noordwaarts skiën?",
-      "sub": "Saariselkä en Pyhä zijn rustigere en intiemere après-skibestemmingen dan Levi of Ylläs. De moeite waard voor wie minder drukte en meer noorderlicht-bars zoekt.",
-      "saariselka": "Hotels in Saariselkä",
-      "pyha": "Hotels in Pyhä"
     },
     "cta": {
       "title": "Bekijk alle bars",
-      "sub": "Doorblader de volledige lijst van bars en pubs in alle vier bestemmingen.",
+      "sub": "Bekijk de bars en pubs per plaats.",
       "btn": "Alle bars & pubs"
     },
-    "notFound": "Olos, Pallas en Suomu noemen op hun eigen sites wel pisterestaurants, maar geen enkele bar, club of après-skiavond. Kilpisjärvi heeft helemaal geen afdalingspistes."
+    "notFound": "In Olos, Pallas en Suomu zijn pisterestaurants, maar we hebben er geen bars gevonden. Kilpisjärvi heeft geen skipistes."
   },
   "cocktails": {
     "title": "Arctische cocktails in Lapland",
-    "description": "Drie Arctische cocktails: Cloudberry Sour, Noorderlicht en Lingonberry Spritz. De wilde ingrediënten erachter en boekbare proeverijen.",
+    "description": "Drie arctische cocktails. Cloudberry Sour, Noorderlicht en Lingonberry Spritz. De wilde ingrediënten erachter en boekbare proeverijen.",
     "hero": {
-      "title": "Arctische cocktails",
-      "sub": "Dezelfde Arctische omstandigheden die wilde bessen bijzonder maken, leveren cocktails op die u nergens anders vindt. Een cocktailcultuur op basis van zelf geplukte ingrediënten."
+      "title": "Arctische cocktails in Lapland",
+      "sub": "Drie drankjes met smaken uit het noorden. Vraag in de bar ook naar een alcoholvrije versie."
     },
     "ingredientsTitle": "De ingrediënten",
-    "ingredientsSub": "Arctische omstandigheden leveren extreme ingrediënten op, planten die hogere concentraties smaak en voedingsstoffen ontwikkelen om de kou en de eindeloze zomerzon te overleven.",
+    "ingredientsSub": "Deze ingrediënten gebruiken bars en keukens in Lapland.",
     "stayBand": {
-      "kicker": "Verblijf bij de cocktailbar",
-      "title": "Rijd niet naar huis, boek een kamer in de buurt",
-      "sub": "De beste cocktailbars staan vooral in Rovaniemi, Levi of Saariselkä. Hotels op loopafstand:",
-      "cta": "Vind hotels in Lapland"
+      "title": "Overnacht op loopafstand",
+      "sub": "Rijd niet als u hebt gedronken. Er zijn cocktailbars in Rovaniemi, Levi en Saariselkä."
     },
     "cocktails": [
       {
         "name": "Cloudberry Sour",
-        "ingredients": "Finse gin · kruipbraam-likeur · citroensap · eiwit · suikersiroop",
-        "description": "De arctische signatuurcocktail. Kruipbramen, het goud van de poolstreek, rijpen elk jaar slechts 2–3 weken in juli in subarctische venen. Hun honingzoete frisheid werkt perfect in een sour. Het eiwitschuim brengt de geur van de fjäll (heuvel) rechtstreeks naar uw neus.",
-        "season": "Kruipbraam: juli–augustus"
+        "ingredients": "Kruipbraam, citroen, eiwit en suiker",
+        "description": "Een zuur en zoet drankje met kruipbraam. Bovenop zit schuim van eiwit, dus zeg het in de bar als u allergisch bent.",
+        "season": "De kruipbraam rijpt in juli"
       },
       {
         "name": "Noorderlicht",
-        "ingredients": "Finse wodka · blue curaçao · tonic · eetbare glitter · limoen",
-        "description": "De showcocktail. Blauwgroene glitter die in het glas ronddraait, een doelbewust eerbetoon aan het noorderlicht. Bestel hem het liefst bij een raam op het noorden. De glitter zakt na ongeveer 30 seconden naar de bodem; drink hem voor het zover is.",
-        "season": "Noorderlicht: september–maart"
+        "ingredients": "Tonic, limoen en eetbare glitter",
+        "description": "Een blauwgroen drankje met een kleur die aan het noorderlicht doet denken. De glitter zakt snel naar de bodem, dus maak meteen een foto.",
+        "season": "Noorderlicht is te zien van september tot en met maart"
       },
       {
         "name": "Lingonberry Spritz",
-        "ingredients": "Prosecco · vossenbessensap · vlierbloesemlikeur · bruisend water · verse vossenbessen",
-        "description": "Diep robijnrood, fris en zuur. Wilde Laplandse vossenbessen, de meest geplukte bes van Finland, geven tegenwicht aan de bloemige vlier en de bubbels. Eenvoudig, maar precies goed. Een drankje dat schitterend oogt in een bar bij kaarslicht.",
-        "season": "Vossenbes: augustus–oktober"
+        "ingredients": "Mousserende wijn, vossenbessensap, vlierbloesem, sodawater en vossenbessen",
+        "description": "Een rood en friszuur drankje met bubbels. De vossenbes maakt het zuur en de vlierbloesem maakt het zoet.",
+        "season": "De vossenbes rijpt in september"
       }
     ],
     "ingredients": [
       {
-        "name": "Kruipbraam (Lakka)",
-        "note": "De zeldzaamste arctische bes, groeit alleen in subarctische venen, 2–3 weken per jaar. Gebruikt in likeur, sorbet en sour-mixen."
+        "name": "Kruipbraam (hilla of lakka)",
+        "note": "Oranje bes uit het veen. Er worden jam, drankjes en desserts van gemaakt."
       },
       {
         "name": "Vossenbes",
-        "note": "De geliefdste wilde bes van Finland. Frisbitter, aards en veelzijdig. Gebruikt in sap, likeur en als garnering."
+        "note": "Friszure rode bes uit het bos. U vindt hem in sap, in drankjes en bij vlees."
       },
       {
         "name": "Berkensap",
-        "note": "Geoogst in het vroege voorjaar wanneer het sap stroomt. Helder, licht zoet. Gebruikt in ambachtelijke sterke drank en als cocktailbasis."
+        "note": "In de lente wordt er sap uit berken getapt. Het smaakt bijna als water en is een beetje zoet."
       },
       {
-        "name": "Arctische tijm",
-        "note": "Geplukt op de weiden van de fjäll. Intenser dan gekweekte tijm dankzij de extreme groeiomstandigheden."
+        "name": "Wilde tijm",
+        "note": "Klein kruid dat naar tijm ruikt."
       },
       {
         "name": "Duindoorn",
-        "note": "Felle oranje bessen met per gram meer vitamine C dan sinaasappels. Gebruikt in sours en shots."
+        "note": "Oranje en heel zure bes. Hij groeit aan zee, niet in de bossen van Lapland."
       },
       {
-        "name": "Finse gin",
-        "note": "Verschillende Finse distilleerderijen maken gin met arctische botanicals, berk, jeneverbes, kruipbraam, sparrentop."
+        "name": "Jeneverbes",
+        "note": "Naaldstruik waarvan de blauwe bessen naar hars smaken. Ze worden gebruikt als smaakmaker in eten en drankjes."
       }
     ]
   },
   "craftBeer": {
-    "title": "Ambachtelijke brouwerijen in Lapland",
-    "description": "Twee brouwerijen in Lapland: Tornion Panimo aan de Zweedse grens en Lapland Brewery in Rovaniemi. Arctische bierstijlen en proeverijen.",
+    "title": "Brouwerijen en Fins bier in Lapland. Tornio en Rovaniemi",
+    "description": "Twee brouwerijen in Lapland. Tornion Panimo aan de Zweedse grens en Lapland Brewery in Rovaniemi. Arctische bierstijlen en proeverijen.",
     "hero": {
-      "title": "Ambachtelijk bier",
-      "sub": "Finse craft beer steunt op dezelfde principes als de Finse keuken: zuiver water, lokale wilde ingrediënten, geen sluiproutes. Het Noordpoolgebied tekent elk glas."
+      "title": "Brouwerijen en Fins bier in Lapland",
+      "sub": "Twee brouwerijen, in Rovaniemi en Tornio. Bij allebei kunt u bier proeven."
     },
-    "featuredKicker": "Uitgelichte brouwerij",
-    "knownBeers": "Bekende bieren",
     "tours": {
-      "kicker": "Tours & proeverijen",
       "title": "Brouwerij- en culinaire tours nu te boeken",
-      "sub": "Realtime beschikbaarheid via GetYourGuide. Brouwerijbezoeken, distilleerderij-proeverijen en Laplandse culinaire belevenissen in Rovaniemi, Saariselkä en verder.",
-      "fallback": "Bekijk alle eet- en drinkbelevenissen in Lapland op GetYourGuide"
+      "sub": "Beschikbare tijden en prijzen ziet u op GetYourGuide.",
+      "fallback": "Bekijk eet- en drinktours op GetYourGuide"
     },
     "stay": {
-      "kicker": "Verblijf bij de brouwerij",
-      "title": "Sla de taxi over, boek een hotel op loopafstand",
-      "body": "Tornion Panimo ligt aan de overkant van de rivier, tegenover de stad. Lapland Brewery ligt op het terrein aan de Teollisuustie, een klein stukje rijden buiten het centrum van Rovaniemi. Kies de brouwerij en boek een hotel van waaruit u makkelijk terugkomt.",
+      "title": "Overnacht bij de brouwerij",
+      "body": "Tornion Panimo ligt aan de rivier in Tornio. Lapland Brewery ligt in Rovaniemi, een korte rit van het centrum. Boek een taxi als u gaat proeven.",
       "ctaRovaniemi": "Rovaniemi (Lapland Brewery)",
       "ctaTornio": "Tornio (Tornion Panimo)"
     },
@@ -1245,7 +761,7 @@
       {
         "name": "Tornion Panimo",
         "location": "Tornio (Zweedse grens)",
-        "description": "Aan de oever van de Tornionjoki wordt hier al sinds 1873 gebrouwen. Hartwall sloot de brouwerij in 2010 en verplaatste de productie naar het zuiden; in 2016 brachten ruim 1.900 kleine investeerders de brouwerij terug via crowdfunding. Ze maakt zowel bier als sterkedrank, waaronder Original Lapland Lager en Arctic Pale Ale, en verzorgt proeverijen."
+        "description": "In Tornio wordt al sinds 1873 bier gemaakt. De oude fabriek sloot in 2010, en de nieuwe brouwerij begon toen meer dan 1.900 mensen erin investeerden. U kunt bij de brouwerij komen proeven."
       },
       {
         "name": "Lapland Brewery",
@@ -1255,151 +771,94 @@
     ],
     "realBeers": {
       "title": "Bieren die hier in het noorden echt worden gebrouwen",
-      "sub": "Elk bier hieronder staat op de eigen productlijst van de brouwerij. Twee brouwerijen, allebei echt: Lapland Brewery in Rovaniemi en Tornion Panimo aan de Zweedse grens.",
+      "sub": "Zes bieren van twee brouwerijen.",
       "items": [
         {
           "name": "Hippu Lapland Golden Pilsner",
           "brewery": "Lapland Brewery · Rovaniemi",
           "abv": "4,3 %",
-          "desc": "Pilsner in Boheemse stijl, 4,3 %. Het dagelijkse pintje in de taproom aan de Teollisuustie."
+          "desc": "Blonde pils, 4,3%."
         },
         {
           "name": "Saana Lapland Pale Ale",
           "brewery": "Lapland Brewery · Rovaniemi",
           "abv": "5,5 %",
-          "desc": "Pale ale met een vleugje jeneverbes, 5,5 %, gebrouwen op de poolcirkel."
+          "desc": "Pale ale met een beetje jeneverbes, 5,5%."
         },
         {
           "name": "Hölmö IPA",
           "brewery": "Lapland Brewery · Rovaniemi",
           "abv": "5,4 %",
-          "desc": "De IPA van de brouwerij, 5,4 %: de hoppige kant van een assortiment dat vooral uit lagers bestaat."
+          "desc": "IPA waarin u de hop proeft, 5,4%."
         },
         {
           "name": "Loimu Savulager",
           "brewery": "Lapland Brewery · Rovaniemi",
           "abv": "",
-          "desc": "Rooklager. Loimu is het Finse woord voor het open vuur waarnaast zalm wordt geflambeerd."
+          "desc": "Lager met een rooksmaak. De brouwerij maakt hem in de herfst."
         },
         {
           "name": "Lapland Original Lager",
           "brewery": "Tornion Panimo · Tornio",
           "abv": "5,2 %",
-          "desc": "Het vlaggenschip van de brouwerij die 1.900 kleine investeerders in 2016 terugbrachten. Lager, 5,2 %."
+          "desc": "Blonde lager, het bekendste bier van de brouwerij, 5,2%."
         },
         {
           "name": "Routa Imperial Stout Bourbon Oaked",
           "brewery": "Tornion Panimo · Tornio",
           "abv": "8,0 %",
-          "desc": "Imperial stout gerijpt op bourboneiken, 8,0 %. Routa betekent bodemvorst; dit is het winterse einde van de lijst."
+          "desc": "Donker en sterk bier dat op eikenhout is gerijpt, 8,0%."
         }
       ]
     }
   },
   "drinkingCulture": {
-    "title": "Finse drinkcultuur in Lapland",
-    "description": "Koskenkorva, lonkero, Lapin Kulta, saunabier en kalsarikännit: hoe Finnen echt drinken en wat een pint kost in een bar in Lapland.",
+    "title": "Finse drinkcultuur. Lonkero, Fins bier en kalsarikännit",
+    "description": "Het verhaal van lonkero, Finse bieren, saunacultuur en wat kalsarikännit betekent. Finse drinkgewoonten en verkoopregels kort uitgelegd.",
     "hero": {
       "title": "Finse drinkcultuur",
-      "sub": "Van Koskenkorva op vrijdagavond tot kalsarikännit (thuis drinken in ondergoed), een gids hoe Finnen echt drinken."
+      "sub": "Wat er in Finland wordt gedronken, wanneer, en wat de regels zeggen."
     },
     "intro": [
-      "De Finse drinkcultuur is gebouwd op tegenstellingen. Finland heeft enkele van de strengste alcoholwetten van Europa, door de staat gecontroleerde slijterijen, beperkte openingstijden voor de horeca, hoge belastingen en tegelijk enkele van de meest enthousiaste drinkers. Alcohol is hier geen achtergrondruis. Het is een bewuste handeling, serieus genomen en vaak met een zekere ceremonie omgeven.",
-      "Specifiek in Lapland is drinken onlosmakelijk verbonden met de omgeving. U drinkt na een dag op de piste, na een sneeuwscootertocht, na een avond noorderlicht-kijken. De kou maakt de warme drank lekkerder. De duisternis maakt de pub bij kaarslicht gezelliger. De stilte maakt het gelach luider."
+      "In Finland wordt sterkedrank alleen verkocht bij Alko, dat van de staat is. De belastingen zijn hoog, dus drank is duur. Veel mensen drinken in het weekend, en steeds meer mensen laten alcohol helemaal staan.",
+      "In Lapland begint de avond vaak met de sauna of na een dag skiën. U kunt gerust alcoholvrije drankjes bestellen. Bijna elke bar heeft ze."
     ],
-    "kossu": {
-      "title": "Koskenkorva, de nationale sterke drank",
-      "body": [
-        "Als Finland één nationale sterke drank heeft, zowel spiritueel als letterlijk, dan is het Koskenkorva. \"Kossu\" voor iedereen die hem kent. Een graandistillaat van 38% alcohol, sinds 1953 gestookt uit Finse gerst in het dorp Koskenkorva in Ostrobothnia. De distilleerderij draait 24 uur per dag, het hele jaar door.",
-        "Koskenkorva is geen wodka, het is uitdrukkelijk een graandistillaat, met een iets ruwer en karaktervoller profiel dan gefilterde wodka. Wel is hij extreem zuiver: gedistilleerd tot een zeer hoge zuiverheid, met minimale congeneren. Finnen zullen u vertellen dat de kater bijna onbestaand is vergeleken met goedkopere sterke drank. Dat is ofwel waar, ofwel een uiterst succesvol stukje Finse mythologie.",
-        "Hoe drinken Finnen hem? Koud, puur, uit een klein glaasje. Soms met een biertje als chaser (de combinatie heet viina + kalja, het klassieke duo van de Finse arbeidersklasse). In Lapland vindt u hem in elke pub, meestal gewoon in het basisassortiment achter de bar. Koskenkorva heeft op Finse tafels gestaan bij bruiloften, begrafenissen, zaterdagse sauna's en zondagontbijten. Hij is niet glamoureus. Dat is juist het punt."
-      ],
-      "factsLabel": "Snelle feiten:",
-      "facts": "Geproduceerd door Altia (nu Anora Group). Jaarlijks worden in Finland meer dan 10 miljoen liter verkocht. Het dorp Koskenkorva telt ongeveer 1.500 inwoners. De distilleerderij is een van de efficiëntste graan-distilleerderijen ter wereld en produceert geen afval, het graanresidu dient als veevoer."
-    },
-    "finlandia": {
-      "title": "Finlandia Vodka, Finland aan de wereld",
-      "body": [
-        "Terwijl Koskenkorva voor Finnen is, is Finlandia het cadeau van Finland aan de rest van de wereld. Geïntroduceerd in 1970, hetzelfde jaar als de eerste Dag van de Aarde, wat ofwel toeval is ofwel een zeer doelbewuste positionering, was Finlandia een van de eerste premium wodka's die \"zuiverheid\" als belangrijkste verkoopargument inzette.",
-        "Het recept is bewust eenvoudig: zesrijige gerst uit Finland, en glaciaal bronwater uit Rajamäki, ongeveer 50 km ten noorden van Helsinki. Het water is de hoofdrolspeler. Het Finse glaciale bronwater is een van de zachtste ter wereld, weinig mineralen, lage hardheid, wat een duidelijk schone, lichte wodka oplevert met vrijwel geen nasmaak.",
-        "Finlandia wordt meer dan 200 keer gedistilleerd in een continu distillatieproces, niet in batches, zoals de meeste premium-spirits. Het resultaat is uiterst consistent. De wodka heeft internationale blinde proeverijen gewonnen van veel duurdere concurrenten. In Finland is hij nog steeds redelijk geprijsd. In het buitenland draagt hij zijn Finse identiteit als premium-kenmerk."
-      ],
-      "factsLabel": "Snelle feiten:",
-      "facts": "Sinds 2023 in handen van Coca-Cola HBC; daarvoor was het merk eigendom van Brown-Forman (het moederbedrijf van Jack Daniel's). Verkrijgbaar in meer dan 80 landen. Het iconische matglas-flesontwerp is sinds 1970 nauwelijks veranderd. Geproduceerd in de distilleerderij in Rajamäki, die sinds 1888 sterke drank maakt."
-    },
     "lapinKulta": {
       "title": "Lapin Kulta, goud uit de poolstreek",
       "body": [
-        "Als er één bier thuishoort in een gids voor Laplandse bars, is het Lapin Kulta, letterlijk \"het goud van Lapland\". De brouwerij werd in 1873 opgericht in Tornio, op de Fins-Zweedse grens bij de monding van de Tornionjoki, en het bier droeg dat arctische adres ruim een eeuw lang. Hartwall sloot de brouwerij in Tornio in 2010 en verplaatste de productie naar Lahti, dus de naam wijst nog steeds naar het noorden ook al wordt er hier niet meer gebrouwen.",
-        "Lapin Kulta is de klassieke Finse pilsener, helder, licht, moutig en ongecompliceerd. Hij wint geen prijzen voor ambachtelijk bier en probeert dat ook niet. Dit is het bier dat al vijf generaties op Finse huttafels, saunabanken en festivalvelden staat. Wanneer Finnen zeggen \"pak een biertje\", bedoelen ze vaak dit bier. Specifiek in Lapland voelt het bestellen van een Lapin Kulta in een lokale pub gewoon goed, op een manier die geen geïmporteerd pilsje kan evenaren.",
-        "Het merk wisselde door de decennia heen meermaals van eigenaar; vandaag is het van Hartwall en moederbedrijf Royal Unibrew, maar het bier zelf is een Fins basisproduct gebleven. U vindt het in elke Lapland-bar, elke supermarkt, elke Alko. Het is, in de beste zin van het woord, volkomen gewoon."
+        "Lapin Kulta is een lager waarvan de brouwerij in 1873 in Tornio is opgericht. De fabriek in Tornio sloot in 2010, en het bier wordt nu in Lahti gemaakt.",
+        "Het is een gewone lager, blond en mild. Wilt u een bier dat in Lapland wordt gemaakt, vraag dan naar de bieren van de brouwerij in Rovaniemi of Tornio.",
+        "Lapin Kulta is te koop in supermarkten en in veel bars."
       ],
-      "priceTitle": "Fins bier, wat kost het",
-      "prices": [
-        {
-          "label": "Lapin Kulta (0,33L blik, supermarkt)",
-          "value": "~€2,30"
-        },
-        {
-          "label": "Karhu pils (0,33L blik, supermarkt)",
-          "value": "~€2,30"
-        },
-        {
-          "label": "Sandels pils (0,33L blik, supermarkt)",
-          "value": "~€2,20"
-        },
-        {
-          "label": "Koff Porter / speciaalbier (0,33L, Alko)",
-          "value": "~€3,50–4,50"
-        },
-        {
-          "label": "Pint van de tap in een Lapland-bar",
-          "value": "~€6–8"
-        },
-        {
-          "label": "Pint ambachtelijk bier in een Lapland-bar",
-          "value": "~€7–10"
-        }
-      ],
-      "priceFootnote": "Prijzen bij benadering, peildatum 2025. Supermarkten verkopen bier tot 8,0% alcohol; alles wat sterker is, is alleen verkrijgbaar bij de Alko-staatswinkels. Voor niet-gegiste dranken, zoals mixdranken op basis van sterkedrank, geldt nog steeds de grens van 5,5%.",
-      "otherLabel": "Andere Finse pilseners om te kennen:",
-      "other": "Karhu (\"Beer\"), best verkochte bier van Finland, iets moutiger dan Lapin Kulta. Sandels, vernoemd naar een Finse oorlogsheld, populaire budgetpilsener. Olvi, sinds 1878 gebrouwen in Iisalmi, de enige grote Finse brouwerij die nog Fins eigendom is. Koff, Helsinki's oudste brouwerijmerk (1819), nu eigendom van Sinebrychoff/Carlsberg."
+      "otherLabel": "Andere Finse bieren",
+      "other": "Karhu is iets moutiger. Sandels is genoemd naar een generaal uit de Finse Oorlog. Olvi komt uit Iisalmi. Koff is een oud merk uit Helsinki."
     },
     "lonkero": {
       "title": "Lonkero, geboren voor de Olympische Spelen",
       "body": [
-        "In 1952 organiseerde Helsinki de Zomerspelen en stroomden bezoekers uit de hele wereld toe, veel meer dan de paar bars van de stad ooit konden bedienen. Alko, het staatsalcoholmonopolie, klopte aan bij drankenproducent Hartwall: er was een kant-en-klare mixdrank nodig die legaal op de olympische locaties verkocht mocht worden.",
-        "Hartwalls antwoord was de Original Long Drink: Finse gin met grapefruitfrisdrank, 5,5% vol. Licht, fris, ietsje bitter. Hij zou alleen tijdens de Spelen worden gemaakt, maar het publiek besliste anders: de vraag hield hem ook na de Olympische Spelen in productie. De lonkero was geboren.",
-        "Vandaag is lonkero een cultureel instituut en een complete drankencategorie, nog altijd aangevoerd door het grijsblauwe Original-blikje. De categorie reikte tot in de Verenigde Staten, waar Finse ondernemers van de long drink een eigen merk maakten, misschien wel het succesvolste toevallige exportproduct uit de Finse drankgeschiedenis."
-      ],
-      "brand": {
-        "kicker": "Het origineel sinds 1952",
-        "title": "Hartwall Original Long Drink",
-        "facts": [
-          "Ontwikkeld voor de Olympische Spelen van Helsinki 1952, in opdracht van staatsmonopolie Alko",
-          "Finse gin en grapefruit: nog steeds hetzelfde recept, 5,5% vol.",
-          "Het grijsblauwe blikje hoort bij Finse bars, terrassen en sauna-avonden"
-        ]
-      }
+        "In 1952 waren de Olympische Zomerspelen in Helsinki. Er kwamen zo veel bezoekers dat er een kant-en-klaar drankje nodig was dat makkelijk te verkopen was.",
+        "Het drankje werd gemaakt van gin en grapefruit. Er zit 5,5 procent alcohol in. Het was alleen voor de Spelen bedoeld, maar de verkoop ging door.",
+        "Nu is lonkero te koop in bijna elke bar en winkel. Er zijn veel smaken, en sommige zijn alcoholvrij."
+      ]
     },
     "kalsarikannit": {
       "title": "Kalsarikännit, de kunst van het thuis-in-ondergoed-drinken",
       "body": [
-        "Er bestaat een Fins begrip zonder directe vertaling in een andere taal: kalsarikännit. Van kalsarit (onderbroek) en känni (dronken zijn). Letterlijk: \"in-de-onderbroek-dronken\". De gewoonte om thuis dronken te worden, alleen of met goede vrienden, in uw ondergoed en zonder enige bedoeling de deur uit te gaan.",
-        "Dit is in Finland niets om u voor te schamen. Het wordt niet als asociaal gezien. Voor veel Finnen is het juist het toppunt van ontspanning, een doelbewuste afwijzing van de sociale prestatie die een avond uit met zich meebrengt. Geen aankleden. Geen wachten op taxi's. Geen smalltalk met vreemden. Alleen uw bank, uw favoriete drankje, en de vrijheid om op tv te kijken wat u wilt.",
-        "In 2015 maakte het Finse ministerie van Buitenlandse Zaken Finland het eerste land ter wereld met een eigen emoji-set, en kalsarikännit zat in die oorspronkelijke collectie: een persoon in ondergoed met een drankje. De campagne ging wereldwijd viraal. Finland was kortstondig het meest besproken land in het internationale nieuws om een reden die niets met politiek te maken had.",
-        "Kalsarikännit is geen grap. Het weerspiegelt iets echts in de Finse cultuur: de waarde van eenzaamheid, het comfort van het eigen huis, en een diepgewortelde nationale argwaan tegen geforceerd sociaal vertoon. In Lapland, waar de winters lang, donker en koud zijn, is kalsarikännit nagenoeg een overlevingsmechanisme."
+        "Kalsarikännit betekent dat u thuis in uw ondergoed drinkt en niet van plan bent om nog weg te gaan. Het woord komt van kalsarit (onderbroek) en känni (dronkenschap).",
+        "Het woord wordt vaak als grap gebruikt. Voor veel mensen is een avond op de bank belangrijker dan de drank.",
+        "Het Finse ministerie van Buitenlandse Zaken maakte in 2015 een emoji van het woord. Die hoort bij een verzameling die Finse gewoonten en gevoelens uitlegt.",
+        "U kunt dezelfde avond ook doorbrengen met thee en een goede film."
       ],
-      "rulesTitle": "Hoe beoefent u kalsarikännit op de juiste manier",
+      "rulesTitle": "Een avond thuis op zijn Fins",
       "rules": [
-        "1. Trek het comfortabelste ondergoed aan dat u bezit.",
-        "2. Vul de koelkast vóór het invallen van het donker (hierover valt niet te onderhandelen).",
-        "3. Zet uw telefoonmeldingen uit.",
-        "4. Ga zitten. Sta minstens twee uur niet op.",
-        "5. Drink rustig. Dit is geen race.",
-        "6. Maak in geen geval plannen om later toch nog uit te gaan."
+        "1. Trek gemakkelijke kleren aan.",
+        "2. Haal eten en drinken in huis voordat de avond begint.",
+        "3. Zet uw telefoon op stil.",
+        "4. Kies een film of een serie.",
+        "5. Drink langzaam en denk ook aan water.",
+        "6. Blijf thuis."
       ],
-      "book": "Het begrip heeft zelfs een eigen boek: Kalsarikänni van Miska Rantanen (S&S, 2018), datzelfde jaar in het Engels verschenen als Pantsdrunk bij HarperCollins."
+      "book": "Er is ook een boek over. Kalsarikänni van Miska Rantanen verscheen in 2018, en in het Engels heet het Pantsdrunk."
     },
     "sauna": {
       "title": "Sauna & sisu, het volledige plaatje",
@@ -1411,9 +870,9 @@
     },
     "cta": {
       "title": "Ervaar het zelf",
-      "sub": "De theorie is interessant. De praktijk is beter. Vind de bars waar de Finse drinkcultuur leeft.",
-      "btnStay": "Vind een verblijf in Lapland",
-      "btnExplore": "Ontdek alle bars"
+      "sub": "Kies een plaats en bekijk wat er open is.",
+      "btnStay": "Zoek een verblijf",
+      "btnExplore": "Alle bars"
     }
   },
   "about": {
@@ -1421,46 +880,13 @@
     "description": "Over LaplandBars, onafhankelijke redactionele gids over waar en hoe Lapland drinkt.",
     "h1": "Over LaplandBars",
     "body": [
-      "LaplandBars is een onafhankelijke redactionele gids voor bars, pubs, ijsbars en nachtleven door heel Fins Lapland, geschreven vanuit Finland, niet automatisch gegenereerd uit een database.",
-      "Elke vermelding op deze site is een echte zaak; de gegevens komen van de eigen pagina's van de zaken en uit Google-gegevens. De dekking richt zich op de vier hoofdbestemmingen in Fins Lapland, Rovaniemi, Levi, Ylläs en Saariselkä en wordt bijgewerkt zodra bars openen, sluiten of veranderen. Bronnen vermeld; correcties welkom.",
-      "LaplandBars is onderdeel van het ecosysteem <1>LaplandVibes</1>, een netwerk van nichereissites over Fins Lapland.",
-      "De site wordt beheerd door LaPeso Oy (Finland). Vragen of correcties: <1>info@laplandvibes.com</1>",
-      "Een deel van de links op deze site levert een kleine commissie op wanneer u boekt, zonder extra kosten voor u. Die inkomsten dekken het hosten en de tijd die het kost om de vermeldingen actueel te houden. Ze bepalen niet welke zaken hier staan: de commissie komt van hotel- en tourpartners, niet van de bars. Niets op deze pagina's is betaalde plaatsing: geen enkele bar betaalt om vermeld te worden, en geen enkele betaalt voor de redactiekeuze.",
-      "Wat dit niet is: een boekingsplatform. Er is hier geen realtime beschikbaarheid en geen reserveringssysteem. Elke zaak linkt naar haar eigen site, en dat is bewust, want de zaak zelf is de enige bron die weet hoe laat er vanavond open is en of het terras open is. Beschouw de prijzen en tijden op deze pagina's als vertrekpunt en bevestig de rest aan de deur."
-    ],
-    "back": "← Terug naar home"
-  },
-  "newsletter": {
-    "kicker": "Nieuwsbrief <1>#LAPLANDVIBES</1>",
-    "headlineLine1": "Wij drinken vooral in Lapland,",
-    "headlineLine2": "en schrijven op wat we leren.",
-    "sub": "Als het venster voor het noorderlicht opengaat, als de ijsbars hun wintergezicht laten zien, als een après-ski-line-up echt de reis waard is, een korte e-mail. Geschreven vanuit Finland, in het Engels. Alleen verstuurd als het de moeite waard is, geen vaste verzending.",
-    "benefits": [
-      {
-        "title": "Wanneer het noorderlicht zich echt laat zien",
-        "body": "Wij volgen elke heldere avond de prognose van het Finse Meteorologisch Instituut. Wanneer de Kp-waarde meewerkt, sturen wij u een seintje, zodat u in de bar zit met het juiste raam op het noorden wanneer het noorderlicht verschijnt."
-      },
-      {
-        "title": "Wanneer de ijsbars opengaan",
-        "body": "Arctic SnowHotel en Lainio worden elke december opnieuw opgebouwd. Wij delen de werkelijke openingsdata en welk thema dit seizoen de reis waard is, voordat de boekingspagina's vollopen."
-      },
-      {
-        "title": "Wie er speelt op après-ski",
-        "body": "Hullu Poro Areena maakt de seizoens-line-up bekend in november. Wij geven door welke namen het inplannen van een vlucht waard zijn, welke kleinere avonden bij Bar Levi Ihku interessant worden en welke optredens in Saariselkä de moeite waard zijn."
-      },
-      {
-        "title": "Nieuwe bars die een omweg waard zijn",
-        "body": "Een nieuwe seizoenstaplijst in Rovaniemi. Een pop-upcocktailbar. Een nieuwe brouwerij aan de kant van Tornio. Wij vertellen over openingen zolang ze nog nieuw voelen."
-      }
-    ],
-    "doneMessage": "Ontvangen. Tot onder het noorderlicht.",
-    "emailPlaceholder": "uw@email.com",
-    "submitIdle": "Ontvang post uit Lapland",
-    "submitLoading": "Versturen…",
-    "errorPrefix": "Aanmelden mislukt",
-    "errorFallback": "Aanmelden mislukt. Probeer opnieuw of mail naar info@laplandvibes.com.",
-    "footnote": "Eén e-mail wanneer het de moeite waard is. Uitschrijven met één klik, zonder vragen.",
-    "emailLabel": "E-mail"
+      "LaplandBars is een gids voor bars, pubs en ijsbars in Fins Lapland.",
+      "De informatie komt van de eigen websites van de bars en van Google. In de gids staan Rovaniemi, zes skigebieden in Lapland, en Ruka en Iso-Syöte. Laat het ons weten als er iets niet klopt.",
+      "LaplandBars hoort bij het netwerk <1>LaplandVibes</1>, met websites over Fins Lapland.",
+      "De website wordt beheerd door LaPeso Oy. Stuur vragen en correcties naar <1>info@laplandvibes.com</1>",
+      "Sommige links zijn partnerlinks. Als u een hotel of een excursie boekt, krijgen wij een kleine commissie, en u betaalt dezelfde prijs. Bars betalen niet voor hun plek op de lijst.",
+      "Een tafel reserveren kan hier niet. Ga naar de website van de bar zelf en kijk tot hoe laat die vandaag open is."
+    ]
   },
   "privacy": {
     "title": "Privacybeleid",
@@ -1474,63 +900,48 @@
     "title": "Cookiebeleid",
     "description": "Cookiegebruik op LaplandBars. Cookies zijn kleine tekstbestanden die op uw apparaat worden opgeslagen wanneer u een website bezoekt."
   },
-  "heroComponent": {
-    "titleLine1": "De beste bars & pubs in",
-    "openYearRound": "Het hele jaar open",
-    "iceBarsWinter": "IJsbars in het winterseizoen",
-    "exploreVenues": "Ontdek de adressen"
-  },
-  "rideBand": {
-    "kicker": "Naar huis",
-    "title": "Regel de rit vóór het eerste rondje",
-    "sub": "De drankjes zijn het makkelijke deel. Bedenk eerst hoe u terugkomt bij de hut, dan gaat u er rustig voor zitten."
-  },
   "experiences": {
     "barCrawl": {
-      "kicker": "Boeken",
       "rovaniemi": {
         "title": "Bar- en brouwerijtours in Rovaniemi",
-        "body": "Liever alles geregeld voordat u aankomt? Begeleide brouwerijbezoeken, proeverijen en bar-wandelingen rond Rovaniemi zijn nu te boeken, met actuele beschikbaarheid en echte reviews.",
+        "body": "Een gids neemt u mee naar een brouwerij of een paar bars. U ziet de prijs en de beschikbare tijden voordat u boekt.",
         "cta": "Bekijk tours in Rovaniemi"
       },
       "levi": {
-        "title": "Begeleide avonden in Levi",
-        "body": "Levi is ervoor gemaakt. Blader door de après-ski- en barervaringen die een gids voor u regelt, dan hoeft u niets te plannen en komt u gewoon opdagen.",
-        "cta": "Bekijk ervaringen in Levi"
+        "title": "Avondtours in Levi",
+        "body": "Een gids plant de avond voor u. Bekijk wat er nu wordt aangeboden.",
+        "cta": "Bekijk tours in Levi"
       },
       "sectionTitle": "Liever een begeleide avond? Boek vooraf"
     },
     "cocktail": {
-      "kicker": "Maak ze zelf",
       "title": "Cocktail- en proeverij-ervaringen",
-      "body": "Een paar van de leukste sessies met Arctische cocktails en sterke-drankproeverijen in Lapland boekt u met een gids. Leer de cloudberry sour bij de bron en bestel 'm daarna met overtuiging.",
-      "cta": "Bekijk cocktailervaringen"
+      "body": "U kunt leren hoe u een drankje met kruipbraam of vossenbes maakt. Vraag ook naar een alcoholvrije optie.",
+      "cta": "Bekijk de cursussen"
     }
   },
   "cities": {
     "shared": {
-      "kicker": "Waar te drinken",
       "countLabel": "{{count}} bars in {{at}}",
       "countLabel_one": "1 bar in {{at}}",
-      "bestRated": "Hoogst beoordeeld {{rating}}",
-      "hoursNote": "De openingstijden bewegen hier mee met het skiseizoen. Check de eigen pagina van de bar voordat u op pad gaat.",
+      "hoursNote": "De openingstijden veranderen met het skiseizoen. Controleer ze op de website van de bar zelf voordat u gaat.",
       "stayHeadline": "Verblijft u in {{at}}?",
-      "stayLead": "Boek een kamer op loopafstand van de bars hierboven.",
-      "stayCta": "Accommodatie zoeken in {{at}}",
+      "stayLead": "Bekijk kamers in de buurt van de bars.",
+      "stayCta": "Zoek een verblijf in {{name}}",
       "otherCities": "Elders in Lapland een borrel drinken",
       "allBars": "Alle bars →",
-      "cityPageCta": "Bargids {{name}} →",
+      "cityPageCta": "Bekijk bars in {{name}} →",
       "eatHere": "Waar te eten in {{at}}",
       "nightlifeHere": "Nachtleven in {{at}}"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
       "at": "Rovaniemi",
-      "title": "Bars in Rovaniemi: pubs, cocktails en de ijsbar",
-      "description": "Waar te drinken in Rovaniemi: pubs en cocktailbars in het centrum, een brouwerij met taproom en een ijsbar op 30 minuten. Beoordelingen, tijden, prijzen.",
+      "title": "Bars in Rovaniemi. Pubs, cocktails en de ijsbar",
+      "description": "Waar u drinkt in Rovaniemi. Pubs en cocktailbars in het centrum, een brouwerij met taproom en een ijsbar op 30 minuten. Beoordelingen, tijden, prijzen.",
       "h1": "Bars in Rovaniemi",
-      "tagline": "De enige stad in Lapland waar u een bar te voet uitkiest.",
-      "intro": "De bars van Rovaniemi liggen in een compact raster tussen Rovakatu, Koskikatu, Korkalonkatu en Maakuntakatu, dus een avond hier is een wandeling, geen taxirit. Café & Bar 21 aan de Rovakatu is de cocktailbar die de hele stad noemt, Uitto Pub aan de Korkalonkatu het oude instituut, Kauppayhtiö aan de Valtakatu combineert bier met livemuziek, en Roy Club aan de Maakuntakatu neemt het over als al het andere sluit. Voor twee adressen loont het om het centrum te verlaten: Lapland Brewery tapt zijn eigen bier naast de tanks aan de Teollisuustie, en de ijsbar van het Arctic SnowHotel in Sinettä, zo’n 30 minuten verderop, wordt elke december opnieuw uit ijs opgebouwd.",
+      "tagline": "In het centrum kunt u van bar naar bar lopen.",
+      "intro": "De meeste bars liggen in het centrum, binnen een paar straten. Cocktails krijgt u bij Café & Bar 21 aan de Rovakatu, en Uitto Pub zit aan de Korkalonkatu. Kauppayhtiö aan de Valtakatu heeft eten en muziek. Roy Club aan de Maakuntakatu is elke nacht open. Buiten het centrum liggen de brouwerijpub van Lapland Brewery en de ijsbar van Arctic SnowHotel.",
       "know": [
         "Voor Lapland Brewery, Pub Sarvi en de ijsbar hebt u een taxi of auto nodig.",
         "De ijsbar is open van 15 december tot en met 31 maart, van 11:00 tot 22:00 uur. U hebt een kaartje voor het sneeuwhotel nodig, dat € 35 kost.",
@@ -1540,11 +951,11 @@
     "levi": {
       "name": "Levi",
       "at": "Levi",
-      "title": "Bars in Levi: après-ski, pubs en late avonden",
-      "description": "Waar te drinken in Levi: Hullu Poro Areena, Bar Ihku en de dorpspubs aan de voet van de pistes, plus een toprestaurant. Beoordelingen, tijden, prijzen.",
+      "title": "Bars in Levi. Après-ski, pubs en late avonden",
+      "description": "Waar u drinkt in Levi. Hullu Poro Areena, Bar Ihku en de dorpspubs aan de voet van de pistes, plus een toprestaurant. Beoordelingen, tijden, prijzen.",
       "h1": "Bars in Levi",
-      "tagline": "De après-skihoofdstad van Finland. De liften stoppen om 16:00 en de bars lopen meteen daarna vol.",
-      "intro": "De bars van Levi zitten dicht op elkaar in het dorp aan de voet van de voorste piste, dat officieel Sirkka heet, en daarom staat er Sirkka of Kittilä in de postadressen. Hullu Poro Areena aan de Hissitie is de grote zaal: twee verdiepingen, tien bars en tot 1.700 mensen op concertavonden. Bar Ihku aan de Keskuskuja en Pub Hölmölä aan de Hiihtäjänkuja draaien de late dienst, Public House Sohva en Pub Old Mates doen bier en voetbal, en Bar Alakerta aan de Myllyjoentie houdt op zondag open-stage-jams. Restaurant Tuikku is de uitzondering: het ligt op de top en verzorgt de après-ski van de middag als het skiseizoen loopt.",
+      "tagline": "De bars liggen in het dorp, onder aan de piste.",
+      "intro": "De bars van Levi liggen dicht bij elkaar in het dorp. In Hullu Poro Areena passen 1.700 mensen, en de zaal is open op concertavonden. Bij Bar Ihku en Pub Hölmölä is het laat op de avond druk. Bij Public House Sohva en Pub Old Mates kunt u een biertje drinken, en bij Old Mates kunt u sport kijken. Bar Alakerta heeft op zondag een open podium. Restaurant Tuikku ligt boven op de fjäll.",
       "know": [
         "Tuikku ligt boven op de fjäll. Naar de andere kunt u lopen.",
         "Voor concerten in Hullu Poro Areena hebt u een kaartje nodig. Bekijk de prijs vooraf.",
@@ -1554,25 +965,25 @@
     "yllas": {
       "name": "Ylläs",
       "at": "Ylläs",
-      "title": "Bars in Ylläs: Äkäslompolo, Ylläsjärvi en pistebars",
-      "description": "Waar u drinkt in Ylläs: dorpspubs en een kelderclub in Äkäslompolo, pisterestaurants aan beide kanten, een grill aan het meer in Ylläsjärvi.",
+      "title": "Bars in Ylläs. Äkäslompolo, Ylläsjärvi en pistebars",
+      "description": "Waar u drinkt in Ylläs. Dorpspubs en een kelderclub in Äkäslompolo, pisterestaurants aan beide kanten, een grill aan het meer in Ylläsjärvi.",
       "h1": "Bars in Ylläs",
-      "tagline": "Twee bardorpen, Äkäslompolo en Ylläsjärvi, met pistepubs aan beide kanten: het adres vertelt u welke lijst de uwe is.",
-      "intro": "Ylläs heeft twee bardorpen en het adres verraadt aan welke kant u zit. In Äkäslompolo is Selvä Pyy aan Tunturintie 16 de pub van de dorpsbewoners en de skiërs, heeft Joiku Pub aan Jakolantie het grootste zonneterras van het dorp plus een karaokezaal, en is Los Lompolos aan Sivulantie de kleine cocktailkamer in het centrum. Drie zaken delen één adres aan Äkäsentie 10: Ravintola Pirtukirkko, de bar Takka ernaast en Pirtukellari Night Club een verdieping lager. Y1 Ski Pub aan Tunturintie 56 ligt aan dezelfde kant, vlak bij het vertrekpunt van de stoeltjeslift Aurinko-Express bij Aurinkokuru. In Ylläsjärvi zitten Ski pub Ala-Asema en Bistro Hissi allebei aan Iso-Ylläksentie 44, naast het dalstation van de gondel en de stoeltjeslift Ylläs Express, en de Bistro van Lapland Hotels Saaga staat op nummer 42. Bar Kaappi en Taiga Ylläs delen Vaeltajantie 2 aan de voet van de piste Ylläs Ski South, en Miilu Bar & Grill staat aan de oever van het meer Ylläsjärvi als onderdeel van Miilu Resort.",
+      "tagline": "Er zijn bars in twee dorpen, Äkäslompolo en Ylläsjärvi.",
+      "intro": "In Äkäslompolo vindt u Selvä Pyy, Joiku Pub en de kleine cocktailbar Los Lompolos. Äkäshotelli heeft een lobbybar, het dansrestaurant Pirtukirkko en de nachtclub Pirtukellari. In Ylläsjärvi vindt u Taiga, Bar Kaappi, Ala-Asema naast de gondellift en Miilu aan het meer. Tussen de dorpen hebt u een auto of taxi nodig.",
       "know": [
         "Aan het adres ziet u in welk dorp de bar ligt. Postcode 95970 is Äkäslompolo en 95980 is Ylläsjärvi.",
         "Aurinkoravintola en Bistro Hissi zijn alleen open als de liften draaien.",
-        "Hotelbars kunnen in de late herfst en in de lente dicht zijn. Cafe & Bar Routa sluit om 17:00 uur."
+        "Hotelbars kunnen in de late herfst en in de lente dicht zijn."
       ]
     },
     "saariselka": {
       "name": "Saariselkä",
       "at": "Saariselkä",
-      "title": "Bars in Saariselkä: dorpspubs, dans en een lounge op de top",
-      "description": "Waar u drinkt in Saariselkä: pubs in het dorpscentrum, een gastropub, een dansrestaurant en een noorderlichtlounge op de top van Kaunispää.",
+      "title": "Bars in Saariselkä. Dorpspubs, dans en een lounge op de top",
+      "description": "Waar u drinkt in Saariselkä. Pubs in het dorpscentrum, een gastropub, een dansrestaurant en een noorderlichtlounge op de top van Kaunispää.",
       "h1": "Bars in Saariselkä",
-      "tagline": "Het meeste drinken gebeurt in een handvol dorpsstraten, met één bar op de top van Kaunispää en één aan de langlaufloipe.",
-      "intro": "Saariselkä houdt zijn bars grotendeels bij elkaar in een paar dorpsstraten. Gastropub Giitu aan Revontulentie schenkt dagelijks speciaalbier tot 02 uur, met de keuken open tot 22 uur. Teerenpesä aan Saariseläntie is drie zaken onder één blokhutdak: een restaurant met Laplandse keuken, een sportpub met darts en pool, en een nachtclub met dansavonden voor paren en een discovloer. Verderop in dezelfde straat heeft Local Pub Panimo op nummer 10 een eigen heren- en damessauna, en Lobby Bar Takka op nummer 13 is de haardbar van Lapland Hotels Riekonlinna. Kaunis Jorma aan Kiveliöntie draait karaoke en gratis bingo op donderdag om 19:00 uur, Kieppi Kitchen & Bar aan Raitopolku opent zijn barhoek een paar uur voor de keuken, en Restaurant Pirtti en het dansrestaurant Siula delen het restaurantgebouw van Santa’s Hotel Tunturi aan Lutontie. Twee zaken liggen hoger, op Kaunispää: Restaurant Kaunis bij Star Arctic Hotel en het toprestaurant dat de Northern Lights Lounge wordt.",
+      "tagline": "In het dorp kunt u naar de meeste bars lopen.",
+      "intro": "In het dorp vindt u Gastropub Giitu, Teerenpesä, Local Pub Panimo en Kaunis Jorma. Teerenpesä heeft een pub en een nachtclub, en in de winter is de disco elke avond open tot 01:30 uur. Panimo is op vrijdag en zaterdag open tot 03:00 uur. Op Kaunispää vindt u de bar van Star Arctic Hotel en het restaurant op de top. Mettäbaari ligt in het bos langs de loipe.",
       "know": [
         "Mettäbaari ligt twee kilometer buiten het dorp. U kunt er lopend of op ski’s heen.",
         "Op de top van Kaunispää kunt u in de winter op woensdag- en zaterdagavond het noorderlicht bekijken. U hebt een kaartje nodig.",
@@ -1582,25 +993,24 @@
     "ruka": {
       "name": "Ruka",
       "at": "Ruka",
-      "title": "Bars in Ruka: pistebars, karaoke en livemuziek",
-      "description": "Waar u drinkt in Ruka: karaoke en livemuziek aan Rukankyläntie, een pistebar die alleen op ski's bereikbaar is en een hotelbar aan het meer.",
+      "title": "Bars in Ruka. Pistebars, karaoke en livemuziek",
+      "description": "Waar u drinkt in Ruka. Karaoke en livemuziek aan Rukankyläntie, een pistebar die alleen op ski's bereikbaar is en een hotelbar aan het meer.",
       "h1": "Bars in Ruka",
-      "tagline": "Zes van deze zaken staan aan één straat, Rukankyläntie, en naar nog één ervan loopt helemaal geen weg.",
-      "intro": "De barstraat van Ruka is Rukankyläntie, in Kuusamo, en zes zaken dragen dat adres. Restaurant Colorado zit op nummer 6 in het voetgangerscentrum, met biljart en een zonneterras, Hanki Baari op nummer 11 schenkt lokale bieren en boekt de hele winter door live-artiesten en dj's, Ravintola Zone op nummer 13 zegt meer dan 100 live-avonden per jaar te houden en laat de grill tot 04 uur draaien, en Scandic Rukahovi op nummer 15 herbergt twee ruimtes: de Lobby Bar en Bar Ihku, de karaokebar en nachtclub. Rinneravintola Piste staat op nummer 17, aan de voet van de voorste pistes. Vuosseli is het andere deel van Ruka met een eigen naam, en drie zaken plaatsen zichzelf daarin: Ski Booster aan Ahon Jussintie, CAMP Kitchen & Bar aan Bistrotie en Rukan Olkkari aan Jussinkuja. Vier zaken vallen buiten die twee: Rukatonttu, op 650 meter van het dorpscentrum aan het meer Talvijärvi; Monomesta, een terras onder de Pessari-pistes waar geen weg naartoe loopt; Rukan Salonki Ice Bar aan Salongintie; en Rukan keilahalli aan Rukatunturintie.",
+      "tagline": "De meeste bars liggen in het dorp aan de Rukankyläntie.",
+      "intro": "Aan de Rukankyläntie vindt u Colorado, Hanki Baari, Zone, Piste en de twee bars van Scandic Rukahovi. Bij Bar Ihku wordt karaoke gezongen, en de nachtclub is in het weekend open. In Vuosseli vindt u Ski Booster, CAMP Kitchen & Bar en Olkkari. Monomesta is alleen op ski’s of met een snowboard te bereiken. De ijsbar en Rukatonttu liggen aan meren buiten het dorp.",
       "know": [
         "Er gaat geen weg naar Monomesta. U hebt een skipas nodig en moet weer naar beneden skiën, dus drink met mate.",
-        "Voor sommige concerten hebt u een kaartje nodig. De prijs staat op de website van de bar.",
-        "Ski Booster en de bowlingbaan zijn op maandag en dinsdag dicht."
+        "Voor sommige concerten hebt u een kaartje nodig. De prijs staat op de website van de bar."
       ]
     },
     "luosto": {
       "name": "Luosto",
       "at": "Luosto",
-      "title": "Bars in Luosto: één nachtclub, dansavonden en een barhut",
-      "description": "Waar u drinkt in Luosto: de hotelnachtclub en Rumpu Bar aan Luostontie, een pub in het winkelcentrum, een barhut en dansavonden met kaartverkoop.",
+      "title": "Bars in Luosto. Eén nachtclub, dansavonden en een barhut",
+      "description": "Waar u drinkt in Luosto. De hotelnachtclub en Rumpu Bar aan Luostontie, een pub in het winkelcentrum, een barhut en dansavonden met kaartverkoop.",
       "h1": "Bars in Luosto",
-      "tagline": "Het dorp heeft één nachtclub, en de dansorkesten spelen live in een blokhutrestaurant op ongeveer 300 meter van Lapland Hotels Luostotunturi.",
-      "intro": "Zeven plekken in Luosto schenken drank. Lapland Hotels Luostotunturi aan Luostontie 1 herbergt twee zaken: Nightclub Karhu, door het hotel de enige nachtclub van het dorp genoemd, en Rumpu Bar, naast restaurant Bistro en toegankelijk voor honden. Keloravintola, het blokhutrestaurant met 220 zitplaatsen, staat op ongeveer 300 meter van datzelfde hotel en gaat voor het publiek open op dansavonden met kaartverkoop en live orkesten. Restaurant Punakettu aan Luostontie 4 zit in het winkelcentrum en noemt zichzelf restaurant en pub, met een afdeling van een lokale ambachtelijke brouwerij en Teerenpeli-whisky's op de kaart. Restaurant Aurora aan Luppokeino 1 hoort bij Santa's Hotel Aurora, op loopafstand van het dorpscentrum, en het hotel noemt een lobbybar bij zijn horecadiensten. Restaurant Vaisko aan Hartsutie 1 ontvangt gasten ook als die alleen iets komen drinken. Aarnikota ligt apart: een Laplandse hut aan Kerotie 10 in Aarniluosto, op ongeveer 1,5 km van het centrum, te bereiken te voet, op ski's, op sneeuwschoenen of met de auto.",
+      "tagline": "Een klein dorp met één nachtclub en een houten hut (kota) in het bos.",
+      "intro": "In Lapland Hotels Luostotunturi vindt u nachtclub Karhu en Rumpu Bar. Dansavonden worden gehouden in een blokhutrestaurant bij het hotel. In het winkelcentrum zit Punakettu, een restaurant en pub. Bij Vaisko kunt u ook terecht voor alleen een drankje. Santa's Hotel Aurora heeft een lobbybar. Aarnikota is een houten hut in het bos, ongeveer 1,5 kilometer verderop.",
       "know": [
         "Sommige zaken zijn in de herfst en de lente dicht. Bel voordat u gaat.",
         "Karaoke bij Karhu is gratis. Voor bands en dansavonden hebt u een kaartje nodig.",
@@ -1610,25 +1020,24 @@
     "pyha": {
       "name": "Pyhä",
       "at": "Pyhä",
-      "title": "Bars in Pyhä: pistepubs, een wijnbar op de top en karaoke",
-      "description": "Waar u drinkt in Pyhä: een pistepub bij de familiepiste, een wijnbar op de top en een sportbar met karaoke, het hele jaar open. Tijden en adressen.",
+      "title": "Bars in Pyhä. Pistepubs, een wijnbar op de top en karaoke",
+      "description": "Waar u drinkt in Pyhä. Een pistepub bij de familiepiste, een wijnbar op de top en een sportbar met karaoke, het hele jaar open. Tijden en adressen.",
       "h1": "Bars in Pyhä",
-      "tagline": "Zes bars rond één skigebied, en de wijnbar zit boven op de fjäll.",
-      "intro": "De zes bars van Pyhä liggen in Pyhätunturi. Twee ervan staan naast een hotel: Mesta, een bar met terras midden tussen de pistes naast Hotel Kultakero, en CAMP Kitchen & Bar PYHÄ aan Kultakeronkatu 21 naast Hotel Pyhätunturi, waar panoramaramen uitkijken op de fjällen. In dezelfde straat, op nummer 4, zit Sport Bar Pyhä in het winkelcentrum van Pyhä, met een pooltafel, karaoke en de sportzenders van Viaplay. Restaurant Huttuhippu staat aan Ukonhattu 1, naast de familiepiste, en zijn Huttu-Pub krijgt de naam de grootste bierkaart van het skigebied te hebben. Hanki Baari Pyhä zit aan Pohjoisrinteentie 1, aan de voet van de North Slopes, en is gesloten tot december 2026. De zesde ligt helemaal niet op straatniveau: Pyhä Dreams Wine Bar zit in een hut op de top van Pyhätunturi, bereikbaar met de panoramalift.",
+      "tagline": "Zes bars, waarvan één op de top van de fjäll.",
+      "intro": "Onder aan de pistes liggen Huttuhippu en Hanki Baari, en Mesta ligt midden tussen de pistes. Sport Bar Pyhä zit in het winkelcentrum en is het hele jaar open. CAMP Kitchen & Bar ligt naast Hotel Pyhätunturi. Wijnbar Pyhä Dreams ligt op de top van de fjäll, en u komt er met de panoramalift.",
       "know": [
         "Bij Hanki Baari is de leeftijdsgrens 18 na 21:00 uur, tenzij er een ouder bij is. Bij concerten is die altijd 18.",
-        "Huttuhippu is open van 13–22, CAMP van 16–21 en Sport Bar van 17–24 uur. De rest wisselt.",
         "Boek de wijnproeverij vooraf. De skipas koopt u apart."
       ]
     },
     "iso-syote": {
       "name": "Iso-Syöte",
       "at": "Iso-Syöte",
-      "title": "Bars in Iso-Syöte: pistepub, après-ski en een bar op de top",
-      "description": "Waar u drinkt in Iso-Syöte: een pub en hotelbar aan Romekievarintie, een après-skibistro bij de achterste liften, een toprestaurant. Adressen en menu's.",
+      "title": "Bars in Iso-Syöte. Pistepub, après-ski en een bar op de top",
+      "description": "Waar u drinkt in Iso-Syöte. Een pub en hotelbar aan Romekievarintie, een après-skibistro bij de liften aan de achterkant, een toprestaurant. Adressen en menu's.",
       "h1": "Bars in Iso-Syöte",
-      "tagline": "Hier is geen barstraat: elke zaak hangt aan een hotel, een piste of een supermarkt, en twee van de vijf staan boven op een fjäll.",
-      "intro": "Het drinken op Iso-Syöte hangt aan de hotels, de pistes en één supermarkt, en de postadressen luiden Syöte of Pudasjärvi. Twee van de vijf zitten aan Romekievarintie, aan de voet van de voorste pistes: TunturiPUB op nummer 1, dat een pand deelt met de supermarkt Tunturi Market en gezelschapsspellen in de hoek heeft liggen, en Bistoria op nummer 4, het restaurant van KIDE Hotel, met wijn per glas vanaf EUR 8,80. TunturiPUB staat een paar tientallen meters van het hotel, dus die twee liggen op korte loopafstand van elkaar. Pärjä Ski Bistro ligt aan de andere kant, bij de achterste pistes aan Takarinteentie 4, pal naast de liften, met een terras dat de avondzon in het voorjaar vangt. Ravintola Hilltop ligt nog hoger: 200 zitplaatsen op de bovenste verdieping van het Hilltop Hotel op de top, waar dezelfde zaal van 10:30 tot 18:00 uur als Cafe Hilltop draait. Restaurant Kotva staat op een andere fjäll, boven op Pikku-Syöte aan Syötekeskuksentie 126, met drie gangen voor EUR 59.",
+      "tagline": "De bars zijn in hotels en op de pistes.",
+      "intro": "TunturiPUB en Bistoria liggen naast elkaar onder aan de voorste pistes. Pärjä Ski Bistro ligt op de achterste pistes, naast de liften. Hilltop zit in het hotel op de top van Iso-Syöte. Kotva ligt op een andere fjäll, op de top van Pikku-Syöte.",
       "know": [
         "Kotva is maar een deel van het jaar open. Reserveer een tafel en laat de dag vooraf bevestigen.",
         "TunturiPUB is op maandag en dinsdag dicht. Pärjä zet de openingstijden op Facebook.",
@@ -1638,16 +1047,33 @@
     "salla": {
       "name": "Salla",
       "at": "Salla",
-      "title": "Bars in Salla: pubs in het skigebied, karaoke en late uren",
-      "description": "Waar u drinkt in Salla: twee bars in het skigebied, een karaokepub aan Hautajärventie en een dorpspub in Vallovaara. Tijden en adressen.",
+      "title": "Bars in Salla. Pubs in het skigebied, karaoke en late uren",
+      "description": "Waar u drinkt in Salla. Twee bars in het skigebied, een karaokepub aan Hautajärventie en een dorpspub in Vallovaara. Tijden en adressen.",
       "h1": "Bars in Salla",
-      "tagline": "Drie van de vier bars hier draaien karaoke, en maar één van die drie zit op de fjäll.",
-      "intro": "Salla valt in twee delen uiteen. Twee van de bars liggen op de fjäll: Papana Pupi is de huispub van Sallatunturin Tuvat in Sallatunturi, Hangasjärventie 1, in hetzelfde gebouw als de receptie en Restaurant Kiela, en aan de muren hangen wedstrijdshirts en sticks van Finse ijshockeyspelers. Keloravintola, een blokhutrestaurant aan Revontulentie 9, staat aan de voet van de voorste pistes van Salla Ski Resort, heeft een volledige drankvergunning, een zonnig terras en après-ski. De andere twee zijn Ravintola Sallan Maja en Evakko Pub. Sallan Maja, aan Hautajärventie 32, draait overdag een lunch- en à-la-cartekeuken en 's avonds laat zijn eigen pub, Majan Pubi, met karaoke, gezelschapsspellen en K-18 vanaf 22:00 uur. Evakko Pub is de pub van Kairalan Kievari in het dorp Vallovaara, Vallovaarantie 209, in een oud lagereschoolgebouw, met darts en biljart in de spelkamer.",
+      "tagline": "In drie van de vier bars wordt karaoke gezongen.",
+      "intro": "Twee bars liggen bij de fjäll. Papana Pupi zit bij Sallatunturin Tuvat, en Keloravintola ligt onder aan de pistes. Sallan Maja in het dorp heeft overdag lunch en in het weekend karaoke. Evakko Pub zit in een oude school in het dorp Vallovaara.",
       "know": [
         "De pub van Sallan Maja is open op vrijdag en zaterdag. Bel om de tijd te controleren, want op de pagina’s staan verschillende tijden.",
         "Bel Evakko Pub voordat u gaat. De pub is niet altijd open.",
         "Ook Luosto heeft een Keloravintola. Die in Salla is op Revontulentie 9."
       ]
     }
+  },
+  "ui": {
+    "open": "Open",
+    "closed": "Gesloten",
+    "everyDay": "Elke dag",
+    "until": "tot en met {{date}}",
+    "season": "Seizoen",
+    "address": "Adres",
+    "ticket": "Kaartje",
+    "child": "Kind",
+    "temperature": "Binnen",
+    "tour": "Rondleiding",
+    "closeMenu": "Menu sluiten",
+    "hoursRead": "De openingstijden zijn op {{date}} overgenomen van de eigen websites van de bars. Op feestdagen kunnen ze anders zijn, dus controleer ze voordat u gaat.",
+    "serving": "In Finland wordt er meestal tot 01:30 uur alcohol geschonken, en met verlengde openingstijd uiterlijk tot 04:00 uur.",
+    "ratingsRead": "De beoordelingen komen van Google, gelezen op {{date}}.",
+    "holiday": "Feestdag, controleer de openingstijden"
   }
 }

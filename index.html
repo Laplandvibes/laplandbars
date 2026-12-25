@@ -5,7 +5,7 @@
     <script>
       (function () {
         try {
-          var T = {"en":"LaplandBars: Best Bars, Pubs & Ice Bars in Finnish Lapland","fi":"LaplandBars: Lapin parhaat baarit, pubit ja jääbaarit","de":"LaplandBars: Bars, Pubs & Eisbars in Finnisch-Lappland","ja":"LaplandBars：フィンランド・ラップランドの最高のバー、パブ、アイスバー","es":"LaplandBars: los mejores bares, pubs y bares de hielo de la Laponia finlandesa","pt-br":"LaplandBars: os melhores bares, pubs e bares de gelo da Lapônia finlandesa","zh-cn":"LaplandBars：芬兰拉普兰最佳酒吧、酒馆与冰吧","kr":"LaplandBars: 핀란드 라플란드 최고의 바, 펍, 아이스 바","fr":"Bars en Laponie : pubs, bars de glace et après-ski","it":"LaplandBars: i migliori bar, pub e ice bar della Lapponia finlandese","nl":"LaplandBars: beste bars, pubs en ijsbars in Fins Lapland","sv":"LaplandBars: de bästa barerna, pubarna och isbarerna i finska Lappland"};
+          var T = {"en":"Lapland Bars in Rovaniemi and Levi, Pubs and Ice Bars","fi":"Baarit Lapissa, Levi, Rovaniemi ja after ski","de":"Bars in Lappland, Pubs, Eisbars und Après-Ski in Levi","ja":"フィンランド・ラップランドのバー、パブとアイスバー","es":"Bares en Laponia, pubs, bares de hielo y après-ski","pt-br":"Bares na Lapônia, pubs, bares de gelo e après-ski","zh-cn":"拉普兰酒吧指南，酒馆、冰吧与滑雪后聚会","kr":"라플란드의 바, 펍과 아이스 바, 애프터 스키","fr":"Bars en Laponie, pubs, bars de glace et après-ski","it":"Bar in Lapponia, pub, ice bar e après-ski","nl":"Bars in Lapland, pubs, ijsbars en après-ski","sv":"Barer i Lappland, pubar, isbarer och afterski i Levi"};
           var path = location.pathname || '/';
           var map = { fi: 'fi', de: 'de', ja: 'ja', es: 'es', br: 'pt-br', cn: 'zh-cn', kr: 'kr', fr: 'fr', it: 'it', nl: 'nl', sv: 'sv' };
           var loc = 'en';
@@ -16,7 +16,7 @@
           // reitti kantaa yha kuoren EN-oletusta (= esirenderoimaton reitti). Vertailu tehdaan
           // readyState 'interactive' -hetkella, kun title-elementti on jasennetty.
           // Lahde: scripts/lib/otsikkovartija.mjs, ala muokkaa kasin.
-          var oletus = "Lapland Bars: Where Finland's North Drinks";
+          var oletus = "Lapland Bars in Rovaniemi and Levi, Pubs and Ice Bars";
           var aseta = function () {
             try {
               var nyt = (document.title || '').trim();
@@ -84,37 +84,30 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!-- Favicons / app icons -->
-    <title>Lapland Bars: Where Finland's North Drinks</title>
-    <meta name="description" content="Hand-picked bars, pubs, ice bars and après-ski in Rovaniemi, Levi, Ylläs and Saariselkä. Plus Arctic cocktails, craft beer and how Finns actually drink." />
+    <title>Lapland Bars in Rovaniemi and Levi, Pubs and Ice Bars</title>
+    <meta name="description" content="Bars, pubs, breweries, ice bars and après-ski in Lapland, town by town. Opening hours, ratings and a map. Rovaniemi, Levi, Ylläs, Saariselkä and more." />
     <!-- No static canonical here: PageSeo owns rel=canonical client-side and the
          prerenderer injects the per-route canonical into every static page. -->
     <meta name="robots" content="index, follow, max-image-preview:large" />
     <meta name="author" content="LaplandVibes editorial team" />
 
-    <!-- Home hero image, home pages only: same season rule and AVIF ladder as the hero's picture element
-         (phones 800/1200, desktop 1920/2400). Literal URLs so the build versions them like the srcset. -->
+    <!-- Etusivun ensimmäinen kuva vain etusivuilla: samat osoitteet ja sizes kuin kuvan picture-elementissä (HeroKylat.tsx, kuvat.ts etu-rovaniemi). -->
     <script>
       (function () {
         var p = location.pathname.replace(/\/+$/, '');
         if (p !== '' && !/^\/(fi|de|ja|es|br|cn|kr|fr|it|nl|sv)$/.test(p)) return;
-        var m = new Date().getMonth() + 1;
-        var h = m >= 5 && m <= 9
-          ? { phone: '/images/drive/heroMain-summer-800.avif 800w, /images/drive/heroMain-summer-1200.avif 1200w', desk: '/images/drive/heroMain-summer-1200.avif 1200w, /images/drive/heroMain-summer-1536.avif 1536w' }
-          : { phone: '/images/drive/heroMain-800.avif 800w, /images/drive/heroMain-1200.avif 1200w', desk: '/images/drive/heroMain-1920.avif 1920w, /images/drive/heroMain-2400.avif 2400w' };
         var l = document.createElement('link');
         l.rel = 'preload';
         l.as = 'image';
         l.type = 'image/avif';
         l.fetchPriority = 'high';
-        l.setAttribute('imagesrcset', window.matchMedia('(max-width: 767px)').matches ? h.phone : h.desk);
-        l.setAttribute('imagesizes', '100vw');
+        l.setAttribute('imagesrcset', '/images/uusi/etu-rovaniemi-640.avif 640w, /images/uusi/etu-rovaniemi-960.avif 960w, /images/uusi/etu-rovaniemi-1600.avif 1600w, /images/uusi/etu-rovaniemi-2560.avif 2560w');
+        l.setAttribute('imagesizes', '(min-width: 1024px) 120vw, 100vw');
         document.head.appendChild(l);
       })();
     </script>
 
     <!-- DNS warmup for hot third parties -->
-    <link rel="preconnect" href="https://lh3.googleusercontent.com" crossorigin />
-    <link rel="dns-prefetch" href="https://lh3.googleusercontent.com" />
     <link rel="preconnect" href="https://go.laplandvibes.com" />
 
     <!-- Evästelupa ja sen takana olevat mittaukset. Rakennus kirjoittaa ne seuraavan merkin kohdalle tiedostoista src/evasteasetukset.ts
@@ -125,12 +118,12 @@
     <!-- Open Graph / WhatsApp / Social -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="LaplandBars" />
-    <meta property="og:title" content="Lapland Bars: Where Finland's North Drinks" />
-    <meta property="og:description" content="Hand-picked bars, pubs, ice bars and après-ski in Rovaniemi, Levi, Ylläs and Saariselkä. Plus Arctic cocktails, craft beer and how Finns actually drink." />
+    <meta property="og:title" content="Lapland Bars in Rovaniemi and Levi, Pubs and Ice Bars" />
+    <meta property="og:description" content="Bars, pubs, breweries, ice bars and après-ski in Lapland, town by town. Opening hours, ratings and a map. Rovaniemi, Levi, Ylläs, Saariselkä and more." />
     <meta property="og:url" content="https://laplandbars.com/" />
     <meta property="og:locale" content="en_US" />
     <meta name="twitter:site" content="@laplandvibes" />
-    <meta name="twitter:title" content="Lapland Bars: Where Finland's North Drinks" />
+    <meta name="twitter:title" content="Lapland Bars in Rovaniemi and Levi, Pubs and Ice Bars" />
     <!-- Google Search Console verification — replace content value with your GSC HTML tag -->
     <!-- <meta name="google-site-verification" content="REPLACE_WITH_GSC_VERIFICATION_CODE" /> -->
 
@@ -189,21 +182,14 @@
     <link rel="alternate icon" href="/favicon.ico?v=20261114" sizes="32x32" type="image/png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=20261114" sizes="180x180" />
     <link rel="manifest" href="/site.webmanifest" />
-    <meta name="theme-color" content="#0F172A" />
+    <meta name="theme-color" content="#002F6C" />
     <meta name="apple-mobile-web-app-title" content="LaplandBars" />
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <!-- Umami Cloud — cookieless analytics, no consent gate needed (writes nothing to the browser) -->
     <script async src="https://cloud.umami.is/script.js" data-website-id="c6dbd890-1ef5-4d57-8f11-e6b1a80fcff9" data-domains="laplandbars.com,www.laplandbars.com" data-exclude-hash="true"></script>
-      <!-- Self-hosted heading + body faces. Without these the browser cannot
-         discover the fonts until the bundled CSS has parsed, which guarantees a
-         visible pass in the fallback sans (33 % wider than Bebas). crossorigin is
-         required even same-origin — fonts are fetched in CORS mode and a preload
-         without it downloads the file twice. -->
-    <link rel="preload" as="font" type="font/woff2" crossorigin
-          href="/fonts/v16-JTUSjIg69CK48gW7PXoo9Wlhyw.woff2" />
-    <link rel="preload" as="font" type="font/woff2" crossorigin
-          href="/fonts/v17-rP2Hp2ywxg089UriCZOIHQ.woff2" />
+    <!-- Sivuston ainoa fontti omalta palvelimelta. crossorigin tarvitaan myös samalta palvelimelta, muuten tiedosto ladataan kahdesti. -->
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="/fonts/SchibstedGrotesk-latin.woff2" />
   </head>
   <body>
     <div id="root"></div>

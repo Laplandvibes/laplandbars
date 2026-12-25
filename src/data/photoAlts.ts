@@ -1,38 +1,12 @@
 import type { Locale } from '../i18n/config';
 
 /**
- * Valokuvien altit lukijan kielellä (gate:a11y-nimet, 24.10.2026).
- *
- * `photoCredits.ts`:n `alt` on englanninkielinen lähde; ennen tätä taulua ruudunlukija luki
- * sen englanniksi kaikilla 12 kielellä. Avain = englanninkielinen alt sellaisenaan, joten
- * kuitin muuttaminen ilman tämän taulun päivitystä putoaa englantiin eikä kaadu. Käännös
- * kuvaa vain sitä, minkä englanninkielinen alt jo sanoo. Paikkojen nimet (Wanha Mestari,
- * Zero Point, Chalet Ruka Peak) ovat nimiä eivätkä käänny.
+ * Valokuvien altit lukijan kielellä (gate:a11y-nimet, 24.10.2026). Avain on englanninkielinen alt tiedostossa kuvat.ts. Kun kuvan aihe on paikka,
+ * alt on paikan nimi, joka on sama kaikilla kielillä, eikä sitä ole tässä.
  */
 type Alts = Record<Exclude<Locale, 'en'>, string>;
 
-/**
- * Etusivun kesähero (`heroMain-summer.webp`, touko–syyskuu) on tekoälykuvitus ilman krediittiä, joten sen
- * alt tulee tästä varatekstistä. Ennen 15.11.2026 se oli "Bar in Finnish Lapland" englanniksi kaikilla
- * 12 kielellä. Kuvaus kertoo vain sen, mitä kuvassa näkyy, eikä nimeä oikeaa paikkaa (kuvitus).
- * Tunturi verkoston sanaston mukaan (GLOSSARY-TIER3: fjäll, pt-BR monte, ja フェル, ko 펠, zh 山丘).
- */
-export const SUMMER_HERO_ALT = 'A terrace bar on a fellside at dusk, string lights over the counter and a candle on a wooden table';
-
 export const PHOTO_ALTS: Record<string, Alts> = {
-  [SUMMER_HERO_ALT]: {
-    fi: 'Terassibaari tunturin rinteellä iltahämärässä, tiskin yllä valosarja ja puupöydällä kynttilä',
-    sv: 'Terrassbar på en fjällsluttning i skymningen, ljusslinga över disken och ett ljus på ett träbord',
-    de: 'Terrassenbar am Hang eines Fjälls in der Dämmerung, Lichterkette über dem Tresen und eine Kerze auf einem Holztisch',
-    es: 'Bar con terraza en la ladera de un fjäll al anochecer, guirnalda de luces sobre la barra y una vela en una mesa de madera',
-    fr: 'Bar en terrasse sur un versant de fjäll au crépuscule, guirlande lumineuse au-dessus du comptoir et bougie sur une table en bois',
-    it: 'Bar con terrazza su un pendio del fjäll al crepuscolo, catena di luci sopra il bancone e candela su un tavolo di legno',
-    nl: 'Terrasbar op de helling van een fjäll in de schemering, lichtsnoer boven de bar en een kaars op een houten tafel',
-    'pt-BR': 'Bar com terraço na encosta de um monte ao entardecer, cordão de luzes sobre o balcão e uma vela em uma mesa de madeira',
-    ja: '夕暮れのフェルの斜面にあるテラスバー、カウンターの上の電飾と木のテーブルの上のキャンドル',
-    ko: '해 질 녘 펠 비탈의 테라스 바, 카운터 위의 전구 장식과 나무 테이블 위의 촛불',
-    'zh-CN': '黄昏时分山丘斜坡上的露台酒吧，吧台上方的串灯和木桌上的一支蜡烛',
-  },
   'A Blue Lagoon cocktail made with vodka and blue curaçao': {
     fi: 'Blue Lagoon -drinkki, jossa on vodkaa ja blue curaçaota',
     sv: 'En Blue Lagoon-drink med vodka och blå curaçao',
@@ -58,19 +32,6 @@ export const PHOTO_ALTS: Record<string, Alts> = {
     ja: '葉のあいだで熟しかけたクラウドベリー',
     ko: '잎 사이에서 거의 익은 클라우드베리',
     'zh-CN': '叶间一颗快要成熟的云莓',
-  },
-  'An ice bar counter engraved with a fox beside a lit snow sculpture in the LumiLinna SnowCastle in Kemi': {
-    fi: 'Kettukaiverruksella koristeltu jäätiski valaistun lumiveistoksen vieressä Kemin LumiLinnassa',
-    sv: 'En isbardisk med en ingraverad räv bredvid en upplyst snöskulptur i snöslottet LumiLinna i Kemi',
-    de: 'Eine Eisbar-Theke mit eingraviertem Fuchs neben einer beleuchteten Schneeskulptur im Schneeschloss LumiLinna in Kemi',
-    es: 'Una barra de hielo con un zorro grabado junto a una escultura de nieve iluminada en el castillo de nieve LumiLinna de Kemi',
-    fr: 'Un comptoir de bar de glace gravé d’un renard, à côté d’une sculpture de neige éclairée, au château de neige LumiLinna à Kemi',
-    it: 'Un bancone di ghiaccio con una volpe incisa accanto a una scultura di neve illuminata nel castello di neve LumiLinna a Kemi',
-    nl: 'Een ijsbar met een ingegraveerde vos naast een verlichte sneeuwsculptuur in het sneeuwkasteel LumiLinna in Kemi',
-    'pt-BR': 'Um balcão de bar de gelo com uma raposa gravada ao lado de uma escultura de neve iluminada no castelo de neve LumiLinna, em Kemi',
-    ja: 'ケミの雪の城「ルミリンナ」で、ライトアップされた雪像の隣にあるキツネを彫った氷のバーカウンター',
-    ko: '케미의 눈 성 루미린나에서 조명을 받은 눈 조각 옆, 여우가 새겨진 얼음 바 카운터',
-    'zh-CN': '凯米 LumiLinna 雪堡内，灯光映照的雪雕旁刻有狐狸图案的冰吧台',
   },
   'Blue wooden doors to the snow hotel rooms along a carved snow corridor in the LumiLinna SnowCastle in Kemi': {
     fi: 'Lumihotellin huoneiden siniset puuovet veistetyn lumikäytävän varrella Kemin LumiLinnassa',
@@ -111,19 +72,6 @@ export const PHOTO_ALTS: Record<string, Alts> = {
     ko: '바 카운터 위 민트와 라임을 곁들인 알록달록한 칵테일',
     'zh-CN': '吧台上点缀薄荷和青柠的彩色鸡尾酒',
   },
-  'Hotel On-Piste at the Ylläs ski resort on a March evening': {
-    fi: 'Hotel On-Piste Ylläksen hiihtokeskuksessa maaliskuun iltana',
-    sv: 'Hotel On-Piste vid skidorten Ylläs en kväll i mars',
-    de: 'Das Hotel On-Piste im Skigebiet Ylläs an einem Märzabend',
-    es: 'El Hotel On-Piste en la estación de esquí de Ylläs una tarde de marzo',
-    fr: 'L’hôtel On-Piste à la station de ski d’Ylläs, un soir de mars',
-    it: 'L’Hotel On-Piste nel comprensorio sciistico di Ylläs in una sera di marzo',
-    nl: 'Hotel On-Piste in skigebied Ylläs op een avond in maart',
-    'pt-BR': 'O Hotel On-Piste na estação de esqui de Ylläs, numa noite de março',
-    ja: '3月の夕方、ユッラス・スキーリゾートのHotel On-Piste',
-    ko: '3월 저녁, 윌래스 스키 리조트의 Hotel On-Piste',
-    'zh-CN': '三月傍晚，于拉斯滑雪场的 Hotel On-Piste',
-  },
   'Kero Ale, Lapin Amber Lager and Aihki Dark Lager, the first beers of Lapin Panimo': {
     fi: 'Kero Ale, Lapin Amber Lager ja Aihki Dark Lager, Lapin Panimon ensimmäiset oluet',
     sv: 'Kero Ale, Lapin Amber Lager och Aihki Dark Lager, de första ölen från Lapin Panimo',
@@ -163,100 +111,21 @@ export const PHOTO_ALTS: Record<string, Alts> = {
     ko: '8월 말 숲 바닥에 잘 익은 링곤베리',
     'zh-CN': '八月下旬林地上成熟的越橘',
   },
-  'Skiers outside the Chalet Ruka Peak ice bar by the slopes in Ruka': {
-    fi: 'Laskettelijoita Chalet Ruka Peakin jääbaarin edessä rinteiden vieressä Rukalla',
-    sv: 'Skidåkare utanför isbaren Chalet Ruka Peak vid backarna i Ruka',
-    de: 'Skifahrer vor der Eisbar Chalet Ruka Peak an den Pisten in Ruka',
-    es: 'Esquiadores frente al bar de hielo Chalet Ruka Peak, junto a las pistas de Ruka',
-    fr: 'Skieurs devant le bar de glace Chalet Ruka Peak, au pied des pistes de Ruka',
-    it: 'Sciatori davanti al bar di ghiaccio Chalet Ruka Peak, accanto alle piste di Ruka',
-    nl: 'Skiërs voor de ijsbar Chalet Ruka Peak bij de pistes in Ruka',
-    'pt-BR': 'Esquiadores em frente ao bar de gelo Chalet Ruka Peak, junto às pistas de Ruka',
-    ja: 'ルカのゲレンデ脇にあるアイスバー、Chalet Ruka Peakの前のスキーヤーたち',
-    ko: '루카 슬로프 옆 아이스 바 Chalet Ruka Peak 앞의 스키어들',
-    'zh-CN': '鲁卡雪道旁冰吧 Chalet Ruka Peak 门前的滑雪者',
-  },
-  'Skiers outside the Zero Point bar in Levi village centre in winter': {
-    fi: 'Laskettelijoita Zero Point -baarin edessä Levin kylänkeskustassa talvella',
-    sv: 'Skidåkare utanför baren Zero Point i Levis bycentrum på vintern',
-    de: 'Skifahrer im Winter vor der Bar Zero Point im Ortszentrum von Levi',
-    es: 'Esquiadores frente al bar Zero Point en el centro del pueblo de Levi en invierno',
-    fr: 'Skieurs devant le bar Zero Point, au centre du village de Levi, en hiver',
-    it: 'Sciatori davanti al bar Zero Point nel centro del villaggio di Levi in inverno',
-    nl: 'Skiërs voor de bar Zero Point in het dorpscentrum van Levi in de winter',
-    'pt-BR': 'Esquiadores em frente ao bar Zero Point, no centro da vila de Levi, no inverno',
-    ja: '冬、レヴィの村の中心にあるバー、Zero Pointの前のスキーヤーたち',
-    ko: '겨울, 레비 마을 중심가의 바 Zero Point 앞 스키어들',
-    'zh-CN': '冬日列维村中心 Zero Point 酒吧门前的滑雪者',
-  },
-  'Snowy fell landscape seen from Kaunispää in Saariselkä on a February morning': {
-    fi: 'Luminen tunturimaisema Saariselän Kaunispäältä helmikuun aamuna',
-    sv: 'Snöigt fjällandskap sett från Kaunispää i Saariselkä en februarimorgon',
-    de: 'Verschneite Fjelllandschaft vom Kaunispää in Saariselkä aus an einem Februarmorgen',
-    es: 'Paisaje de montes nevados visto desde Kaunispää, en Saariselkä, una mañana de febrero',
-    fr: 'Paysage de fjells enneigés vu depuis le Kaunispää à Saariselkä, un matin de février',
-    it: 'Paesaggio di monti innevati visto dal Kaunispää a Saariselkä in una mattina di febbraio',
-    nl: 'Besneeuwd fjelllandschap gezien vanaf de Kaunispää in Saariselkä op een februariochtend',
-    'pt-BR': 'Paisagem de montes nevados vista do Kaunispää, em Saariselkä, numa manhã de fevereiro',
-    ja: '2月の朝、サーリセルカのカウニスパーから見た雪の丘陵',
-    ko: '2월 아침 사리셀카의 카우니스패에서 본 눈 덮인 구릉 풍경',
-    'zh-CN': '二月清晨从萨里色尔卡的考尼斯帕山眺望的雪原丘陵',
-  },
-  'The bar counter of pub Wanha Mestari in Tornio, with lonkero and karaoke nights chalked above it': {
-    fi: 'Tornion Wanha Mestari -pubin baaritiski, jonka yläpuolelle on liidulla kirjoitettu lonkero ja karaokeillat',
-    sv: 'Bardisken på puben Wanha Mestari i Torneå, med lonkero och karaokekvällar skrivna med krita ovanför',
-    de: 'Die Theke des Pubs Wanha Mestari in Tornio, darüber mit Kreide angeschrieben: Lonkero und Karaoke-Abende',
-    es: 'La barra del pub Wanha Mestari en Tornio, con el lonkero y las noches de karaoke escritos con tiza encima',
-    fr: 'Le comptoir du pub Wanha Mestari à Tornio, avec le lonkero et les soirées karaoké écrits à la craie au-dessus',
-    it: 'Il bancone del pub Wanha Mestari a Tornio, con il lonkero e le serate karaoke scritti col gesso sopra',
-    nl: 'De bar van pub Wanha Mestari in Tornio, met lonkero en karaokeavonden erboven met krijt aangegeven',
-    'pt-BR': 'O balcão do pub Wanha Mestari, em Tornio, com o lonkero e as noites de karaokê escritos a giz acima',
-    ja: 'トルニオのパブ、Wanha Mestariのバーカウンター。上にチョークでロンケロとカラオケナイトの案内',
-    ko: '토르니오 펍 Wanha Mestari의 바 카운터, 위에는 분필로 롱케로와 노래방의 밤 안내가 적혀 있다',
-    'zh-CN': '托尔尼奥 Wanha Mestari 酒吧的吧台，上方用粉笔写着 lonkero 和卡拉 OK 之夜',
-  },
-  'The bar counter of pub Wanha Mestari on Koskikatu in Rovaniemi, with the draught beer board and a portrait of Hemingway on the wall': {
-    fi: 'Rovaniemen Koskikadun Wanha Mestari -pubin baaritiski, seinällä hanaoluttaulu ja Hemingwayn muotokuva',
-    sv: 'Bardisken på puben Wanha Mestari på Koskikatu i Rovaniemi, med fatöltavlan och ett porträtt av Hemingway på väggen',
-    de: 'Die Theke des Pubs Wanha Mestari in der Koskikatu in Rovaniemi, mit der Fassbiertafel und einem Hemingway-Porträt an der Wand',
-    es: 'La barra del pub Wanha Mestari en la calle Koskikatu de Rovaniemi, con la pizarra de cervezas de barril y un retrato de Hemingway en la pared',
-    fr: 'Le comptoir du pub Wanha Mestari, rue Koskikatu à Rovaniemi, avec le tableau des bières pression et un portrait d’Hemingway au mur',
-    it: 'Il bancone del pub Wanha Mestari in Koskikatu a Rovaniemi, con la lavagna delle birre alla spina e un ritratto di Hemingway alla parete',
-    nl: 'De bar van pub Wanha Mestari aan de Koskikatu in Rovaniemi, met het tapbierbord en een portret van Hemingway aan de muur',
-    'pt-BR': 'O balcão do pub Wanha Mestari, na Koskikatu, em Rovaniemi, com o quadro de chope e um retrato de Hemingway na parede',
-    ja: 'ロヴァニエミのコスキカトゥにあるパブ、Wanha Mestariのバーカウンター。壁に生ビールのボードとヘミングウェイの肖像',
-    ko: '로바니에미 코스키카투의 펍 Wanha Mestari 바 카운터, 벽에는 생맥주 보드와 헤밍웨이 초상화',
-    'zh-CN': '罗瓦涅米 Koskikatu 街 Wanha Mestari 酒吧的吧台，墙上挂着生啤酒单和海明威肖像',
-  },
-  'The slope-side ice bar on the Masto hill in Ruka': {
-    fi: 'Rinteen vieressä oleva jääbaari Rukan Mastolla',
-    sv: 'Isbaren vid backen på Masto i Ruka',
-    de: 'Die Eisbar an der Piste am Masto-Hang in Ruka',
-    es: 'El bar de hielo a pie de pista en la colina Masto de Ruka',
-    fr: 'Le bar de glace au bord des pistes sur la colline de Masto à Ruka',
-    it: 'Il bar di ghiaccio a bordo pista sulla collina Masto a Ruka',
-    nl: 'De ijsbar naast de piste op de Masto-heuvel in Ruka',
-    'pt-BR': 'O bar de gelo à beira da pista no morro Masto, em Ruka',
-    ja: 'ルカのマスト斜面、ゲレンデ脇のアイスバー',
-    ko: '루카 마스토 언덕 슬로프 옆 아이스 바',
-    'zh-CN': '鲁卡 Masto 山坡雪道旁的冰吧',
-  },
-  'Wooden tables and warm lamps inside Treffi Pub in Helsinki': {
-    fi: 'Puupöytiä ja lämpimiä valaisimia helsinkiläisessä Treffi Pubissa',
-    sv: 'Träbord och varma lampor inne på Treffi Pub i Helsingfors',
-    de: 'Holztische und warmes Lampenlicht im Treffi Pub in Helsinki',
-    es: 'Mesas de madera y lámparas cálidas en el interior del Treffi Pub de Helsinki',
-    fr: 'Tables en bois et lampes chaleureuses à l’intérieur du Treffi Pub à Helsinki',
-    it: 'Tavoli di legno e lampade calde all’interno del Treffi Pub a Helsinki',
-    nl: 'Houten tafels en warme lampen in Treffi Pub in Helsinki',
-    'pt-BR': 'Mesas de madeira e luminárias aconchegantes no Treffi Pub, em Helsinque',
-    ja: 'ヘルシンキのTreffi Pubの店内、木のテーブルと温かな照明',
-    ko: '헬싱키 Treffi Pub 내부의 나무 테이블과 따뜻한 조명',
-    'zh-CN': '赫尔辛基 Treffi Pub 店内的木桌和暖色灯光',
+  'Wool socks in front of a wood stove on a quiet evening at home': {
+    fi: 'Villasukat puuhellan edessä rauhallisena koti-iltana',
+    sv: 'Yllesockor framför en vedspis en lugn hemmakväll',
+    de: 'Wollsocken vor einem Holzherd an einem ruhigen Abend zu Hause',
+    es: 'Calcetines de lana frente a una cocina de leña en una noche tranquila en casa',
+    fr: 'Des chaussettes en laine devant un poêle à bois, un soir tranquille à la maison',
+    it: 'Calzini di lana davanti a una stufa a legna in una serata tranquilla a casa',
+    nl: 'Wollen sokken voor een houtfornuis op een rustige avond thuis',
+    'pt-BR': 'Meias de lã em frente a um fogão a lenha em uma noite tranquila em casa',
+    ja: '家で過ごす静かな夜、薪ストーブの前の毛糸の靴下',
+    ko: '집에서 보내는 조용한 저녁, 장작 난로 앞의 양모 양말',
+    'zh-CN': '在家的安静夜晚，柴火炉前的羊毛袜',
   },
 };
 
-/** Englanninkielinen alt lukijan kielelle; puuttuva käännös = englanti. */
 export function localizeAlt(alt: string, lang: Locale): string {
   if (lang === 'en') return alt;
   return PHOTO_ALTS[alt]?.[lang] ?? alt;

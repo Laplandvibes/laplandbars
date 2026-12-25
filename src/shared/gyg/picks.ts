@@ -642,8 +642,7 @@ export const HUB_PICKS: GygPick[] = [
     path: "rovaniemi-l2653/northern-lights-tour-guaranteed-viewing-unlimited-mileage-t492901",
     price: "198 €",
     title: "Northern Lights Tour with Guaranteed Sightings",
-    // sv–pt-BR ja CJK samat kuin shared/resortHubs/levi.ts:n saman konseptin
-    // Levi-tuotteella t693623 (47426d9). fi sanoo "retki" eikä GYG:n "kierros",
+    // GetYourGuiden oma tuotenimi käännettynä. fi sanoo "retki" eikä GYG:n "kierros",
     // koska 8 tunnin revontulijahti ei ole kiertoajelu (natiivikatselmus 26.9.).
     titles: {
       fi: "Revontuliretki, jolla revontulet taataan",
@@ -831,25 +830,25 @@ export const ACTIVITIES_PICKS: GygPick[] = [
     sid: "activities_home_pick_husky_reindeer_experience_with_snowmobil",
   },
   {
-    // Sama tuotenimi kuin hubin Rovaniemi-poiminnalla (t492901) mutta eri
-    // tuote: tämä on saman konseptin Levi-versio (Arctic GM Experiences OY).
+    // Eri tuote kuin hubin Rovaniemi-poiminta (t492901): saman konseptin
+    // Levi-versio (Arctic GM Experiences OY).
     path: "kittila-l165074/levi-northern-lights-tour-with-guaranteed-sightings-t693623",
     price: "199 €",
     priceAsOf: "2026-08-03",
-    title: "Northern Lights Tour with Guaranteed Sightings",
-    // Sama tuote kuin shared/resortHubs/levi.ts:n kortilla (t693623).
+    title: "Northern Lights Tour from Levi",
+    // Sama tuote ja samat nimet kuin shared/resortHubs/levi.ts:n kortilla (t693623).
     titles: {
-      fi: "Revontuliretki, jolla revontulet taataan",
-      sv: "Norrskenstur med garanterat norrsken",
-      de: "Polarlicht-Tour mit Sichtungsgarantie",
-      es: "Excursión de aurora boreal con avistamiento garantizado",
-      fr: "Excursion aux aurores boréales avec observation garantie",
-      it: "Tour dell’aurora boreale con avvistamento garantito",
-      nl: "Noorderlichttocht met gegarandeerd noorderlicht",
-      "pt-BR": "Passeio de aurora boreal com avistamento garantido",
-      ja: "オーロラ鑑賞保証付きツアー",
-      ko: "오로라 관측 보장 투어",
-      "zh-CN": "北极光观赏之旅（保证看到）",
+      fi: "Revontuliretki Leviltä",
+      sv: "Norrskenstur från Levi",
+      de: "Polarlicht-Tour ab Levi",
+      es: "Excursión de aurora boreal desde Levi",
+      fr: "Excursion aux aurores boréales au départ de Levi",
+      it: "Tour dell’aurora boreale da Levi",
+      nl: "Noorderlichttocht vanuit Levi",
+      "pt-BR": "Passeio de aurora boreal saindo de Levi",
+      ja: "レヴィ発オーロラツアー",
+      ko: "레비 출발 오로라 투어",
+      "zh-CN": "从莱维出发的北极光之旅",
     },
     place: "Levi",
     duration: "8 h",

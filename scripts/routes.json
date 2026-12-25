@@ -19,6 +19,11 @@
     "ogCard": {
       "hero": "/images/drive/whiskyBar.webp",
       "line": "Where to drink in Rovaniemi"
+    },
+    "harvestRecord": {
+      "file": "scripts/harvest/{lang}/rovaniemi.json",
+      "key": "rovaniemi",
+      "mode": "jsonFile"
     }
   },
   {
@@ -28,6 +33,11 @@
     "ogCard": {
       "hero": "/images/drive/apresSkiLevi.webp",
       "line": "Where to drink in Levi"
+    },
+    "harvestRecord": {
+      "file": "scripts/harvest/{lang}/levi.json",
+      "key": "levi",
+      "mode": "jsonFile"
     }
   },
   {
@@ -37,31 +47,66 @@
     "ogCard": {
       "hero": "/images/drive/heroNightlife.webp",
       "line": "Where to drink in Ylläs"
+    },
+    "harvestRecord": {
+      "file": "scripts/harvest/{lang}/yllas.json",
+      "key": "yllas",
+      "mode": "jsonFile"
     }
   },
   {
     "path": "/city/saariselka",
-    "jsonKey": "cities.saariselka"
+    "jsonKey": "cities.saariselka",
+    "harvestRecord": {
+      "file": "scripts/harvest/{lang}/saariselka.json",
+      "key": "saariselka",
+      "mode": "jsonFile"
+    }
   },
   {
     "path": "/city/ruka",
-    "jsonKey": "cities.ruka"
+    "jsonKey": "cities.ruka",
+    "harvestRecord": {
+      "file": "scripts/harvest/{lang}/ruka.json",
+      "key": "ruka",
+      "mode": "jsonFile"
+    }
   },
   {
     "path": "/city/luosto",
-    "jsonKey": "cities.luosto"
+    "jsonKey": "cities.luosto",
+    "harvestRecord": {
+      "file": "scripts/harvest/{lang}/luosto.json",
+      "key": "luosto",
+      "mode": "jsonFile"
+    }
   },
   {
     "path": "/city/pyha",
-    "jsonKey": "cities.pyha"
+    "jsonKey": "cities.pyha",
+    "harvestRecord": {
+      "file": "scripts/harvest/{lang}/pyha.json",
+      "key": "pyha",
+      "mode": "jsonFile"
+    }
   },
   {
     "path": "/city/iso-syote",
-    "jsonKey": "cities.iso-syote"
+    "jsonKey": "cities.iso-syote",
+    "harvestRecord": {
+      "file": "scripts/harvest/{lang}/iso-syote.json",
+      "key": "iso-syote",
+      "mode": "jsonFile"
+    }
   },
   {
     "path": "/city/salla",
-    "jsonKey": "cities.salla"
+    "jsonKey": "cities.salla",
+    "harvestRecord": {
+      "file": "scripts/harvest/{lang}/salla.json",
+      "key": "salla",
+      "mode": "jsonFile"
+    }
   },
   {
     "path": "/ice-bars",

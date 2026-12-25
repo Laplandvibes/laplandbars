@@ -1,4 +1,3 @@
-import { Ticket, ArrowUpRight } from 'lucide-react';
 import { trackAffiliateClick } from '../lib/analytics';
 import { GYG_WORKER_LANG } from '../lib/gyg';
 import { useLocale } from '../i18n/useLocale';
@@ -35,51 +34,19 @@ export function gygSearchLink(query: string, sid: string, lang: Locale = 'en'): 
 }
 
 interface GygSearchCtaProps {
-  /** Specific GYG search query, e.g. "Rovaniemi brewery tour". Never generic. */
+  /** Tarkka GetYourGuide-haku, esimerkiksi "Rovaniemi brewery tour". Ei koskaan pelkkä paikannimi. */
   query: string;
-  /** Per-placement analytics tag (snake_case), e.g. 'bars_crawl_rovaniemi'. */
+  /** Mittauksen tunniste, esimerkiksi 'bars_exp_rovaniemi'. */
   sid: string;
-  /** Visible button label. */
   children: React.ReactNode;
   className?: string;
-  /** `button` = pill CTA, `link` = inline text link with arrow. */
-  variant?: 'button' | 'link';
 }
 
-export default function GygSearchCta({
-  query,
-  sid,
-  children,
-  className = '',
-  variant = 'button',
-}: GygSearchCtaProps) {
+export default function GygSearchCta({ query, sid, children, className }: GygSearchCtaProps) {
   const { locale } = useLocale();
   const href = gygSearchLink(query, sid, locale);
-
-  if (variant === 'link') {
-    return (
-      <a
-        href={href}
-        target="_blank"
-        rel="sponsored nofollow noopener"
-        onClick={() => trackAffiliateClick('getyourguide', `gyg_search:${sid}`, href)}
-        className={`lv-tap inline-flex items-center gap-1.5 text-amber hover:text-amber/80 text-sm font-semibold no-underline transition-colors ${className}`}
-      >
-        {children}
-        <ArrowUpRight size={14} className="shrink-0" />
-      </a>
-    );
-  }
-
   return (
-    <a
-      href={href}
-      target="_blank"
-      rel="sponsored nofollow noopener"
-      onClick={() => trackAffiliateClick('getyourguide', `gyg_search:${sid}`, href)}
-      className={`inline-flex items-center justify-center gap-2 bg-amber hover:bg-amber/90 text-night px-5 py-2.5 rounded-full font-semibold text-sm transition-all hover:scale-[1.02] shadow-md shadow-black/30 no-underline ${className}`}
-    >
-      <Ticket size={15} className="shrink-0" />
+    <a href={href} target="_blank" rel="sponsored nofollow noopener" onClick={() => trackAffiliateClick('getyourguide', `gyg_search:${sid}`, href)} className={className}>
       {children}
     </a>
   );

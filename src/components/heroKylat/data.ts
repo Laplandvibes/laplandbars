@@ -1,5 +1,5 @@
 /**
- * Etusivun aloituksen "Minne iltaa istumaan?" yhdeksän paikkakuntaa (7.12.2026): samat kuin kaupunkisivuilla (BAR_CITIES), samassa
+ * Etusivun valinnan "Minne iltaa istumaan?" yhdeksän paikkakuntaa (7.12.2026, uusi ilme 25.12.2026): samat kuin kaupunkisivuilla (BAR_CITIES), samassa
  * järjestyksessä kuin /bars-sivun kaupunkilista (bars.ts CITY_ORDER). Nimet, sijamuodot, kuvausrivi ja kaupunkisivun tekstit tulevat
  * sivuston omista 12 kielen teksteistä (pages.json cities.<slug>), majoitushaku BAR_CITIES.stayQuery:stä.
  *
@@ -16,10 +16,8 @@ export interface Kyla {
   lat: number;
   lng: number;
   /**
-   * Kortin kuva: tämän baarin oma hyväksytty kuva (venue-images.runtime.json). Valittu katsomalla 7.12.2026 kaikkien
-   * paikkakunnan kuvien kontaktiarkista: kuvassa näkyy baari tai baari-ilta, ei ruoka-annosta, julkisivua eikä maisemaa
-   * (automaattinen valinta antoi Saariselälle hampurilaisen). Jos kuva poistuu rekisteristä, kortti ottaa paikkakunnan
-   * ensimmäisen baarin, jolla on kuva.
+   * Etusivun paikkakuntalaatan kuva: tämän baarin oma hyväksytty kuva (venue-images.runtime.json). Valittu katsomalla 25.12.2026: kuvassa
+   * näkyy baari tai baari-ilta, ja se on eri kuva kuin yläosassa ja toimituksen poiminnoissa, jotta sama kuva ei ole sivulla kahdesti.
    */
   kuvaBaari: string;
   /**
@@ -33,11 +31,11 @@ export interface Kyla {
 }
 
 export const KYLAT: readonly Kyla[] = [
-  { slug: 'rovaniemi', city: 'Rovaniemi', lat: 66.5039, lng: 25.7294, kuvaBaari: 'Uitto Pub' },
-  { slug: 'levi', city: 'Levi', lat: 67.8048, lng: 24.806, kuvaBaari: 'Hullu Poro Areena' },
-  { slug: 'yllas', city: 'Ylläs', lat: 67.6069, lng: 24.166, kuvaBaari: 'Selvä Pyy' },
+  { slug: 'rovaniemi', city: 'Rovaniemi', lat: 66.5039, lng: 25.7294, kuvaBaari: 'Nook Lounge' },
+  { slug: 'levi', city: 'Levi', lat: 67.8048, lng: 24.806, kuvaBaari: 'Public House Sohva' },
+  { slug: 'yllas', city: 'Ylläs', lat: 67.6069, lng: 24.166, kuvaBaari: 'Bar Kaappi' },
   { slug: 'saariselka', city: 'Saariselkä', lat: 68.422, lng: 27.418, kuvaBaari: 'Kaunis Jorma Saariselkä' },
-  { slug: 'ruka', city: 'Ruka', lat: 66.1667, lng: 29.145, kuvaBaari: 'Ravintola Zone' },
+  { slug: 'ruka', city: 'Ruka', lat: 66.1667, lng: 29.145, kuvaBaari: 'Rinneravintola Piste' },
   { slug: 'pyha', city: 'Pyhä', lat: 67.019, lng: 27.252, kuvaBaari: 'Sport Bar Pyhä' },
   { slug: 'luosto', city: 'Luosto', lat: 67.1489, lng: 26.9503, kuvaBaari: 'Nightclub Karhu' },
   { slug: 'salla', city: 'Salla', lat: 66.8339, lng: 28.6664, kuvaBaari: 'Papana Pupi' },

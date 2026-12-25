@@ -9,7 +9,13 @@ export default function PrivacyPolicy() {
   return (
     <>
       <PageSeo title={t('privacy.title')} description={t('privacy.description')} path="/privacy" />
-      <PrivacyContent siteName="LaplandBars" lang={locale} />
+      <div className="lb-ehdot">
+        <div className="ev-sisus">
+          <div className="lb-ehdot-kortti">
+            <PrivacyContent siteName="LaplandBars" lang={locale} />
+          </div>
+        </div>
+      </div>
     </>
   );
 }

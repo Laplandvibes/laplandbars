@@ -1,62 +1,38 @@
 import { Link } from 'react-router-dom';
-import { useTranslation, Trans } from 'react-i18next';
-import PageSeo from '../components/PageSeo';
+import { Trans, useTranslation } from 'react-i18next';
 import { useLocale } from '../i18n/useLocale';
 import { sisterHref } from '../lib/sisterHref';
+import PageSeo from '../components/PageSeo';
+import KuvienTekijat from '../components/KuvienTekijat';
+import Newsletter from '../components/Newsletter';
+import PageHero from '../components/PageHero';
+import { Nuoli } from '../components/evOsat';
 
 export default function About() {
   const { t } = useTranslation('pages');
   const { to, locale } = useLocale();
-  // `min-h-screen` venytti lyhyen About-sivun täydeksi ruuduksi ja jätti
-  // tabletilla ~500 px tyhjää viimeisen rivin ja footerin väliin.
-  // Sisältö määrää korkeuden (auditti 4.8.).
   return (
-    <div className="bg-night pt-24 pb-20">
-      <PageSeo
-        titleKey="about.title"
-        descriptionKey="about.description"
-        path="/about"
-      />
-      <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-        <h1 className="font-heading text-5xl text-white tracking-wide mb-8">{t('about.h1')}</h1>
-        <div className="space-y-5 text-white/80 leading-relaxed">
-          <p>{t('about.body.0')}</p>
-          <p>{t('about.body.1')}</p>
-          <p>
-            <Trans
-              i18nKey="about.body.2"
-              ns="pages"
-              // The copy uses the <1> placeholder, and an ARRAY maps index 0
-              // to <0> — so <1> matched nothing and the link rendered as plain
-              // text in all twelve locales. Object form keys the placeholder
-              // explicitly. (Pre-existing; noticed while extending this page.)
-              components={{
-                1: <a href={sisterHref('https://laplandvibes.com', locale)} className="text-amber hover:text-amber/80">LaplandVibes</a>,
-              }}
-            />
-          </p>
-          <p>
-            <Trans
-              i18nKey="about.body.3"
-              ns="pages"
-              components={{
-                1: <a href="mailto:info@laplandvibes.com" className="text-amber hover:text-amber/80">info@laplandvibes.com</a>,
-              }}
-            />
-          </p>
-          {/* body.4 and body.5 are plain paragraphs with no link placeholders,
-              so they render directly rather than through <Trans>. They sit last
-              because 0-3 end on the operator and contact line, which reads as
-              the sign-off. Whatever is in the array must be rendered here: the
-              prerender harvests the whole block, so a paragraph the component
-              skips would be text only the crawler sees. */}
-          <p>{t('about.body.4')}</p>
-          <p>{t('about.body.5')}</p>
+    <>
+      <PageSeo titleKey="about.title" descriptionKey="about.description" path="/about" />
+      <div className="lb-sivu">
+        <PageHero kuva="vesa" kohta="22% 40%" otsikko={t('about.h1')} johdanto={t('about.body.0')} />
+        <div className="ev-sisus" style={{ paddingTop: 12 }}>
+          <div className="lb-paneeli lb-teksti">
+            <p>{t('about.body.1')}</p>
+            <p>{t('about.body.4')}</p>
+            <p>{t('about.body.5')}</p>
+            {/* Olio eikä taulukko: tekstin merkki on <1>, ja taulukossa ensimmäinen osa olisi <0>. */}
+            <p><Trans i18nKey="about.body.2" ns="pages" components={{ 1: <a href={sisterHref('https://laplandvibes.com', locale)}>LaplandVibes</a> }} /></p>
+            <p><Trans i18nKey="about.body.3" ns="pages" components={{ 1: <a href="mailto:info@laplandvibes.com">info@laplandvibes.com</a> }} /></p>
+            <div className="lb-teko">
+              <Link to={to('/bars')} className="ev-nappi ev-nappi--teko">{(t('cities.shared.allBars') as string).replace(/\s*→\s*$/, '')}<Nuoli /></Link>
+            </div>
+          </div>
         </div>
-        <div className="mt-10">
-          <Link to={to('/')} className="text-amber hover:text-amber/80 no-underline font-medium">{t('about.back')}</Link>
-        </div>
+        <div style={{ height: 'calc(var(--ev-vali) / 2)' }} />
+        <KuvienTekijat />
       </div>
-    </div>
+      <Newsletter />
+    </>
   );
 }

@@ -9,7 +9,13 @@ export default function Terms() {
   return (
     <>
       <PageSeo title={t('terms.title')} description={t('terms.description')} path="/terms" />
-      <TermsContent siteName="LaplandBars" siteUrl="laplandbars.com" lang={locale} />
+      <div className="lb-ehdot">
+        <div className="ev-sisus">
+          <div className="lb-ehdot-kortti">
+            <TermsContent siteName="LaplandBars" siteUrl="laplandbars.com" lang={locale} />
+          </div>
+        </div>
+      </div>
     </>
   );
 }

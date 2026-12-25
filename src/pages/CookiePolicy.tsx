@@ -9,7 +9,13 @@ export default function CookiePolicy() {
   return (
     <>
       <PageSeo title={t('cookie.title')} description={t('cookie.description')} path="/cookie-policy" />
-      <CookieContent siteId="laplandbars" siteName="LaplandBars" lang={locale} />
+      <div className="lb-ehdot">
+        <div className="ev-sisus">
+          <div className="lb-ehdot-kortti">
+            <CookieContent siteId="laplandbars" siteName="LaplandBars" lang={locale} />
+          </div>
+        </div>
+      </div>
     </>
   );
 }
