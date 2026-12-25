@@ -761,7 +761,7 @@
       }
     ],
     "realBeers": {
-      "title": "Beers actually brewed up here",
+      "title": "Beers brewed up here",
       "sub": "Six beers from two breweries.",
       "items": [
         {
