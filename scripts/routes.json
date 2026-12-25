@@ -302,7 +302,7 @@
     "jsonKey": "iceBars",
     "ogImage": "/og/ice-bars.jpg",
     "ogCard": {
-      "hero": "/images/uusi/jaabaari-1600.webp",
+      "hero": "/images/uusi/og-lumikyla-1600.webp",
       "line": "Ice bars in Lapland, Finland",
       "lineFi": "Jääbaarit Lapissa\nRovaniemi, SnowVillage ja Pajakylä",
       "lines": {
@@ -317,7 +317,7 @@
         "ko": "라플란드 아이스 바\n로바니에미와 SnowVillage",
         "zh-CN": "拉普兰冰吧\n罗瓦涅米与SnowVillage"
       },
-      "focus": "50% 60%"
+      "focus": "50% 54%"
     }
   },
   {

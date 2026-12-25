@@ -21,8 +21,8 @@ import RelatedSites from '../components/RelatedSites';
 import { Nuoli, OsionOtsikko, taustat } from '../components/evOsat';
 
 /** Kolme tapaa viettää iltaa: jokaisella oma valokuva ja oma sivu. */
-const TAVAT: { kuva: KuvaNimi; to: string }[] = [
-  { kuva: 'jaabaari', to: '/ice-bars' },
+const TAVAT: { kuva: KuvaNimi; to: string; kohta?: string }[] = [
+  { kuva: 'lumikyla2', to: '/ice-bars', kohta: '76% 50%' },
   { kuva: 'afterski', to: '/apres-ski' },
   { kuva: 'livemusiikki', to: '/bars' },
 ];
@@ -87,7 +87,7 @@ export default function Home() {
           <div className="ev-kortit ev-kortit--3 ev-kortit--rivit">
             {TAVAT.map((k, i) => (
               <Link key={k.to} to={to(k.to)} className="ev-kortti" data-umami-event={k.to === '/ice-bars' ? 'hero_cities_jaabaarit' : undefined}>
-                <div className="ev-kortti-kuva"><Kuva nimi={k.kuva} sizes="(min-width: 1024px) 470px, (min-width: 640px) 50vw, 120px" /></div>
+                <div className="ev-kortti-kuva"><Kuva nimi={k.kuva} kohta={k.kohta} sizes="(min-width: 1024px) 470px, (min-width: 640px) 50vw, 120px" /></div>
                 <div className="ev-kortti-sisus">
                   <h3>{tavat[i]?.title}</h3>
                   <p className="ev-kortti-teksti">{tavat[i]?.desc}</p>

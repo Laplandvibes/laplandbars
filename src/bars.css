@@ -268,6 +268,7 @@ main.lv-light { padding-top: 0; }
 /* ── Paikkakortti (SAANNOT 107): luokka, nimi, arvio, kuvaus, rivit, nappi. Kortit saman korkuisia rivillä ── */
 .lb-paikat { align-items: stretch; }
 .lb-paikka-a, .lb-paikka-b { min-width: 0; }
+.lb-paikka[id] { scroll-margin-top: 84px; }
 /* Tiedot alkavat heti kuvauksen alta, ja napit ovat kortin alareunassa (Hero 25.12.2026). */
 .lb-paikka-b { display: flex; flex: 1; flex-direction: column; }
 /* Paikkakunnan sivulla baari on tietokoneella koko leveyden rivi: kuva, kuvaus ja tiedot rinnakkain. Lyhyt esittely ei jätä tyhjää. */

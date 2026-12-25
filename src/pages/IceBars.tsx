@@ -14,6 +14,10 @@ import { Nuoli, OsionOtsikko } from '../components/evOsat';
 
 type Kohta = { title: string; body: string };
 
+/** "Arctic SnowHotel IceBar" → "Arctic SnowHotel": yläosan pikalinkki kortille. */
+const paikka = (nimi: string) => nimi.replace(/\s*Ice\s?Bar$/i, '');
+const ankkuri = (nimi: string) => paikka(nimi).toLowerCase().replace(/[^a-z]+/g, '-');
+
 /** Jääbaarit: ensin neljä vastausta (lämpötila, kesto, juomat, kausi), sitten kolme paikkaa samassa järjestyksessä samoilla riveillä. */
 export default function IceBars() {
   const { t } = useTranslation('pages');
@@ -24,7 +28,11 @@ export default function IceBars() {
     <>
       <PageSeo titleKey="iceBars.title" descriptionKey="iceBars.description" path="/ice-bars" jsonLd={[pillarBreadcrumb('Ice Bars', '/ice-bars'), articleSchema(t('iceBars.hero.title'), t('iceBars.description'), '/ice-bars')]} />
       <div className="lb-sivu">
-        <PageHero kuva="jaabaari" kohta="50% 55%" otsikko={t('iceBars.hero.title')} johdanto={t('iceBars.hero.sub')} />
+        <PageHero kuva="jaabaari" kohta="60% 45%" otsikko={t('iceBars.hero.title')} johdanto={t('iceBars.hero.sub')}>
+          <ul className="lb-ankkurit" translate="no">
+            {iceBars.map((b) => <li key={b.name}><a href={`#${ankkuri(b.name)}`}>{paikka(b.name)}</a></li>)}
+          </ul>
+        </PageHero>
 
         <div className="ev-sisus" style={{ paddingTop: 12 }}>
           <div className="ev-kortit ev-kortit--3 lb-paikat">
@@ -32,7 +40,7 @@ export default function IceBars() {
               const x = JAABAARIT[b.name];
               const menu = menuFor(b);
               return (
-                <article key={b.name} className="ev-kortti lb-paikka">
+                <article key={b.name} id={ankkuri(b.name)} className="ev-kortti lb-paikka">
                   {b.name === 'SnowVillage IceBar'
                     ? <div className="ev-kortti-kuva"><Kuva nimi="lumikyla" sizes="(min-width: 1024px) 470px, (min-width: 640px) 50vw, 100vw" /></div>
                     : <BaarinKuva nimi={b.name} />}
