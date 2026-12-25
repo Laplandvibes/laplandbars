@@ -1,0 +1,49 @@
+name: Jakokortit ja rakennus (ei julkaise)
+on:
+  push:
+    branches: [tarkistus-bars]
+permissions:
+  contents: read
+jobs:
+  kortit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - osa: s
+            kielet: "kaikki"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Laplandvibes/lv-ops
+          ref: afd6614cf728a63f69b615e6f638999fdf963391
+          ssh-key: ${{ secrets.LV_OPS_DEPLOY_KEY }}
+          path: _lv-ops
+          sparse-checkout: |
+            /scripts/
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Kortit
+        env:
+          LV_OG_RINNAN: "4"
+        run: |
+          mv _lv-ops "$RUNNER_TEMP/ops"; mkdir -p "$RUNNER_TEMP/ulos/sivut" "$RUNNER_TEMP/ulos/etusivu"
+          for i in 1 2 3; do timeout 120 sudo apt-get install -y -qq fonts-noto-cjk > /dev/null 2>&1 && break; sudo apt-get update -qq > /dev/null 2>&1; done
+          mkdir -p ~/.config/fontconfig; { echo '<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "fonts.dtd"><fontconfig>'; for p in JP KR SC TC; do echo "<match target=\"pattern\"><test name=\"family\"><string>Noto Sans $p</string></test><edit name=\"family\" mode=\"assign\" binding=\"same\"><string>Noto Sans CJK $p</string></edit></match>"; done; echo '</fontconfig>'; } > ~/.config/fontconfig/fonts.conf; fc-cache -f
+          J="$RUNNER_TEMP/juuri"; mkdir -p "$J/lapland-blog-new"; ln -s "$GITHUB_WORKSPACE" "$J/laplandbars-new"; echo '{"name":"juuri","private":true}' > "$J/package.json"; cp "$J/package.json" "$J/lapland-blog-new/"
+          (cd "$J" && npm i --no-audit --no-fund playwright-core@1.56 > /dev/null && mkdir -p node_modules/playwright && cp "$GITHUB_WORKSPACE/.github/og/pw.cjs" node_modules/playwright/index.js); (cd "$J/lapland-blog-new" && npm i --no-audit --no-fund sharp > /dev/null)
+          export LV_JUURI="$J" LV_BRANDI_DIR="$GITHUB_WORKSPACE/.github/og/brandi" LV_OG_HEROES="$GITHUB_WORKSPACE/.github/og/heroes"; touch "$RUNNER_TEMP/alku"; sleep 1; WS="$GITHUB_WORKSPACE"; cd "$RUNNER_TEMP/ops"
+          for s in ice-bars; do O="--only $s"; [ "$s" = KAIKKI ] && O=""; node scripts/og/gen_page_cards.mjs --site laplandbars-new --kielet ${{ matrix.kielet }} --siteDir "$WS" $O >> "$RUNNER_TEMP/ulos/sivut-${{ matrix.osa }}.txt" 2>&1 || echo "SIVUT VIRHE $s"; done; tail -15 "$RUNNER_TEMP/ulos/sivut-${{ matrix.osa }}.txt"
+          cd "$WS"; find public/og functions/og public/og-pages-report.json -type f -newer "$RUNNER_TEMP/alku" | tar cf - -T - | tar xf - -C "$RUNNER_TEMP/ulos/sivut"; du -sh "$RUNNER_TEMP/ulos"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: kortit-${{ matrix.osa }}
+          path: ${{ runner.temp }}/ulos
+          retention-days: 2
+          compression-level: 0
