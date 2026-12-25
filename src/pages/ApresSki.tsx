@@ -104,7 +104,7 @@ export default function ApresSki() {
             const alue = regionFor(k.city);
             return (
               <section key={k.slug} id={ankkuri(k.city)} className={`lb-kuvateksti lb-kyla${i % 2 ? ' lb-kuvateksti--oikea' : ''}`}>
-                <div className="lb-kt-kuva"><Kuva nimi={k.slug as KuvaNimi} sizes="(min-width: 1024px) 700px, 100vw" kohta={KOHTA[k.slug]} /></div>
+                <div className="lb-kt-kuva"><Kuva nimi={k.slug as KuvaNimi} sizes="(min-width: 1024px) 1400px, 100vw" kohta={KOHTA[k.slug]} /></div>
                 <div className="lb-teksti">
                   {alue && <span className="lb-alue" translate="no" style={{ marginBottom: 10 }}>{alue}</span>}
                   <h2>{nimi}</h2>

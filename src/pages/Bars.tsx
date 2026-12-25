@@ -18,6 +18,8 @@ import { Nuoli, OsionOtsikko } from '../components/evOsat';
 
 /** Kuvaustekstin avain: Ylläs → Yllas, Iso-Syöte → Iso-Syote. */
 const vibe = (city: string) => city.replace(/[äå]/g, 'a').replace(/ö/g, 'o');
+/** Avatut rivit muistetaan, kunnes sivu ladataan uudelleen: Takaisin-nappi palauttaa luettelon sellaisena kuin se oli (SAANNOT 135). */
+const avatut = new Set<string>();
 /** Osoitteen ankkuri /bars#levi säilyy, koska muut sivut ja vanhat linkit käyttävät sitä. */
 const ankkuri = (city: string) => city.toLowerCase().replace(/[^a-z]/g, '');
 
@@ -79,7 +81,7 @@ export default function Bars() {
               <ul className="lb-baarilista">
                 {p.lista.map((b) => (
                   <li key={b.name}>
-                    <details>
+                    <details open={avatut.has(b.name)} onToggle={(e) => { if (e.currentTarget.open) avatut.add(b.name); else avatut.delete(b.name); }}>
                       <summary>
                         <div><b translate="no">{b.name}</b><span>{t(`bars.venues.${b.name}.type`)}</span></div>
                         <i aria-hidden="true" />

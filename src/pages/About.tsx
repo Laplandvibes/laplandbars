@@ -6,7 +6,9 @@ import PageSeo from '../components/PageSeo';
 import KuvienTekijat from '../components/KuvienTekijat';
 import Newsletter from '../components/Newsletter';
 import PageHero from '../components/PageHero';
-import { Nuoli } from '../components/evOsat';
+import { Nuoli, OsionOtsikko } from '../components/evOsat';
+import { KYLAT } from '../components/heroKylat/data';
+import { ARVIOT_LUETTU, LUETTU, pitkaPaiva } from '../data/aukiolot';
 
 export default function About() {
   const { t } = useTranslation('pages');
@@ -29,8 +31,25 @@ export default function About() {
             </div>
           </div>
         </div>
-        <div style={{ height: 'calc(var(--ev-vali) / 2)' }} />
-        <KuvienTekijat />
+        <section className="ev-osio">
+          <div className="ev-sisus">
+            <OsionOtsikko otsikko={t('home.heroCities.listLabel')} />
+            <div className="lb-paneeli">
+              <ul className="lb-rivilista lb-rivilista--kaksi">
+                {KYLAT.map((k) => (
+                  <li key={k.slug}>
+                    <Link to={to(`/city/${k.slug}`)}>
+                      <b>{t(`cities.${k.slug}.name`)}</b>
+                      <span>{t(`bars.cityVibes.${k.city.replace(/[äå]/g, 'a').replace(/ö/g, 'o')}`)}</span>
+                      <Nuoli />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </section>
+        <KuvienTekijat lisa={[t('ui.serving'), t('ui.hoursRead', { date: pitkaPaiva(LUETTU, locale) }), t('ui.ratingsRead', { date: pitkaPaiva(ARVIOT_LUETTU, locale) })]} />
       </div>
       <Newsletter />
     </>

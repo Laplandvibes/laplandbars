@@ -51,15 +51,21 @@ const klo = (iso: string, lang: string) => {
   try { return new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : lang, { hour: 'numeric', minute: '2-digit', timeZone: 'Europe/Helsinki' }).format(new Date(iso)); } catch { return iso.slice(11, 16); }
 };
 
+/** Valinta säilyy istunnon ajan: paikkakunnan sivulta palaava kävijä näkee saman valinnan (SAANNOT 135). */
+const MUISTI = 'laplandbars-kyla';
+const muistettu = (): KylaSlug => {
+  try { const m = sessionStorage.getItem(MUISTI); return KYLAT.some((k) => k.slug === m) ? (m as KylaSlug) : KYLAT[0].slug; } catch { return KYLAT[0].slug; }
+};
+
 export default function HeroKylat() {
   const { t } = useTranslation('pages');
   const { to, locale } = useLocale();
   const hs = HUBISANAT[locale] ?? HUBISANAT.en;
   const [nyt, setNyt] = useState<ApiVastaus | null>(null);
   const [virhe, setVirhe] = useState(false);
-  const [valittu, setValittu] = useState<KylaSlug>(KYLAT[0].slug);
+  const [valittu, setValittu] = useState<KylaSlug>(muistettu);
   /** Avatut kuvat jäävät paikalleen, joten vaihto on pehmeä ja paluu heti valmis. */
-  const [kuvat, setKuvat] = useState<KylaSlug[]>([KYLAT[0].slug]);
+  const [kuvat, setKuvat] = useState<KylaSlug[]>(() => [muistettu()]);
 
   useEffect(() => {
     let elossa = true;
@@ -77,6 +83,7 @@ export default function HeroKylat() {
   const valitse = (k: KylaSlug) => {
     setKuvat((v) => (v.includes(k) ? v : [...v, k]));
     setValittu(k);
+    try { sessionStorage.setItem(MUISTI, k); } catch { /* yksityinen ikkuna */ }
   };
 
   const kyla = KYLAT.find((k) => k.slug === valittu)!;

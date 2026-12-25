@@ -12,7 +12,7 @@ import { Nuoli, OsionOtsikko, taustat, type Vari } from './evOsat';
 export type Sisarlinkki = { anchor: string; desc: string; href: string };
 
 const KUVA: Record<string, KuvaNimi> = {
-  'laplandnightlife.com': 'baarit',
+  'laplandnightlife.com': 'tikkabaari',
   'laplanddining.com': 'ravintola',
   'laplandvisit.com': 'saariselka-yo',
 };

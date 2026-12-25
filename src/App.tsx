@@ -1,4 +1,4 @@
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation, useNavigationType } from 'react-router-dom';
 import { useEffect, lazy, Suspense, type ReactNode } from 'react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -41,13 +41,33 @@ function MainOrDiv({ children }: { children?: ReactNode }) {
   return <Tag className="lv-light">{children}</Tag>;
 }
 
-/** Uusi sivu alkaa ylhäältä, paitsi kun osoitteessa on ankkuri (OsioonVieritys vie osioon). */
+/** Sivun vierityskohta selaushistorian kohdan mukaan, jotta Takaisin-nappi palauttaa kävijän samaan paikkaan (SAANNOT 135). */
+const kohdat = new Map<string, number>();
+
+/** Uusi sivu alkaa ylhäältä, ankkuri vie osioon (OsioonVieritys) ja Takaisin-nappi palauttaa entisen kohdan. */
 function ScrollToTop() {
-  const { pathname, hash } = useLocation();
+  const { pathname, hash, key } = useLocation();
+  const tapa = useNavigationType();
   useEffect(() => {
-    if (hash) return;
-    window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
-  }, [pathname, hash]);
+    const on = () => { kohdat.set(key, window.scrollY); };
+    window.addEventListener('scroll', on, { passive: true });
+    return () => window.removeEventListener('scroll', on);
+  }, [key]);
+  useEffect(() => {
+    const y = tapa === 'POP' ? kohdat.get(key) : undefined;
+    if (y !== undefined) {
+      // Sivun osat latautuvat vaiheittain: yritetään, kunnes sivu on tarpeeksi pitkä, enintään kaksi sekuntia.
+      let n = 0;
+      let id = 0;
+      const vie = () => {
+        window.scrollTo({ top: y, left: 0, behavior: 'instant' as ScrollBehavior });
+        if (Math.abs(window.scrollY - y) > 4 && n < 40) { n += 1; id = window.setTimeout(vie, 50); }
+      };
+      vie();
+      return () => window.clearTimeout(id);
+    }
+    if (!hash) window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
+  }, [pathname, hash, key, tapa]);
   return null;
 }
 

@@ -153,6 +153,8 @@ main.lv-light { padding-top: 0; }
 /* Lyhyet tiedot rivillä ilman välipistettä (SAANNOT 21) */
 .lv-erotin { --lv-erotin-vali: 1em; }
 .lv-light .lv-erotin > * + *::before { content: none; }
+/* Pitkä nappi otsikon vieressä saa rivittyä puhelimella (panimosivun GetYourGuide-nappi levitti sivun). */
+@media (max-width: 639.98px) { .ev-ots-oikea .ev-nappi { white-space: normal; text-align: center; } }
 /* Otsikko ja johdanto samassa vasemmassa reunassa (SAANNOT 94) */
 @media (max-width: 1023.98px) {
   .ev-ots { align-items: flex-start; text-align: left; }
@@ -427,7 +429,8 @@ a.lb-tahdet::after { content: ""; position: absolute; inset: -11px -6px; }
 .lb-ehdot-kortti :is(strong, span, div) { color: #0F172A; }
 .lb-ehdot-kortti a { color: #002F6C; font-weight: 650; text-decoration: underline; text-underline-offset: 3px; }
 @media (min-width: 640px) { .lb-ehdot-kortti { padding: 36px 36px 40px; } }
-@media (min-width: 1024px) { .lb-ehdot-kortti { padding: 44px 56px 48px; } .lb-ehdot-kortti :is(p, li) { max-width: 92ch; } }
+/* Tietokoneella teksti alkaa samasta reunasta kuin yläpalkki (SAANNOT 119), joten kehystä ei ole. */
+@media (min-width: 1024px) { .lb-ehdot-kortti { padding: 28px 0 0; border: 0; background: none; box-shadow: none; } .lb-ehdot-kortti :is(p, li) { max-width: 92ch; } }
 
 /* ── Sovellusmainos samassa leveydessä kuin muu sisältö ── */
 .lb-sovellus .lvap { margin: 0; }
