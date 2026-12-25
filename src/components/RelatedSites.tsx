@@ -1,5 +1,7 @@
 import { ArrowUpRight } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
+import { useLocale } from '../i18n/useLocale';
+import { sisterHref } from '../lib/sisterHref';
 
 type RelatedLink = { anchor: string; desc: string; href: string };
 
@@ -60,7 +62,9 @@ function brandWord(href: string): string | null {
 export default function RelatedSites({ links, className = '' }: { links?: RelatedLink[]; className?: string }) {
   const { t } = useTranslation('pages');
   const fallback = (t('home.related.links', { returnObjects: true }) as RelatedLink[]) || [];
-  const items = links ?? fallback;
+  const { locale } = useLocale();
+  // Kaupunkisivun `links` ovat jo lukijan kielellä, käännöstiedoston omat eivät.
+  const items = links ?? fallback.map((l) => ({ ...l, href: sisterHref(l.href, locale) }));
   if (!items.length) return null;
   return (
     <>

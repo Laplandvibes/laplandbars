@@ -2,6 +2,7 @@ import { useTranslation } from 'react-i18next';
 import { Link, useParams } from 'react-router-dom';
 import { MapPin, Star, Info, ExternalLink } from 'lucide-react';
 import { useLocale } from '../i18n/useLocale';
+import { sisterHref } from '../lib/sisterHref';
 import { localePrefix } from '../i18n/config';
 import PageSeo from '../components/PageSeo';
 import BarCard from '../components/BarCard';
@@ -99,7 +100,7 @@ export default function CityPage() {
     {
       anchor: t('home.related.links.2.anchor'),
       desc: t('home.related.links.2.desc'),
-      href: 'https://laplandvisit.com',
+      href: sisterHref('https://laplandvisit.com', locale),
     },
   ].filter(Boolean) as { anchor: string; desc: string; href: string }[];
 

@@ -2,10 +2,11 @@ import { Link } from 'react-router-dom';
 import { useTranslation, Trans } from 'react-i18next';
 import PageSeo from '../components/PageSeo';
 import { useLocale } from '../i18n/useLocale';
+import { sisterHref } from '../lib/sisterHref';
 
 export default function About() {
   const { t } = useTranslation('pages');
-  const { to } = useLocale();
+  const { to, locale } = useLocale();
   // `min-h-screen` venytti lyhyen About-sivun täydeksi ruuduksi ja jätti
   // tabletilla ~500 px tyhjää viimeisen rivin ja footerin väliin.
   // Sisältö määrää korkeuden (auditti 4.8.).
@@ -30,7 +31,7 @@ export default function About() {
               // text in all twelve locales. Object form keys the placeholder
               // explicitly. (Pre-existing; noticed while extending this page.)
               components={{
-                1: <a href="https://laplandvibes.com" className="text-amber hover:text-amber/80">LaplandVibes</a>,
+                1: <a href={sisterHref('https://laplandvibes.com', locale)} className="text-amber hover:text-amber/80">LaplandVibes</a>,
               }}
             />
           </p>
