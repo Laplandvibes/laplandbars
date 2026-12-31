@@ -92,8 +92,8 @@ export default function IceBars() {
               <h3>{t('iceBars.band.title')}</h3>
               <p>{t('iceBars.band.body')}</p>
               <div className="lb-teko">
-                <AffiliateCTA partner="hotels" sid="icebar_band_arctic_snowhotel" destination="Arctic SnowHotel & Glass Igloos" className="ev-nappi ev-nappi--teko">{t('iceBars.band.ctaArctic')}<Nuoli suunta="ulos" /></AffiliateCTA>
-                <AffiliateCTA partner="hotels" sid="icebar_band_lainio" destination="Kittilä, Finland" className="ev-nappi ev-nappi--toinen">{t('iceBars.band.ctaLainio')}<Nuoli suunta="ulos" /></AffiliateCTA>
+                <AffiliateCTA partner="hotels" sid="icebar_band_arctic_snowhotel" destination="Rovaniemi, Finland" className="ev-nappi ev-nappi--teko">{t('cities.rovaniemi.hotelCta')}<Nuoli suunta="ulos" /></AffiliateCTA>
+                <AffiliateCTA partner="hotels" sid="icebar_band_lainio" destination="Äkäslompolo, Finland" className="ev-nappi ev-nappi--toinen">{t('cities.yllas.hotelCta')}<Nuoli suunta="ulos" /></AffiliateCTA>
               </div>
             </div>
           </div>

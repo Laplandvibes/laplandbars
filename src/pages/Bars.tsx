@@ -72,7 +72,7 @@ export default function Bars() {
                         {t(`cities.${p.slug}.barsCta`)}<Nuoli />
                       </Link>
                     )}
-                    <AffiliateCTA partner="hotels" sid={`bars_city_stay_${ankkuri(p.city)}`} destination={`${p.city === 'Ylläs' ? 'Äkäslompolo' : p.city}, Finland`} className="ev-nappi ev-nappi--toinen">
+                    <AffiliateCTA partner="hotels" sid={`bars_city_stay_${ankkuri(p.city)}`} destination={`${{ 'Ylläs': 'Äkäslompolo', 'Iso-Syöte': 'Syöte' }[p.city as string] ?? p.city}, Finland`} className="ev-nappi ev-nappi--toinen">
                       {t(`cities.${p.slug}.hotelCta`)}<Nuoli suunta="ulos" />
                     </AffiliateCTA>
                   </div>

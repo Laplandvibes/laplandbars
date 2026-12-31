@@ -1176,7 +1176,7 @@ export const iceBars: IceBar[] = [
     // Lehtoahontie 27) via Expedia typeahead 2026-07-10. The old
     // "Arctic SnowHotel, Rovaniemi, Finland" string geocoded to nothing
     // → the search page showed zero properties.
-    stayQuery: 'Arctic SnowHotel & Glass Igloos',
+    stayQuery: 'Rovaniemi, Finland',
     staySid: 'icebar_arctic_snowhotel',
     // 🔴 Delisted, removed 2026-07-30. Same product as the Arctic SnowHotel bar
     // row above: it redirects to the Rovaniemi listing rather than 404ing.
