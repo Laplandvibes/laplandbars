@@ -8,7 +8,8 @@ import Newsletter from '../components/Newsletter';
 import PageHero from '../components/PageHero';
 import { Nuoli, OsionOtsikko } from '../components/evOsat';
 import { KYLAT } from '../components/heroKylat/data';
-import { ARVIOT_LUETTU, LUETTU, pitkaPaiva } from '../data/aukiolot';
+import { LUETTU, pitkaPaiva } from '../data/aukiolot';
+import { arviotLuettu } from '../components/VenueRating';
 
 export default function About() {
   const { t } = useTranslation('pages');
@@ -49,7 +50,7 @@ export default function About() {
             </div>
           </div>
         </section>
-        <KuvienTekijat lisa={[t('ui.serving'), t('ui.hoursRead', { date: pitkaPaiva(LUETTU, locale) }), t('ui.ratingsRead', { date: pitkaPaiva(ARVIOT_LUETTU, locale) })]} />
+        <KuvienTekijat lisa={[t('ui.serving'), t('ui.hoursRead', { date: pitkaPaiva(LUETTU, locale) }), t('ui.ratingsRead', { date: arviotLuettu(locale) })]} />
       </div>
       <Newsletter />
     </>

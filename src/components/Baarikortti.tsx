@@ -8,6 +8,7 @@ import { gygDeepLink } from '../lib/gyg';
 import { venuePhoto } from '../lib/venueImage';
 import { withReferral } from '../lib/withReferral';
 import { BaarinKuva } from './Kuva';
+import Arvosana from './Arvosana';
 import { arvioTeksti, findRating } from './VenueRating';
 import { Nuoli } from './evOsat';
 
@@ -56,16 +57,7 @@ function Tahdet({ nimi }: { nimi: string }) {
   const r = findRating(nimi);
   if (!r) return null;
   const x = arvioTeksti(r, locale);
-  const sisus = (
-    <>
-      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L10 14.9l-5.2 2.7 1-5.8L1.6 7.7l5.8-.8z" /></svg>
-      <b>{x.arvio}</b>
-      <span>Google ({x.maara})</span>
-    </>
-  );
-  return r.mapsUri
-    ? <a className="lb-tahdet" href={r.mapsUri} target="_blank" rel="noopener" aria-label={x.teksti} title={x.teksti}>{sisus}</a>
-    : <p className="lb-tahdet" title={x.teksti}>{sisus}</p>;
+  return <Arvosana arvo={x.arvio} maara={x.maara} href={r.mapsUri} rel="noopener" nimi={x.teksti} title={x.teksti} />;
 }
 
 /** Linkit baarin omalle sivulle, ruokalistaan ja karttaan. `campaign` on utm_campaign-etuliite, esimerkiksi bars_city_rovaniemi. */

@@ -6,8 +6,6 @@ import { LOCALE_BCP47, type Locale } from '../i18n/config';
  * Viikko on järjestyksessä ma–su, null = kiinni. Kun aika muuttuu, vaihda rivi ja LUETTU yhdessä.
  */
 export const LUETTU = '2026-12-25';
-/** Google-arvioiden lukupäivä (src/data/generated/venue-ratings.json, fetchedAt). */
-export const ARVIOT_LUETTU = '2026-09-09';
 
 type Aika = string | null;
 type Viikko = readonly [Aika, Aika, Aika, Aika, Aika, Aika, Aika];

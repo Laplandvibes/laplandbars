@@ -1,7 +1,8 @@
 import { Link, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { BAR_CITIES, SISTER_CITY_URLS, barsForCity, cityBySlug, regionFor } from '../data/barCities';
-import { ARVIOT_LUETTU, LUETTU, pitkaPaiva } from '../data/aukiolot';
+import { LUETTU, pitkaPaiva } from '../data/aukiolot';
+import { arviotLuettu } from '../components/VenueRating';
 import type { KuvaNimi } from '../data/kuvat';
 import { localePrefix } from '../i18n/config';
 import { useLocale } from '../i18n/useLocale';
@@ -127,7 +128,7 @@ export default function CityPage() {
         </section>
 
         <RelatedSites links={sisaret} />
-        <KuvienTekijat kumppanit lisa={[t('ui.hoursRead', { date: pitkaPaiva(LUETTU, locale) }), t('ui.ratingsRead', { date: pitkaPaiva(ARVIOT_LUETTU, locale) }), t('cities.shared.hoursNote')]} />
+        <KuvienTekijat kumppanit lisa={[t('ui.hoursRead', { date: pitkaPaiva(LUETTU, locale) }), t('ui.ratingsRead', { date: arviotLuettu(locale) }), t('cities.shared.hoursNote')]} />
       </div>
       <Newsletter />
     </>

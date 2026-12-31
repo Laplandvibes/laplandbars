@@ -2,7 +2,8 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { getFeaturedBars } from '../data/bars';
 import { barsForCity } from '../data/barCities';
-import { ARVIOT_LUETTU, LUETTU, pitkaPaiva } from '../data/aukiolot';
+import { LUETTU, pitkaPaiva } from '../data/aukiolot';
+import { arviotLuettu } from '../components/VenueRating';
 import { AD_SLOTS } from '../data/adSlots';
 import type { KuvaNimi } from '../data/kuvat';
 import { useLocale } from '../i18n/useLocale';
@@ -161,7 +162,7 @@ export default function Home() {
       <KuvienTekijat
         etusivu
         kumppanit
-        lisa={[t('ui.serving'), t('ui.hoursRead', { date: pitkaPaiva(LUETTU, locale) }), t('ui.ratingsRead', { date: pitkaPaiva(ARVIOT_LUETTU, locale) })]}
+        lisa={[t('ui.serving'), t('ui.hoursRead', { date: pitkaPaiva(LUETTU, locale) }), t('ui.ratingsRead', { date: arviotLuettu(locale) })]}
       />
       <Newsletter />
     </>

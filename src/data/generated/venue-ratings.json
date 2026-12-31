@@ -19,12 +19,12 @@
     "matched": true,
     "placeId": "ChIJn15XxfJLK0QRBwqWqu4ksrA",
     "googleName": "Cafe & Bar 21",
-    "rating": 4.6,
-    "reviewCount": 2425,
+    "rating": 4.5,
+    "reviewCount": 2518,
     "address": "Rovakatu 21, 96200 Rovaniemi, Finland",
     "mapsUri": "https://maps.google.com/?cid=12732279704012589575&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
+    "fetchedAt": "2026-12-28",
     "verifiedBy": null
   },
   {
@@ -202,11 +202,11 @@
     "placeId": "ChIJ28sX2mBDzUUR-RdjF-N22Do",
     "googleName": "Gastropub Giitu",
     "rating": 4.7,
-    "reviewCount": 288,
+    "reviewCount": 317,
     "address": "Revontulentie 1, 99830 Saariselkä, Finland",
     "mapsUri": "https://maps.google.com/?cid=4240269766891345913&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
+    "fetchedAt": "2026-12-28",
     "verifiedBy": null
   },
   {
@@ -286,11 +286,11 @@
     "placeId": "ChIJ7zWSIUxN0kUREMxPrEL0c40",
     "googleName": "Panoramic Restaurant TUIKKU",
     "rating": 4.3,
-    "reviewCount": 2299,
+    "reviewCount": 2333,
     "address": "Tuikuntie 11/ Tunturitie 421 Levi, 99130 Sirkka, Finland",
     "mapsUri": "https://maps.google.com/?cid=10192758948865494032&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
+    "fetchedAt": "2026-12-28",
     "verifiedBy": null
   },
   {
