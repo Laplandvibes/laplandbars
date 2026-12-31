@@ -89,7 +89,8 @@ for (const [city, slug] of registered) {
   for (const f of ['name', 'at', 'title', 'description', 'h1', 'tagline', 'intro']) {
     if (!c[f]?.trim()) fail.push(`en cities.${slug}.${f} puuttuu`);
   }
-  if (!Array.isArray(c.know) || c.know.length !== 3) fail.push(`en cities.${slug}.know: pitää olla tasan 3 kohtaa`);
+  // Kaksi riittää: aukioloajat ovat korteissa (src/data/aukiolot.ts), ei enää vinkeissä.
+  if (!Array.isArray(c.know) || c.know.length < 2 || c.know.length > 3) fail.push(`en cities.${slug}.know: pitää olla 2–3 kohtaa`);
   if (c.description && (c.description.length < 110 || c.description.length > 155)) {
     fail.push(`en cities.${slug}.description on ${c.description.length} merkkiä (sallittu 110–155)`);
   }
