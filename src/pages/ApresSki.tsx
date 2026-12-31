@@ -120,13 +120,13 @@ export default function ApresSki() {
               </section>
             );
           })}
-          <p className="lb-pieni" style={{ marginTop: 22, maxWidth: '90ch' }}>{t('apresSki.notFound')}</p>
         </div>
 
         <div className="ev-sisus">
           <div className="lb-paneeli lb-teksti">
             <h2>{t('apresSki.cta.title')}</h2>
             <p>{t('apresSki.cta.sub')}</p>
+            <p>{t('apresSki.notFound')}</p>
             <div className="lb-teko"><Link to={to('/bars')} className="ev-nappi ev-nappi--teko">{t('apresSki.cta.btn')}<Nuoli /></Link></div>
           </div>
         </div>

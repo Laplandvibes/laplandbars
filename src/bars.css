@@ -172,6 +172,8 @@ main.lv-light { padding-top: 0; }
 /* ── Sisältösivun pohja ja valkoinen paneeli. Pohja liukuu uutiskirjekortin siniseen #DCE9F7 ilman rajaa ── */
 .lb-sivu { --ev-vali: 44px; background: linear-gradient(180deg, #E4EDF8 0, #E4EDF8 calc(100% - 700px), #DCE9F7 calc(100% - 60px)); }
 .lb-sivu .ev-osio { background: none; }
+/* Kortin jälkeen tuleva otsikko saa saman välin kuin kahden osion välissä (SAANNOT 83 e). */
+.lb-sivu > .ev-sisus + .ev-osio { padding-top: var(--ev-vali); }
 @media (min-width: 640px) { .lb-sivu { --ev-vali: 56px; } }
 @media (min-width: 1024px) { .lb-sivu { --ev-vali: 72px; } }
 .lb-paneeli { overflow: hidden; border: 1px solid var(--ev-reunaviiva); border-radius: 22px; background: #fff; box-shadow: var(--ev-varjo-iso); padding: 22px 18px 24px; }
@@ -315,6 +317,9 @@ a.lb-tahdet::after { content: ""; position: absolute; inset: -11px -6px; }
 /* ── Baariluettelo (/bars): paikkakunta on yksi paneeli, baari on avattava rivi ── */
 .lb-ankkurit { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 0; margin: 0; list-style: none; }
 .lb-ankkurit a { display: flex; min-height: 50px; flex-direction: column; align-items: center; justify-content: center; padding: 6px 4px; border: 1.5px solid #B4C7DD; border-radius: 14px; background: #F4F8FD; font-size: 14.5px; font-weight: 700; line-height: 1.2; letter-spacing: -.01em; text-align: center; color: #14325C; }
+/* Kahdeksan kohtaa: kaksi palstaa puhelimella, neljä leveämmällä, ei vajaata riviä (SAANNOT 40, 73). */
+.lb-ankkurit:has(> :nth-child(8):last-child) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 640px) { .lb-ankkurit:has(> :nth-child(8):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); } .lb-ankkurit:has(> :nth-child(8):last-child) a { font-size: 14.5px; } }
 .lb-ankkurit a:hover { border-color: #002F6C; background: #EAF2FB; }
 @media (min-width: 1024px) { .lb-ankkurit a { font-size: 16px; } }
 .lb-kyla { scroll-margin-top: 84px; }

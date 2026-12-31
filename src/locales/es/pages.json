@@ -23,7 +23,7 @@
       "cards": [
         {
           "title": "Bares de hielo",
-          "desc": "La barra, los asientos y los vasos son de hielo. Dentro hace unos −5 °C, así que abríguese bien."
+          "desc": "La barra, los asientos y los vasos son de hielo. Dentro hace unos −5 °C, así que abríguese bien."
         },
         {
           "title": "Après-ski",
@@ -53,7 +53,7 @@
       "items": [
         {
           "q": "¿Qué es un bar de hielo en Laponia?",
-          "a": "Un bar de hielo está hecho de hielo y nieve. Los vasos también son de hielo. Dentro hace unos −5 °C, así que abríguese bien. La mayoría se construye de nuevo cada invierno y abre de diciembre a la primavera. En Kemi hay un bar de hielo interior todo el año."
+          "a": "Un bar de hielo está hecho de hielo y nieve. Los vasos también son de hielo. Dentro hace unos −5 °C, así que abríguese bien. La mayoría se construye de nuevo cada invierno y abre de diciembre a la primavera. En Kemi hay un bar de hielo interior todo el año."
         },
         {
           "q": "¿Dónde hay après-ski en Levi y en Ylläs?",
@@ -73,7 +73,7 @@
         },
         {
           "q": "¿Dónde se puede comprar alcohol?",
-          "a": "En los supermercados se venden cerveza, sidra y vino con un máximo del 8 % de alcohol. El horario de venta es de 9:00 a 21:00. Las bebidas más fuertes solo se venden en Alko. Alko cierra temprano, y muchas tiendas no abren los domingos. Desde un pueblo pequeño, el Alko más cercano puede quedar lejos."
+          "a": "En los supermercados se venden cerveza, sidra y vino con un máximo del 8 % de alcohol. El horario de venta es de 9:00 a 21:00. Las bebidas más fuertes solo se venden en Alko. Alko cierra temprano, y muchas tiendas no abren los domingos. Desde un pueblo pequeño, el Alko más cercano puede quedar lejos."
         }
       ]
     },
@@ -139,7 +139,7 @@
       },
       "Ice Bar @ Arctic SnowHotel": {
         "type": "Bar de hielo",
-        "description": "El bar está hecho de hielo y nieve, y las bebidas se sirven en vasos de hielo. Está en Lehtojärvi, a una media hora en coche de Rovaniemi. Necesita una entrada del hotel de nieve, que cuesta 35 € para adultos y 17 € para niños. Los huéspedes del hotel no necesitan entrada. Abríguese bien.",
+        "description": "El bar está hecho de hielo y nieve, y las bebidas se sirven en vasos de hielo. Está en Lehtojärvi, a una media hora en coche de Rovaniemi. Necesita una entrada del hotel de nieve, que cuesta 35 € para adultos y 17 € para niños. Los huéspedes del hotel no necesitan entrada. Abríguese bien.",
         "tour": {}
       },
       "Hullu Poro Areena": {
@@ -176,7 +176,7 @@
       },
       "Lapland Brewery": {
         "type": "Cervecería y pub",
-        "description": "La cervecería de Rovaniemi está en Teollisuustie, a un corto trayecto en coche del centro. Puede tomar la cerveza en el pub, junto a los tanques. Las visitas abiertas son los martes y viernes a las 17:00 y a las 18:30. Cuestan 25 €, con degustación incluida.",
+        "description": "La cervecería de Rovaniemi está en Teollisuustie, a un corto trayecto en coche del centro. Puede tomar la cerveza en el pub, junto a los tanques. Las visitas abiertas son los martes y viernes a las 17:00 y a las 18:30. Cuestan 25 €, con degustación incluida.",
         "tour": {
           "directLabel": "Reservar en la web de la cervecería"
         }
@@ -363,7 +363,7 @@
       },
       "Local Pub Panimo Saariselkä": {
         "type": "Pub",
-        "description": "Pub en el centro de Saariselkä. Tiene karaoke, bingo, concursos de preguntas y música en directo. La cocina abre de 14:00 a 20:30. El pub tiene también dos saunas, abiertas de 16:00 a 20:00. La sauna cuesta 10 €."
+        "description": "Pub en el centro de Saariselkä. Tiene karaoke, bingo, concursos de preguntas y música en directo. La cocina abre de 14:00 a 20:30. El pub tiene también dos saunas, abiertas de 16:00 a 20:00. La sauna cuesta 10 €."
       },
       "Kaunis Jorma Saariselkä": {
         "type": "Pub",
@@ -485,7 +485,7 @@
       "sub": "La barra, los asientos y los vasos son de hielo. La mayoría abre de diciembre a la primavera."
     },
     "intro": [
-      "Los bares de hielo se construyen con nieve y hielo a principios del invierno. En SnowVillage, en Lainio, el hielo se saca de un río cercano. Las paredes, la barra y los vasos son de hielo, y dentro hace unos −5 °C.",
+      "Los bares de hielo se construyen con nieve y hielo a principios del invierno. En SnowVillage, en Lainio, el hielo se saca de un río cercano. Las paredes, la barra y los vasos son de hielo, y dentro hace unos −5 °C.",
       "Las esculturas son distintas cada invierno. En primavera el bar se derrite. Si quiere visitar un bar de hielo en otra época, vaya a Kemi, donde hay uno interior todo el año."
     ],
     "bookCta": "Ver fechas y reservar",
@@ -502,7 +502,7 @@
       "items": [
         {
           "title": "Temperatura",
-          "body": "Dentro hace unos −5 °C. Póngase abrigo de invierno, gorro, guantes y calzado caliente. Pregunte si allí prestan capas."
+          "body": "Dentro hace unos −5 °C. Póngase abrigo de invierno, gorro, guantes y calzado caliente. Pregunte si allí prestan capas."
         },
         {
           "title": "Duración",
@@ -520,13 +520,13 @@
     },
     "venues": {
       "SnowVillage IceBar": {
-        "description": "Pueblo de nieve en Lainio, entre Levi e Ylläs. Se construye de nuevo cada invierno, y este invierno el tema de las esculturas es Ice Age. Abierto del 25 de diciembre de 2026 al 4 de abril de 2027, de 10:00 a 22:00. Un autobús sale de Levi y de Ylläs tres veces al día. También puede pasar la noche en una habitación de nieve."
+        "description": "Pueblo de nieve en Lainio, entre Levi e Ylläs. Se construye de nuevo cada invierno, y este invierno el tema de las esculturas es Ice Age. Un autobús sale de Levi y de Ylläs tres veces al día. También puede pasar la noche en una habitación de nieve."
       },
       "Arctic SnowHotel IceBar": {
-        "description": "El bar del hotel de nieve, a orillas del lago Lehtojärvi, a una media hora en coche de Rovaniemi. Necesita una entrada del hotel de nieve. Cuesta 35 € para adultos y 17 € para niños. El bar abre de 11:00 a 22:00."
+        "description": "El bar del hotel de nieve, a orillas del lago Lehtojärvi, a una media hora en coche de Rovaniemi. Necesita una entrada del hotel de nieve."
       },
       "Snowman World Ice Bar": {
-        "description": "Bar de hielo en la Aldea de Papá Noel. También es apto para niños, porque la misma entrada incluye los toboganes y la pista de patinaje. La entrada cuesta 35 €, y los menores de 2 años entran gratis. Abierto del 6 de diciembre de 2026 al 17 de marzo de 2027, si el tiempo lo permite."
+        "description": "Bar de hielo en la Aldea de Papá Noel. También es apto para niños, porque la misma entrada incluye los toboganes y la pista de patinaje. Los menores de 2 años entran gratis. El tiempo puede cambiar los días de apertura."
       }
     },
     "verifiedNote": "Los precios y los horarios se consultaron en las webs de los locales el 25 de diciembre de 2026. Pueden cambiar."
@@ -757,7 +757,7 @@
       {
         "name": "Lapland Brewery",
         "location": "Rovaniemi",
-        "description": "La cervecería de Rovaniemi, en Teollisuustie. El pub está junto a los tanques y abre de martes a sábado. Las visitas son los martes y viernes a las 17:00 y a las 18:30, y cuestan 25 €."
+        "description": "La cervecería de Rovaniemi, en Teollisuustie. El pub está junto a los tanques y abre de martes a sábado. Las visitas son los martes y viernes a las 17:00 y a las 18:30, y cuestan 25 €."
       }
     ],
     "realBeers": {
@@ -767,20 +767,20 @@
         {
           "name": "Hippu Lapland Golden Pilsner",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "4,3 %",
-          "desc": "Pils rubia, 4,3 %."
+          "abv": "4,3 %",
+          "desc": "Pils rubia, 4,3 %."
         },
         {
           "name": "Saana Lapland Pale Ale",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "5,5 %",
-          "desc": "Pale ale con un poco de enebro, 5,5 %."
+          "abv": "5,5 %",
+          "desc": "Pale ale con un poco de enebro, 5,5 %."
         },
         {
           "name": "Hölmö IPA",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "5,4 %",
-          "desc": "IPA con sabor a lúpulo, 5,4 %."
+          "abv": "5,4 %",
+          "desc": "IPA con sabor a lúpulo, 5,4 %."
         },
         {
           "name": "Loimu Savulager",
@@ -791,14 +791,14 @@
         {
           "name": "Lapland Original Lager",
           "brewery": "Tornion Panimo · Tornio",
-          "abv": "5,2 %",
-          "desc": "Lager rubia, la cerveza más conocida de la cervecería, 5,2 %."
+          "abv": "5,2 %",
+          "desc": "Lager rubia, la cerveza más conocida de la cervecería, 5,2 %."
         },
         {
           "name": "Routa Imperial Stout Bourbon Oaked",
           "brewery": "Tornion Panimo · Tornio",
-          "abv": "8,0 %",
-          "desc": "Cerveza oscura y fuerte, madurada en roble, 8,0 %."
+          "abv": "8,0 %",
+          "desc": "Cerveza oscura y fuerte, madurada en roble, 8,0 %."
         }
       ]
     }
@@ -828,7 +828,7 @@
       "title": "Lonkero, nacido para los Juegos Olímpicos",
       "body": [
         "En 1952 se celebraron en Helsinki los Juegos Olímpicos de verano. Llegaron tantos visitantes que hacía falta una bebida ya mezclada que fuera fácil de vender.",
-        "La bebida se hizo con ginebra y pomelo. Tiene un 5,5 % de alcohol. Estaba pensada solo para los Juegos, pero se siguió vendiendo.",
+        "La bebida se hizo con ginebra y pomelo. Tiene un 5,5 % de alcohol. Estaba pensada solo para los Juegos, pero se siguió vendiendo.",
         "Hoy hay lonkero en casi todos los bares y tiendas. Existen muchos sabores, y algunos son sin alcohol."
       ]
     },
@@ -921,7 +921,8 @@
       "otherCities": "Beber en otro lugar de Laponia",
       "allBars": "Todos los bares →",
       "eatHere": "Dónde comer en {{at}}",
-      "nightlifeHere": "Vida nocturna en {{at}}"
+      "nightlifeHere": "Vida nocturna en {{at}}",
+      "countShort": "{{count}} bares"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
@@ -933,8 +934,8 @@
       "intro": "La mayoría de los bares están en el centro, en unas pocas calles. En Café & Bar 21, en Rovakatu, sirven cócteles, y Uitto Pub está en Korkalonkatu. Kauppayhtiö, en Valtakatu, tiene comida y música. Roy Club, en Maakuntakatu, abre todas las noches. Fuera del centro están el pub de Lapland Brewery y el bar de hielo del Arctic SnowHotel.",
       "know": [
         "Para ir a Lapland Brewery, a Pub Sarvi y al bar de hielo necesita un taxi o un coche.",
-        "El bar de hielo abre del 15 de diciembre al 31 de marzo, de 11:00 a 22:00. Necesita una entrada del hotel de nieve, que cuesta 35 €.",
-        "Las visitas a la cervecería son los martes y viernes a las 17:00 y a las 18:30. Cuestan 25 €."
+        "El bar de hielo abre del 15 de diciembre al 31 de marzo, de 11:00 a 22:00. Necesita una entrada del hotel de nieve, que cuesta 35 €.",
+        "Las visitas a la cervecería son los martes y viernes a las 17:00 y a las 18:30. Cuestan 25 €."
       ],
       "barsCta": "Ver bares en Rovaniemi",
       "hotelCta": "Buscar hotel en Rovaniemi"

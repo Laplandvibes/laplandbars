@@ -89,7 +89,7 @@ function Linkit({ bar, campaign, tiivis = false }: { bar: Bar; campaign: string;
       )}
       {menu && (
         <a href={withReferral(menu.url, `${campaign}_menu`)} target="_blank" rel="nofollow noopener">
-          {menu.kind === 'pdf' ? t('bars.venueMenuPdf') : t('bars.venueMenu')}<Nuoli suunta="ulos" />
+          {t('bars.venueMenu')}<Nuoli suunta="ulos" />
         </a>
       )}
       {kartta && <a href={kartta} target="_blank" rel="nofollow noopener">{t('bars.venueMap')}<Nuoli suunta="ulos" /></a>}
@@ -120,7 +120,8 @@ export function BaarinRivit({ bar, campaign }: { bar: Bar; campaign: string }) {
 
 /** Kaksi ensimmäistä virkettä: missä baari on ja mitä siellä on. Loput ovat paikkakunnan sivulla. */
 const alku = (s: string) => {
-  const v = s.match(/[^.!?。！？]+[.!?。！？]+(?:\s|$)?/g) ?? [s];
+  // Piste päättää virkkeen vain ennen väliä: saksan 1.700 ja klo 17.00 eivät katkaise tekstiä.
+  const v = s.match(/.+?(?:[.!?]+(?=\s|$)|[。！？]+|$)\s*/g) ?? [s];
   return v.slice(0, 2).join('').trim();
 };
 

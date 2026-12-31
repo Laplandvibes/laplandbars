@@ -23,7 +23,7 @@
       "cards": [
         {
           "title": "Isbarer",
-          "desc": "Baren, stolarna och glasen är av is. Inne är det ungefär −5 °C, så klä dig varmt."
+          "desc": "Baren, stolarna och glasen är av is. Inne är det ungefär −5 °C, så klä dig varmt."
         },
         {
           "title": "Afterski",
@@ -53,7 +53,7 @@
       "items": [
         {
           "q": "Vad är en isbar i Lappland?",
-          "a": "En isbar är byggd av is och snö. Även glasen är av is. Inne är det ungefär −5 °C, så klä dig varmt. De flesta byggs upp på nytt varje vinter och har öppet från december till våren. I Kemi finns en isbar inomhus året runt."
+          "a": "En isbar är byggd av is och snö. Även glasen är av is. Inne är det ungefär −5 °C, så klä dig varmt. De flesta byggs upp på nytt varje vinter och har öppet från december till våren. I Kemi finns en isbar inomhus året runt."
         },
         {
           "q": "Var finns det afterski i Levi och Ylläs?",
@@ -65,7 +65,7 @@
         },
         {
           "q": "När har barerna öppet?",
-          "a": "Många pubar öppnar på eftermiddagen. Serveringen slutar klockan 01:30, men en del ställen får fortsätta till klockan 04:00. På skidorterna har barerna öppet längst på vintern. På hösten och våren är många stängda, så kolla öppettiderna innan du åker."
+          "a": "Många pubar öppnar på eftermiddagen. Serveringen slutar klockan 01:30, men en del ställen får fortsätta till klockan 04:00. På skidorterna har barerna öppet längst på vintern. På hösten och våren är många stängda, så kolla öppettiderna innan du åker."
         },
         {
           "q": "Vilka lokala drycker kan man prova?",
@@ -73,7 +73,7 @@
         },
         {
           "q": "Var kan man köpa alkohol?",
-          "a": "I mataffären finns öl, cider och vin med högst 8 procent alkohol. De säljs klockan 9:00–21:00. Starkare drycker finns bara på Alko. Alko stänger tidigt, och många butiker är stängda på söndagar. Från en liten by kan det vara långt till närmaste Alko."
+          "a": "I mataffären finns öl, cider och vin med högst 8 procent alkohol. De säljs klockan 9:00⁠–⁠21:00. Starkare drycker finns bara på Alko. Alko stänger tidigt, och många butiker är stängda på söndagar. Från en liten by kan det vara långt till närmaste Alko."
         }
       ]
     },
@@ -139,7 +139,7 @@
       },
       "Ice Bar @ Arctic SnowHotel": {
         "type": "Isbar",
-        "description": "Baren är gjord av is och snö, och dryckerna serveras i isglas. Den ligger i Lehtojärvi, ungefär en halvtimmes bilresa från Rovaniemi. Du behöver en biljett till snöhotellet, som kostar 35 € för vuxna och 17 € för barn. Hotellets gäster behöver ingen biljett. Klä dig varmt.",
+        "description": "Baren är gjord av is och snö, och dryckerna serveras i isglas. Den ligger i Lehtojärvi, ungefär en halvtimmes bilresa från Rovaniemi. Du behöver en biljett till snöhotellet, som kostar 35 € för vuxna och 17 € för barn. Hotellets gäster behöver ingen biljett. Klä dig varmt.",
         "tour": {}
       },
       "Hullu Poro Areena": {
@@ -176,7 +176,7 @@
       },
       "Lapland Brewery": {
         "type": "Bryggeri och pub",
-        "description": "Rovaniemis eget bryggeri ligger på Teollisuustie, en kort bilresa från centrum. Ölet kan du dricka i puben bredvid tankarna. Öppna bryggerivisningar hålls på tisdagar och fredagar klockan 17:00 och 18:30. De kostar 25 €, och provsmakning ingår.",
+        "description": "Rovaniemis eget bryggeri ligger på Teollisuustie, en kort bilresa från centrum. Ölet kan du dricka i puben bredvid tankarna. Öppna bryggerivisningar hålls på tisdagar och fredagar klockan 17:00 och 18:30. De kostar 25 €, och provsmakning ingår.",
         "tour": {
           "directLabel": "Boka på bryggeriets webbplats"
         }
@@ -219,7 +219,7 @@
       },
       "Teerenpesä": {
         "type": "Restaurang, pub och nattklubb",
-        "description": "Restaurang, pub och nattklubb i samma hus i centrum av Saariselkä. I puben finns biljard, dart och sport på skärmar. På vintern har diskot öppet varje kväll klockan 21:00–01:30."
+        "description": "Restaurang, pub och nattklubb i samma hus i centrum av Saariselkä. I puben finns biljard, dart och sport på skärmar. På vintern har diskot öppet varje kväll klockan 21:00⁠–⁠01:30."
       },
       "Bar Ihku Ruka": {
         "type": "Karaokebar och nattklubb",
@@ -227,7 +227,7 @@
       },
       "Ravintola Zone": {
         "type": "Nattklubb och livemusikrestaurang",
-        "description": "Restaurang i byn Ruka. På dagen får du frukost, lunch och grillmat. På kvällen är det spelningar och dans, och karaoken börjar klockan 21:00."
+        "description": "Restaurang i byn Ruka. På dagen får du frukost, lunch och grillmat. På kvällen är det spelningar och dans, och karaoken börjar klockan 21:00."
       },
       "Rinneravintola Piste": {
         "type": "Backbar",
@@ -239,7 +239,7 @@
       },
       "Lobby Bar Scandic Rukahovi": {
         "type": "Lobbybar på hotell",
-        "description": "Hotellets lobbybar mitt i byn Ruka. Kaffe serveras från klockan 7:00 på morgonen, och sport visas på en stor skärm."
+        "description": "Hotellets lobbybar mitt i byn Ruka. Kaffe serveras från klockan 7:00 på morgonen, och sport visas på en stor skärm."
       },
       "Restaurant Colorado Ruka": {
         "type": "Bar och grill",
@@ -295,7 +295,7 @@
       },
       "Hanki Baari Pyhä": {
         "type": "Backbar (vintersäsong)",
-        "description": "Bar vid foten av Pyhäs norra backar, öppen på vintern. Här finns öl, vin, kaffe och mat. På helgerna är det ofta en spelning. Efter klockan 21:00 är åldersgränsen 18, om inte en förälder är med."
+        "description": "Bar vid foten av Pyhäs norra backar, öppen på vintern. Här finns öl, vin, kaffe och mat. På helgerna är det ofta en spelning. Efter klockan 21:00 är åldersgränsen 18, om inte en förälder är med."
       },
       "Mesta": {
         "type": "Backbar",
@@ -327,7 +327,7 @@
       },
       "Ravintola Sallan Maja": {
         "type": "Karaokepub",
-        "description": "Restaurang och pub i byn Salla. På dagen serveras lunch. På helgerna sjungs det karaoke och spelas brädspel i puben. Efter klockan 22:00 är åldersgränsen 18."
+        "description": "Restaurang och pub i byn Salla. På dagen serveras lunch. På helgerna sjungs det karaoke och spelas brädspel i puben. Efter klockan 22:00 är åldersgränsen 18."
       },
       "Evakko Pub": {
         "type": "Karaokepub i byn",
@@ -363,11 +363,11 @@
       },
       "Local Pub Panimo Saariselkä": {
         "type": "Pub",
-        "description": "Pub i centrum av Saariselkä. Här finns karaoke, bingo, frågesport och livemusik. Köket har öppet klockan 14:00–20:30. Puben har också två bastur som är öppna klockan 16:00–20:00. Bastun kostar 10 €."
+        "description": "Pub i centrum av Saariselkä. Här finns karaoke, bingo, frågesport och livemusik. Köket har öppet klockan 14:00⁠–⁠20:30. Puben har också två bastur som är öppna klockan 16:00⁠–⁠20:00. Bastun kostar 10 €."
       },
       "Kaunis Jorma Saariselkä": {
         "type": "Pub",
-        "description": "Liten pub i centrum av Saariselkä, öppen året runt. Här finns öppen spis, terrass och karaoke. På torsdagar klockan 19:00 spelar man gratis bingo."
+        "description": "Liten pub i centrum av Saariselkä, öppen året runt. Här finns öppen spis, terrass och karaoke. På torsdagar klockan 19:00 spelar man gratis bingo."
       },
       "Kieppi Kitchen & Bar": {
         "type": "Restaurang och bar",
@@ -485,7 +485,7 @@
       "sub": "Baren, stolarna och glasen är av is. De flesta har öppet från december till våren."
     },
     "intro": [
-      "Isbarerna byggs av snö och is i början av vintern. I SnowVillage i Lainio tas isen från en älv i närheten. Väggarna, disken och glasen är av is, och inne är det ungefär −5 °C.",
+      "Isbarerna byggs av snö och is i början av vintern. I SnowVillage i Lainio tas isen från en älv i närheten. Väggarna, disken och glasen är av is, och inne är det ungefär −5 °C.",
       "Skulpturerna är olika varje vinter. På våren smälter baren. Vill du besöka en isbar någon annan tid kan du åka till Kemi, där det finns en inomhus året runt."
     ],
     "bookCta": "Se datum och boka",
@@ -493,7 +493,7 @@
     "venueWebsite": "Ställets egen webbplats",
     "band": {
       "title": "Du kan också sova i ett snörum",
-      "body": "Arctic SnowHotel och SnowVillage har snörum. Du sover i en varm sovsäck, fast det är minusgrader i rummet. Ta med mössa och yllesockor. På SnowHotel får du tillgång till rummet klockan 21:00.",
+      "body": "Arctic SnowHotel och SnowVillage har snörum. Du sover i en varm sovsäck, fast det är minusgrader i rummet. Ta med mössa och yllesockor. På SnowHotel får du tillgång till rummet klockan 21:00.",
       "ctaArctic": "Rum på Arctic SnowHotel",
       "ctaLainio": "Lainio Snow Village"
     },
@@ -502,7 +502,7 @@
       "items": [
         {
           "title": "Temperatur",
-          "body": "Inne är det ungefär −5 °C. Ta på dig vinterjacka, mössa, handskar och varma skor. Fråga om du kan låna en cape på plats."
+          "body": "Inne är det ungefär −5 °C. Ta på dig vinterjacka, mössa, handskar och varma skor. Fråga om du kan låna en cape på plats."
         },
         {
           "title": "Längd",
@@ -514,19 +514,19 @@
         },
         {
           "title": "Säsong",
-          "body": "Isbaren på Arctic SnowHotel har öppet 15.12–31.3 och SnowVillage 25.12.2026–4.4.2027. I Kemi finns en isbar inomhus året runt."
+          "body": "Isbaren på Arctic SnowHotel har öppet 15.12⁠–⁠31.3 och SnowVillage 25.12.2026⁠–⁠4.4.2027. I Kemi finns en isbar inomhus året runt."
         }
       ]
     },
     "venues": {
       "SnowVillage IceBar": {
-        "description": "Snöby i Lainio mellan Levi och Ylläs. Den byggs upp på nytt varje vinter, och den här vintern är Ice Age temat för skulpturerna. Öppet 25.12.2026–4.4.2027 klockan 10:00–22:00. En buss går från Levi och Ylläs tre gånger om dagen. Du kan också övernatta i ett snörum."
+        "description": "Snöby i Lainio mellan Levi och Ylläs. Den byggs upp på nytt varje vinter, och den här vintern är Ice Age temat för skulpturerna. En buss går från Levi och Ylläs tre gånger om dagen. Du kan också övernatta i ett snörum."
       },
       "Arctic SnowHotel IceBar": {
-        "description": "Snöhotellets bar vid sjön Lehtojärvi, ungefär en halvtimmes bilresa från Rovaniemi. Du behöver en biljett till snöhotellet. Den kostar 35 € för vuxna och 17 € för barn. Baren har öppet klockan 11:00–22:00."
+        "description": "Snöhotellets bar vid sjön Lehtojärvi, ungefär en halvtimmes bilresa från Rovaniemi. Du behöver en biljett till snöhotellet."
       },
       "Snowman World Ice Bar": {
-        "description": "Isbar i Santa Claus Village. Den passar också för barn, för samma biljett gäller i pulkabacken och på skridskobanan. Biljetten kostar 35 €, och barn under 2 år går in gratis. Öppet 6.12.2026–17.3.2027, om vädret tillåter."
+        "description": "Isbar i Santa Claus Village. Den passar också för barn, för samma biljett gäller i pulkabacken och på skridskobanan. Barn under 2 år går in gratis. Vädret kan påverka öppettiderna."
       }
     },
     "verifiedNote": "Priser och tider är hämtade från ställenas egna webbplatser 25.12.2026. De kan ändras."
@@ -757,7 +757,7 @@
       {
         "name": "Lapland Brewery",
         "location": "Rovaniemi",
-        "description": "Rovaniemis eget bryggeri på Teollisuustie. Puben ligger bredvid tankarna och har öppet från tisdag till lördag. Bryggerivisningar hålls på tisdagar och fredagar klockan 17:00 och 18:30 och kostar 25 €."
+        "description": "Rovaniemis eget bryggeri på Teollisuustie. Puben ligger bredvid tankarna och har öppet från tisdag till lördag. Bryggerivisningar hålls på tisdagar och fredagar klockan 17:00 och 18:30 och kostar 25 €."
       }
     ],
     "realBeers": {
@@ -767,20 +767,20 @@
         {
           "name": "Hippu Lapland Golden Pilsner",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "4,3 %",
-          "desc": "Ljus pilsner, 4,3 %."
+          "abv": "4,3 %",
+          "desc": "Ljus pilsner, 4,3 %."
         },
         {
           "name": "Saana Lapland Pale Ale",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "5,5 %",
-          "desc": "Pale ale med lite enbär, 5,5 %."
+          "abv": "5,5 %",
+          "desc": "Pale ale med lite enbär, 5,5 %."
         },
         {
           "name": "Hölmö IPA",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "5,4 %",
-          "desc": "IPA med tydlig humlesmak, 5,4 %."
+          "abv": "5,4 %",
+          "desc": "IPA med tydlig humlesmak, 5,4 %."
         },
         {
           "name": "Loimu Savulager",
@@ -791,14 +791,14 @@
         {
           "name": "Lapland Original Lager",
           "brewery": "Tornion Panimo · Tornio",
-          "abv": "5,2 %",
-          "desc": "Ljus lager, bryggeriets mest kända öl, 5,2 %."
+          "abv": "5,2 %",
+          "desc": "Ljus lager, bryggeriets mest kända öl, 5,2 %."
         },
         {
           "name": "Routa Imperial Stout Bourbon Oaked",
           "brewery": "Tornion Panimo · Tornio",
-          "abv": "8,0 %",
-          "desc": "Mörk och stark öl som har lagrats på ek, 8,0 %."
+          "abv": "8,0 %",
+          "desc": "Mörk och stark öl som har lagrats på ek, 8,0 %."
         }
       ]
     }
@@ -921,7 +921,8 @@
       "otherCities": "Drick någon annanstans i Lappland",
       "allBars": "Alla barer →",
       "eatHere": "Var man äter i {{at}}",
-      "nightlifeHere": "Nattliv i {{at}}"
+      "nightlifeHere": "Nattliv i {{at}}",
+      "countShort": "{{count}} barer"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
@@ -933,8 +934,8 @@
       "intro": "De flesta barerna ligger i centrum, inom några få gator. Cocktails får du på Café & Bar 21 på Rovakatu, och Uitto Pub ligger på Korkalonkatu. Kauppayhtiö på Valtakatu har mat och musik. Roy Club på Maakuntakatu har öppet varje natt. Utanför centrum ligger Lapland Brewerys bryggeripub och isbaren på Arctic SnowHotel.",
       "know": [
         "Till Lapland Brewery, Pub Sarvi och isbaren behöver du taxi eller bil.",
-        "Isbaren har öppet 15.12–31.3 klockan 11:00–22:00. Du behöver en biljett till snöhotellet, som kostar 35 €.",
-        "Bryggerivisningar hålls på tisdagar och fredagar klockan 17:00 och 18:30. De kostar 25 €."
+        "Isbaren har öppet 15.12⁠–⁠31.3 klockan 11:00⁠–⁠22:00. Du behöver en biljett till snöhotellet, som kostar 35 €.",
+        "Bryggerivisningar hålls på tisdagar och fredagar klockan 17:00 och 18:30. De kostar 25 €."
       ],
       "barsCta": "Se barer i Rovaniemi",
       "hotelCta": "Hitta hotell i Rovaniemi"
@@ -978,7 +979,7 @@
       "description": "Var man dricker i Saariselkä. Pubar i byns centrum, en gastropub, en dansrestaurang och en norrskenslounge på toppen av Kaunispää.",
       "h1": "Barer i Saariselkä",
       "tagline": "Till de flesta barerna i byn kan du gå till fots.",
-      "intro": "I byn ligger Gastropub Giitu, Teerenpesä, Local Pub Panimo och Kaunis Jorma. Teerenpesä har en pub och en nattklubb, och på vintern har diskot öppet varje kväll till klockan 01:30. Panimo har öppet till klockan 03:00 på fredagar och lördagar. På Kaunispää ligger Star Arctic Hotels bar och restaurangen på toppen. Mettäbaari ligger i skogen längs skidspåret.",
+      "intro": "I byn ligger Gastropub Giitu, Teerenpesä, Local Pub Panimo och Kaunis Jorma. Teerenpesä har en pub och en nattklubb, och på vintern har diskot öppet varje kväll till klockan 01:30. Panimo har öppet till klockan 03:00 på fredagar och lördagar. På Kaunispää ligger Star Arctic Hotels bar och restaurangen på toppen. Mettäbaari ligger i skogen längs skidspåret.",
       "know": [
         "Mettäbaari ligger två kilometer från byn. Dit kan du gå eller åka skidor.",
         "På toppen av Kaunispää kan du se norrsken på onsdags- och lördagskvällar på vintern. Du behöver biljett.",
@@ -1027,7 +1028,7 @@
       "tagline": "Sex barer, varav en på fjällets topp.",
       "intro": "Vid foten av backarna ligger Huttuhippu och Hanki Baari, och Mesta ligger mitt bland backarna. Sport Bar Pyhä ligger i köpcentrumet och har öppet året runt. CAMP Kitchen & Bar ligger intill Hotel Pyhätunturi. Vinbaren Pyhä Dreams ligger på fjällets topp, och dit åker du med utsiktsliften.",
       "know": [
-        "På Hanki Baari är åldersgränsen 18 efter klockan 21:00, om inte en förälder är med. På spelningar är den alltid 18.",
+        "På Hanki Baari är åldersgränsen 18 efter klockan 21:00, om inte en förälder är med. På spelningar är den alltid 18.",
         "Boka vinprovningen i förväg. Liftkortet köper du separat."
       ],
       "barsCta": "Se barer i Pyhä",
@@ -1078,7 +1079,7 @@
     "temperature": "Inne",
     "closeMenu": "Stäng menyn",
     "hoursRead": "Öppettiderna är hämtade från barernas egna webbplatser {{date}}. På helgdagar kan de vara annorlunda, så kolla dem innan du åker.",
-    "serving": "I Finland slutar alkoholserveringen vanligtvis klockan 01:30, och med förlängd serveringstid senast klockan 04:00.",
+    "serving": "I Finland slutar alkoholserveringen vanligtvis klockan 01:30, och med förlängd serveringstid senast klockan 04:00.",
     "ratingsRead": "Betygen kommer från Google, hämtade {{date}}.",
     "holiday": "Helgdag, kontrollera öppettiderna"
   }

@@ -23,7 +23,7 @@
       "cards": [
         {
           "title": "Ice Bars",
-          "desc": "The bar, the seats and the glasses are ice. It is about −5 °C inside, so dress warmly."
+          "desc": "The bar, the seats and the glasses are ice. It is about −5 °C inside, so dress warmly."
         },
         {
           "title": "Après-ski",
@@ -53,7 +53,7 @@
       "items": [
         {
           "q": "What is an ice bar in Lapland?",
-          "a": "An ice bar is made of ice and snow. The glasses are ice too. It is about −5 °C inside, so dress warmly. Most are rebuilt every winter and open from December to spring. Kemi has an indoor ice bar all year."
+          "a": "An ice bar is made of ice and snow. The glasses are ice too. It is about −5 °C inside, so dress warmly. Most are rebuilt every winter and open from December to spring. Kemi has an indoor ice bar all year."
         },
         {
           "q": "Where is there après-ski in Levi and Ylläs?",
@@ -327,7 +327,7 @@
       },
       "Local Pub Panimo Saariselkä": {
         "type": "Pub",
-        "description": "A pub in the centre of Saariselkä with karaoke, bingo, quizzes and live music. The kitchen is open 14:00–20:30. The pub also has two saunas, open 16:00–20:00. The sauna costs €10."
+        "description": "A pub in the centre of Saariselkä with karaoke, bingo, quizzes and live music. The kitchen is open 14:00⁠–⁠20:30. The pub also has two saunas, open 16:00⁠–⁠20:00. The sauna costs €10."
       },
       "Kaunis Jorma Saariselkä": {
         "type": "Pub",
@@ -467,7 +467,7 @@
       },
       "Teerenpesä": {
         "type": "Restaurant, pub and nightclub",
-        "description": "A restaurant, pub and nightclub in one building in the centre of Saariselkä. The pub has pool, darts and sport on screens. In winter the disco is open every night 21:00–01:30."
+        "description": "A restaurant, pub and nightclub in one building in the centre of Saariselkä. The pub has pool, darts and sport on screens. In winter the disco is open every night 21:00⁠–⁠01:30."
       }
     },
     "cityNav": {
@@ -485,7 +485,7 @@
       "sub": "The bar, the seats and the glasses are ice. Most are open from December to spring."
     },
     "intro": [
-      "Ice bars are built from snow and ice in early winter. At SnowVillage in Lainio the ice comes from the nearby river. The walls, the counter and the glasses are ice, and it is about −5 °C inside.",
+      "Ice bars are built from snow and ice in early winter. At SnowVillage in Lainio the ice comes from the nearby river. The walls, the counter and the glasses are ice, and it is about −5 °C inside.",
       "The sculptures are different every winter. In spring the bar melts. If you want to visit an ice bar at another time, go to Kemi, which has one indoors all year."
     ],
     "bookCta": "See dates and book",
@@ -502,7 +502,7 @@
       "items": [
         {
           "title": "Temperature",
-          "body": "It is about −5 °C inside. Wear a winter coat, a hat, gloves and warm shoes. Ask if you can borrow a cape."
+          "body": "It is about −5 °C inside. Wear a winter coat, a hat, gloves and warm shoes. Ask if you can borrow a cape."
         },
         {
           "title": "Duration",
@@ -520,13 +520,13 @@
     },
     "venues": {
       "SnowVillage IceBar": {
-        "description": "A snow village in Lainio, between Levi and Ylläs. It is rebuilt every winter, and this winter's sculptures are about Ice Age. Open 25 December 2026 to 4 April 2027, 10:00–22:00. A bus runs from Levi and Ylläs three times a day. You can also stay the night in a snow room."
+        "description": "A snow village in Lainio, between Levi and Ylläs. It is rebuilt every winter, and this winter's sculptures are about Ice Age. A bus runs from Levi and Ylläs three times a day. You can also stay the night in a snow room."
       },
       "Arctic SnowHotel IceBar": {
-        "description": "The snow hotel's bar by Lake Lehtojärvi, about half an hour's drive from Rovaniemi. You need a ticket to the snow hotel. It costs €35 for adults and €17 for children. The bar is open 11:00–22:00."
+        "description": "The snow hotel's bar by Lake Lehtojärvi, about half an hour's drive from Rovaniemi. You need a ticket to the snow hotel."
       },
       "Snowman World Ice Bar": {
-        "description": "An ice bar at Santa Claus Village. It suits children too, because the same ticket includes the slides and the ice rink. A ticket costs €35, and children under 2 get in free. Open 6 December 2026 to 17 March 2027, weather permitting."
+        "description": "An ice bar at Santa Claus Village. It suits children too, because the same ticket includes the slides and the ice rink. Children under 2 get in free. The weather can change the opening days."
       }
     },
     "verifiedNote": "Prices and times were read on the venues' own websites on 25 December 2026. They may change."
@@ -767,19 +767,19 @@
         {
           "name": "Hippu Lapland Golden Pilsner",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "4,3 %",
+          "abv": "4,3 %",
           "desc": "A pale pilsner, 4.3%."
         },
         {
           "name": "Saana Lapland Pale Ale",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "5,5 %",
+          "abv": "5,5 %",
           "desc": "A pale ale with a little juniper, 5.5%."
         },
         {
           "name": "Hölmö IPA",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "5,4 %",
+          "abv": "5,4 %",
           "desc": "A hoppy IPA, 5.4%."
         },
         {
@@ -791,13 +791,13 @@
         {
           "name": "Lapland Original Lager",
           "brewery": "Tornion Panimo · Tornio",
-          "abv": "5,2 %",
+          "abv": "5,2 %",
           "desc": "A pale lager and the brewery's best-known beer, 5.2%."
         },
         {
           "name": "Routa Imperial Stout Bourbon Oaked",
           "brewery": "Tornion Panimo · Tornio",
-          "abv": "8,0 %",
+          "abv": "8,0 %",
           "desc": "A dark, strong beer aged on oak, 8.0%."
         }
       ]
@@ -921,7 +921,8 @@
       "otherCities": "Drink somewhere else in Lapland",
       "allBars": "All bars →",
       "eatHere": "Where to eat in {{at}}",
-      "nightlifeHere": "Nightlife in {{at}}"
+      "nightlifeHere": "Nightlife in {{at}}",
+      "countShort": "{{count}} bars"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
@@ -933,7 +934,7 @@
       "intro": "Most bars are in the centre within a few streets. Go to Café & Bar 21 on Rovakatu for cocktails. Uitto Pub is on Korkalonkatu. Kauppayhtiö on Valtakatu has food and music. Roy Club on Maakuntakatu is open every night. Outside the centre are Lapland Brewery's pub and the ice bar at Arctic SnowHotel.",
       "know": [
         "You need a taxi or a car to reach Lapland Brewery, Pub Sarvi and the ice bar.",
-        "The ice bar is open 15 December to 31 March, 11:00–22:00. You need a snow hotel ticket, which costs €35.",
+        "The ice bar is open 15 December to 31 March, 11:00⁠–⁠22:00. You need a snow hotel ticket, which costs €35.",
         "Brewery tours run on Tuesdays and Fridays at 17:00 and 18:30 and cost €25."
       ],
       "barsCta": "See bars in Rovaniemi",

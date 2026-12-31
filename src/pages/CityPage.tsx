@@ -117,7 +117,7 @@ export default function CityPage() {
                     <div className="ev-kortti-kuva"><PaikanKuva city={c.city} sizes="(min-width: 1024px) 350px, 50vw" /></div>
                     <div className="ev-kortti-sisus">
                       <h3>{t(`cities.${c.slug}.name`)}</h3>
-                      <p>{t('cities.shared.countLabel', { count: barsForCity(c.city).length, at: t(`cities.${c.slug}.at`) })}</p>
+                      <p>{t('cities.shared.countShort', { count: barsForCity(c.city).length })}</p>
                     </div>
                   </Link>
                 </li>

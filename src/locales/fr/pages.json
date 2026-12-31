@@ -23,7 +23,7 @@
       "cards": [
         {
           "title": "Bars de glace",
-          "desc": "Le bar, les sièges et les verres sont en glace. Il fait environ −5 °C à l’intérieur, habillez-vous donc chaudement."
+          "desc": "Le bar, les sièges et les verres sont en glace. Il fait environ −5 °C à l’intérieur, habillez-vous donc chaudement."
         },
         {
           "title": "Après-ski",
@@ -53,7 +53,7 @@
       "items": [
         {
           "q": "Qu'est-ce qu'un bar de glace en Laponie ?",
-          "a": "Un bar de glace est fait de glace et de neige. Les verres aussi sont en glace. Il fait environ −5 °C à l’intérieur, habillez-vous donc chaudement. La plupart sont reconstruits chaque hiver et ouvrent de décembre au printemps. À Kemi, un bar de glace en intérieur est ouvert toute l’année."
+          "a": "Un bar de glace est fait de glace et de neige. Les verres aussi sont en glace. Il fait environ −5 °C à l’intérieur, habillez-vous donc chaudement. La plupart sont reconstruits chaque hiver et ouvrent de décembre au printemps. À Kemi, un bar de glace en intérieur est ouvert toute l’année."
         },
         {
           "q": "Où se passe l’après-ski à Levi et à Ylläs ?",
@@ -65,7 +65,7 @@
         },
         {
           "q": "Quand les bars sont-ils ouverts ?",
-          "a": "Beaucoup de pubs ouvrent l’après-midi. Le service d’alcool s’arrête à 1 h 30, mais certains établissements peuvent continuer jusqu’à 4 h. Dans les stations de ski, c’est en hiver que les bars restent ouverts le plus longtemps. En automne et au printemps, beaucoup sont fermés, vérifiez donc les horaires avant de partir."
+          "a": "Beaucoup de pubs ouvrent l’après-midi. Le service d’alcool s’arrête à 1 h 30, mais certains établissements peuvent continuer jusqu’à 4 h. Dans les stations de ski, c’est en hiver que les bars restent ouverts le plus longtemps. En automne et au printemps, beaucoup sont fermés, vérifiez donc les horaires avant de partir."
         },
         {
           "q": "Quelles boissons locales peut-on goûter ?",
@@ -73,7 +73,7 @@
         },
         {
           "q": "Où acheter de l’alcool ?",
-          "a": "Les supermarchés vendent de la bière, du cidre et du vin à 8 % d’alcool maximum. Ils les vendent de 9 h à 21 h. Les boissons plus fortes ne se trouvent que chez Alko. Alko ferme tôt, et beaucoup de ses magasins sont fermés le dimanche. Depuis un petit village, l’Alko le plus proche peut être loin."
+          "a": "Les supermarchés vendent de la bière, du cidre et du vin à 8 % d’alcool maximum. Ils les vendent de 9 h à 21 h. Les boissons plus fortes ne se trouvent que chez Alko. Alko ferme tôt, et beaucoup de ses magasins sont fermés le dimanche. Depuis un petit village, l’Alko le plus proche peut être loin."
         }
       ]
     },
@@ -139,7 +139,7 @@
       },
       "Ice Bar @ Arctic SnowHotel": {
         "type": "Bar de glace",
-        "description": "Le bar est fait de glace et de neige, et les boissons sont servies dans des verres en glace. Il se trouve à Lehtojärvi, à environ une demi-heure de route de Rovaniemi. Il vous faut un billet pour l’hôtel de neige, qui coûte 35 € pour un adulte et 17 € pour un enfant. Les clients de l’hôtel n’ont pas besoin de billet. Habillez-vous chaudement.",
+        "description": "Le bar est fait de glace et de neige, et les boissons sont servies dans des verres en glace. Il se trouve à Lehtojärvi, à environ une demi-heure de route de Rovaniemi. Il vous faut un billet pour l’hôtel de neige, qui coûte 35 € pour un adulte et 17 € pour un enfant. Les clients de l’hôtel n’ont pas besoin de billet. Habillez-vous chaudement.",
         "tour": {}
       },
       "Hullu Poro Areena": {
@@ -176,7 +176,7 @@
       },
       "Lapland Brewery": {
         "type": "Brasserie et pub",
-        "description": "La brasserie de Rovaniemi se trouve sur Teollisuustie, à un court trajet en voiture du centre. Vous pouvez boire la bière au pub, à côté des cuves. Les visites ouvertes ont lieu le mardi et le vendredi à 17 h et 18 h 30. Elles coûtent 25 €, dégustation comprise.",
+        "description": "La brasserie de Rovaniemi se trouve sur Teollisuustie, à un court trajet en voiture du centre. Vous pouvez boire la bière au pub, à côté des cuves. Les visites ouvertes ont lieu le mardi et le vendredi à 17 h et 18 h 30. Elles coûtent 25 €, dégustation comprise.",
         "tour": {
           "directLabel": "Réserver sur le site de la brasserie"
         }
@@ -219,7 +219,7 @@
       },
       "Teerenpesä": {
         "type": "Restaurant, pub et discothèque",
-        "description": "Restaurant, pub et discothèque dans le même bâtiment, au centre de Saariselkä. Au pub, il y a un billard, des fléchettes et du sport sur les écrans. En hiver, la discothèque est ouverte tous les soirs de 21 h à 1 h 30."
+        "description": "Restaurant, pub et discothèque dans le même bâtiment, au centre de Saariselkä. Au pub, il y a un billard, des fléchettes et du sport sur les écrans. En hiver, la discothèque est ouverte tous les soirs de 21 h à 1 h 30."
       },
       "Bar Ihku Ruka": {
         "type": "Bar karaoké et discothèque",
@@ -227,7 +227,7 @@
       },
       "Ravintola Zone": {
         "type": "Club et restaurant live",
-        "description": "Restaurant dans le village de Ruka. En journée, il sert le petit-déjeuner, le déjeuner et des grillades. Le soir, il y a des concerts et de la danse, et le karaoké commence à 21 h."
+        "description": "Restaurant dans le village de Ruka. En journée, il sert le petit-déjeuner, le déjeuner et des grillades. Le soir, il y a des concerts et de la danse, et le karaoké commence à 21 h."
       },
       "Rinneravintola Piste": {
         "type": "Bar de piste",
@@ -239,7 +239,7 @@
       },
       "Lobby Bar Scandic Rukahovi": {
         "type": "Bar du hall d'hôtel",
-        "description": "Bar du hall d’un hôtel, au milieu du village de Ruka. Le café est servi le matin dès 7 h, et le sport passe sur un grand écran."
+        "description": "Bar du hall d’un hôtel, au milieu du village de Ruka. Le café est servi le matin dès 7 h, et le sport passe sur un grand écran."
       },
       "Restaurant Colorado Ruka": {
         "type": "Bar et grill",
@@ -295,7 +295,7 @@
       },
       "Hanki Baari Pyhä": {
         "type": "Bar de piste (saison d'hiver)",
-        "description": "Bar au pied des pistes nord de Pyhä, ouvert en hiver. On y sert de la bière, du vin, du café et à manger. Il y a souvent un concert le week-end. Après 21 h, l’âge minimum est de 18 ans, sauf si un parent vous accompagne."
+        "description": "Bar au pied des pistes nord de Pyhä, ouvert en hiver. On y sert de la bière, du vin, du café et à manger. Il y a souvent un concert le week-end. Après 21 h, l’âge minimum est de 18 ans, sauf si un parent vous accompagne."
       },
       "Mesta": {
         "type": "Bar de piste",
@@ -327,7 +327,7 @@
       },
       "Ravintola Sallan Maja": {
         "type": "Pub karaoké",
-        "description": "Restaurant et pub dans le village de Salla. En journée, on y sert le déjeuner. Le week-end, on chante au karaoké et on joue à des jeux de société au pub. Après 22 h, l’âge minimum est de 18 ans."
+        "description": "Restaurant et pub dans le village de Salla. En journée, on y sert le déjeuner. Le week-end, on chante au karaoké et on joue à des jeux de société au pub. Après 22 h, l’âge minimum est de 18 ans."
       },
       "Evakko Pub": {
         "type": "Pub karaoké de village",
@@ -363,11 +363,11 @@
       },
       "Local Pub Panimo Saariselkä": {
         "type": "Pub",
-        "description": "Pub au centre de Saariselkä. Il y a du karaoké, du bingo, des quiz et de la musique live. La cuisine est ouverte de 14 h à 20 h 30. Le pub a aussi deux saunas, accessibles de 16 h à 20 h. Le sauna coûte 10 €."
+        "description": "Pub au centre de Saariselkä. Il y a du karaoké, du bingo, des quiz et de la musique live. La cuisine est ouverte de 14 h à 20 h 30. Le pub a aussi deux saunas, accessibles de 16 h à 20 h. Le sauna coûte 10 €."
       },
       "Kaunis Jorma Saariselkä": {
         "type": "Pub",
-        "description": "Petit pub au centre de Saariselkä, ouvert toute l’année. Il y a une cheminée, une terrasse et du karaoké. Le jeudi à 19 h, on joue au bingo gratuitement."
+        "description": "Petit pub au centre de Saariselkä, ouvert toute l’année. Il y a une cheminée, une terrasse et du karaoké. Le jeudi à 19 h, on joue au bingo gratuitement."
       },
       "Kieppi Kitchen & Bar": {
         "type": "Restaurant et bar",
@@ -485,7 +485,7 @@
       "sub": "Le bar, les sièges et les verres sont en glace. La plupart de ces bars sont ouverts de décembre au printemps."
     },
     "intro": [
-      "Les bars de glace sont construits au début de l’hiver avec de la neige et de la glace. Au SnowVillage de Lainio, la glace vient d’une rivière voisine. Les murs, le comptoir et les verres sont en glace, et il fait environ −5 °C à l’intérieur.",
+      "Les bars de glace sont construits au début de l’hiver avec de la neige et de la glace. Au SnowVillage de Lainio, la glace vient d’une rivière voisine. Les murs, le comptoir et les verres sont en glace, et il fait environ −5 °C à l’intérieur.",
       "Les sculptures changent chaque hiver. Au printemps, le bar fond. Pour visiter un bar de glace à un autre moment, allez à Kemi, où il y en a un en intérieur toute l’année."
     ],
     "bookCta": "Voir les dates et réserver",
@@ -493,7 +493,7 @@
     "venueWebsite": "Site de l’établissement",
     "band": {
       "title": "Vous pouvez aussi dormir dans une chambre de neige",
-      "body": "L’Arctic SnowHotel et le SnowVillage ont des chambres de neige. Vous dormez dans un sac de couchage chaud, même s’il gèle dans la chambre. Apportez un bonnet et des chaussettes en laine. Au SnowHotel, la chambre est à votre disposition à partir de 21 h.",
+      "body": "L’Arctic SnowHotel et le SnowVillage ont des chambres de neige. Vous dormez dans un sac de couchage chaud, même s’il gèle dans la chambre. Apportez un bonnet et des chaussettes en laine. Au SnowHotel, la chambre est à votre disposition à partir de 21 h.",
       "ctaArctic": "Chambres Arctic SnowHotel",
       "ctaLainio": "Lainio Snow Village"
     },
@@ -502,7 +502,7 @@
       "items": [
         {
           "title": "Température",
-          "body": "Il fait environ −5 °C à l’intérieur. Mettez un manteau d’hiver, un bonnet, des gants et des chaussures chaudes. Demandez si l’on peut vous prêter une cape sur place."
+          "body": "Il fait environ −5 °C à l’intérieur. Mettez un manteau d’hiver, un bonnet, des gants et des chaussures chaudes. Demandez si l’on peut vous prêter une cape sur place."
         },
         {
           "title": "Durée",
@@ -520,13 +520,13 @@
     },
     "venues": {
       "SnowVillage IceBar": {
-        "description": "Village de neige à Lainio, entre Levi et Ylläs. Il est reconstruit chaque hiver, et cet hiver les sculptures ont pour thème Ice Age. Ouvert du 25 décembre 2026 au 4 avril 2027, de 10 h à 22 h. Un bus circule trois fois par jour depuis Levi et Ylläs. Vous pouvez aussi passer la nuit dans une chambre de neige."
+        "description": "Village de neige à Lainio, entre Levi et Ylläs. Il est reconstruit chaque hiver, et cet hiver les sculptures ont pour thème Ice Age. Un bus circule trois fois par jour depuis Levi et Ylläs. Vous pouvez aussi passer la nuit dans une chambre de neige."
       },
       "Arctic SnowHotel IceBar": {
-        "description": "Bar de l’hôtel de neige au bord du lac Lehtojärvi, à environ une demi-heure de route de Rovaniemi. Il vous faut un billet pour l’hôtel de neige. Il coûte 35 € pour un adulte et 17 € pour un enfant. Le bar est ouvert de 11 h à 22 h."
+        "description": "Bar de l’hôtel de neige au bord du lac Lehtojärvi, à environ une demi-heure de route de Rovaniemi. Il vous faut un billet pour l’hôtel de neige."
       },
       "Snowman World Ice Bar": {
-        "description": "Bar de glace au Village du Père Noël. Il convient aussi aux enfants, car le même billet donne accès aux glissades et à la patinoire. Le billet coûte 35 €, et l’entrée est gratuite pour les moins de 2 ans. Ouvert du 6 décembre 2026 au 17 mars 2027, si la météo le permet."
+        "description": "Bar de glace au Village du Père Noël. Il convient aussi aux enfants, car le même billet donne accès aux glissades et à la patinoire. L’entrée est gratuite pour les moins de 2 ans. La météo peut modifier les jours d’ouverture."
       }
     },
     "verifiedNote": "Les prix et les horaires ont été relevés sur les sites des établissements le 25 décembre 2026. Ils peuvent changer."
@@ -757,7 +757,7 @@
       {
         "name": "Lapland Brewery",
         "location": "Rovaniemi",
-        "description": "La brasserie de Rovaniemi, sur Teollisuustie. Le pub est à côté des cuves et ouvre du mardi au samedi. Les visites ont lieu le mardi et le vendredi à 17 h et 18 h 30 et coûtent 25 €."
+        "description": "La brasserie de Rovaniemi, sur Teollisuustie. Le pub est à côté des cuves et ouvre du mardi au samedi. Les visites ont lieu le mardi et le vendredi à 17 h et 18 h 30 et coûtent 25 €."
       }
     ],
     "realBeers": {
@@ -767,20 +767,20 @@
         {
           "name": "Hippu Lapland Golden Pilsner",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "4,3 %",
-          "desc": "Pils blonde, 4,3 %."
+          "abv": "4,3 %",
+          "desc": "Pils blonde, 4,3 %."
         },
         {
           "name": "Saana Lapland Pale Ale",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "5,5 %",
-          "desc": "Pale ale avec un peu de genièvre, 5,5 %."
+          "abv": "5,5 %",
+          "desc": "Pale ale avec un peu de genièvre, 5,5 %."
         },
         {
           "name": "Hölmö IPA",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "5,4 %",
-          "desc": "IPA au goût de houblon, 5,4 %."
+          "abv": "5,4 %",
+          "desc": "IPA au goût de houblon, 5,4 %."
         },
         {
           "name": "Loimu Savulager",
@@ -791,14 +791,14 @@
         {
           "name": "Lapland Original Lager",
           "brewery": "Tornion Panimo · Tornio",
-          "abv": "5,2 %",
-          "desc": "Lager blonde, la bière la plus connue de la brasserie, 5,2 %."
+          "abv": "5,2 %",
+          "desc": "Lager blonde, la bière la plus connue de la brasserie, 5,2 %."
         },
         {
           "name": "Routa Imperial Stout Bourbon Oaked",
           "brewery": "Tornion Panimo · Tornio",
-          "abv": "8,0 %",
-          "desc": "Bière brune et forte, vieillie sur bois de chêne, 8,0 %."
+          "abv": "8,0 %",
+          "desc": "Bière brune et forte, vieillie sur bois de chêne, 8,0 %."
         }
       ]
     }
@@ -828,7 +828,7 @@
       "title": "Lonkero, né pour les Jeux olympiques",
       "body": [
         "Les Jeux olympiques d’été ont eu lieu à Helsinki en 1952. Il y avait tant de visiteurs qu’il fallait une boisson prête à boire, facile à vendre.",
-        "La boisson était à base de gin et de pamplemousse. Elle contient 5,5 % d’alcool. Elle était prévue seulement pour les Jeux, mais la vente a continué.",
+        "La boisson était à base de gin et de pamplemousse. Elle contient 5,5 % d’alcool. Elle était prévue seulement pour les Jeux, mais la vente a continué.",
         "Aujourd’hui, on trouve du lonkero dans presque tous les bars et magasins. Il existe de nombreux goûts, et certains sont sans alcool."
       ]
     },
@@ -921,7 +921,8 @@
       "otherCities": "Boire un verre ailleurs en Laponie",
       "allBars": "Tous les bars →",
       "eatHere": "Où manger à {{at}}",
-      "nightlifeHere": "Vie nocturne à {{at}}"
+      "nightlifeHere": "Vie nocturne à {{at}}",
+      "countShort": "{{count}} bars"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
@@ -933,8 +934,8 @@
       "intro": "La plupart des bars sont dans le centre, dans un périmètre de quelques rues. On sert des cocktails au Café & Bar 21, sur Rovakatu, et Uitto Pub est sur Korkalonkatu. Kauppayhtiö, sur Valtakatu, propose à manger et de la musique. Roy Club, sur Maakuntakatu, est ouvert toutes les nuits. En dehors du centre se trouvent le pub de la Lapland Brewery et le bar de glace de l’Arctic SnowHotel.",
       "know": [
         "Pour aller à la Lapland Brewery, au Pub Sarvi et au bar de glace, il faut un taxi ou une voiture.",
-        "Le bar de glace est ouvert du 15 décembre au 31 mars, de 11 h à 22 h. Il faut un billet pour l’hôtel de neige, qui coûte 35 €.",
-        "Les visites de la brasserie ont lieu le mardi et le vendredi à 17 h et 18 h 30. Elles coûtent 25 €."
+        "Le bar de glace est ouvert du 15 décembre au 31 mars, de 11 h à 22 h. Il faut un billet pour l’hôtel de neige, qui coûte 35 €.",
+        "Les visites de la brasserie ont lieu le mardi et le vendredi à 17 h et 18 h 30. Elles coûtent 25 €."
       ],
       "barsCta": "Voir les bars à Rovaniemi",
       "hotelCta": "Trouver un hôtel à Rovaniemi"
@@ -978,7 +979,7 @@
       "description": "Où boire à Saariselkä. Pubs du centre du village, un gastropub, un restaurant dansant et un salon pour voir les aurores au sommet du Kaunispää.",
       "h1": "Bars à Saariselkä",
       "tagline": "Dans le village, la plupart des bars sont accessibles à pied.",
-      "intro": "Dans le village se trouvent Gastropub Giitu, Teerenpesä, Local Pub Panimo et Kaunis Jorma. Teerenpesä a un pub et une discothèque, qui est ouverte en hiver tous les soirs jusqu’à 1 h 30. Panimo est ouvert jusqu’à 3 h le vendredi et le samedi. Sur le Kaunispää se trouvent le bar du Star Arctic Hotel et le restaurant du sommet. Mettäbaari est dans la forêt, au bord de la piste de fond.",
+      "intro": "Dans le village se trouvent Gastropub Giitu, Teerenpesä, Local Pub Panimo et Kaunis Jorma. Teerenpesä a un pub et une discothèque, qui est ouverte en hiver tous les soirs jusqu’à 1 h 30. Panimo est ouvert jusqu’à 3 h le vendredi et le samedi. Sur le Kaunispää se trouvent le bar du Star Arctic Hotel et le restaurant du sommet. Mettäbaari est dans la forêt, au bord de la piste de fond.",
       "know": [
         "Mettäbaari est à deux kilomètres du village. Vous pouvez y aller à pied ou à skis.",
         "En hiver, vous pouvez observer les aurores boréales au sommet du Kaunispää le mercredi et le samedi soir. Il faut un billet.",
@@ -1027,7 +1028,7 @@
       "tagline": "Six bars, dont un au sommet du fjäll.",
       "intro": "Au pied des pistes se trouvent Huttuhippu et Hanki Baari, et Mesta est au milieu des pistes. Sport Bar Pyhä est dans le centre commercial et ouvert toute l’année. CAMP Kitchen & Bar est à côté de l’Hotel Pyhätunturi. Le bar à vin Pyhä Dreams est au sommet du fjäll, et on y monte par la remontée panoramique.",
       "know": [
-        "Au Hanki Baari, l’âge minimum est de 18 ans après 21 h, sauf si un parent vous accompagne. Aux concerts, il est toujours de 18 ans.",
+        "Au Hanki Baari, l’âge minimum est de 18 ans après 21 h, sauf si un parent vous accompagne. Aux concerts, il est toujours de 18 ans.",
         "Réservez la dégustation de vin à l’avance. Le forfait de ski s’achète à part."
       ],
       "barsCta": "Voir les bars à Pyhä",
@@ -1078,7 +1079,7 @@
     "temperature": "À l’intérieur",
     "closeMenu": "Fermer le menu",
     "hoursRead": "Les horaires ont été relevés sur les sites des bars le {{date}}. Ils peuvent être différents les jours fériés, vérifiez-les donc avant de partir.",
-    "serving": "En Finlande, le service d’alcool s’arrête en général à 1 h 30 et, en horaire prolongé, à 4 h au plus tard.",
+    "serving": "En Finlande, le service d’alcool s’arrête en général à 1 h 30 et, en horaire prolongé, à 4 h au plus tard.",
     "ratingsRead": "Les notes viennent de Google, relevées le {{date}}.",
     "holiday": "Jour férié, vérifiez les horaires"
   }

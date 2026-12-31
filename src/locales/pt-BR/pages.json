@@ -23,7 +23,7 @@
       "cards": [
         {
           "title": "Bares de gelo",
-          "desc": "O balcão, os assentos e os copos são de gelo. Lá dentro faz cerca de −5 °C, então vista roupas quentes."
+          "desc": "O balcão, os assentos e os copos são de gelo. Lá dentro faz cerca de −5 °C, então vista roupas quentes."
         },
         {
           "title": "Après-ski",
@@ -53,7 +53,7 @@
       "items": [
         {
           "q": "O que é um bar de gelo na Lapônia?",
-          "a": "Um bar de gelo é feito de gelo e neve. Os copos também são de gelo. Lá dentro faz cerca de −5 °C, então vista roupas quentes. A maioria é reconstruída a cada inverno e abre de dezembro até a primavera. Em Kemi há um bar de gelo em ambiente fechado o ano todo."
+          "a": "Um bar de gelo é feito de gelo e neve. Os copos também são de gelo. Lá dentro faz cerca de −5 °C, então vista roupas quentes. A maioria é reconstruída a cada inverno e abre de dezembro até a primavera. Em Kemi há um bar de gelo em ambiente fechado o ano todo."
         },
         {
           "q": "Onde tem après-ski em Levi e em Ylläs?",
@@ -139,7 +139,7 @@
       },
       "Ice Bar @ Arctic SnowHotel": {
         "type": "Bar de gelo",
-        "description": "O bar é feito de gelo e neve, e as bebidas são servidas em copos de gelo. Fica em Lehtojärvi, a cerca de meia hora de carro de Rovaniemi. Você precisa do ingresso do hotel de neve, que custa € 35 para adultos e € 17 para crianças. Os hóspedes do hotel não precisam de ingresso. Vista roupas quentes.",
+        "description": "O bar é feito de gelo e neve, e as bebidas são servidas em copos de gelo. Fica em Lehtojärvi, a cerca de meia hora de carro de Rovaniemi. Você precisa do ingresso do hotel de neve, que custa € 35 para adultos e € 17 para crianças. Os hóspedes do hotel não precisam de ingresso. Vista roupas quentes.",
         "tour": {}
       },
       "Hullu Poro Areena": {
@@ -176,7 +176,7 @@
       },
       "Lapland Brewery": {
         "type": "Cervejaria e pub",
-        "description": "A cervejaria de Rovaniemi fica na Teollisuustie, a um trajeto curto de carro do centro. Você pode beber a cerveja no pub ao lado dos tanques. As visitas abertas são às terças e sextas, às 17:00 e às 18:30. Custam € 25, com degustação incluída.",
+        "description": "A cervejaria de Rovaniemi fica na Teollisuustie, a um trajeto curto de carro do centro. Você pode beber a cerveja no pub ao lado dos tanques. As visitas abertas são às terças e sextas, às 17:00 e às 18:30. Custam € 25, com degustação incluída.",
         "tour": {
           "directLabel": "Reservar no site da cervejaria"
         }
@@ -363,7 +363,7 @@
       },
       "Local Pub Panimo Saariselkä": {
         "type": "Pub",
-        "description": "Pub no centro de Saariselkä. Tem karaokê, bingo, quizzes e música ao vivo. A cozinha abre das 14:00 às 20:30. O pub também tem duas saunas, abertas das 16:00 às 20:00. A sauna custa € 10."
+        "description": "Pub no centro de Saariselkä. Tem karaokê, bingo, quizzes e música ao vivo. A cozinha abre das 14:00 às 20:30. O pub também tem duas saunas, abertas das 16:00 às 20:00. A sauna custa € 10."
       },
       "Kaunis Jorma Saariselkä": {
         "type": "Pub",
@@ -485,7 +485,7 @@
       "sub": "O balcão, os assentos e os copos são de gelo. A maioria abre de dezembro até a primavera."
     },
     "intro": [
-      "Os bares de gelo são construídos com neve e gelo no começo do inverno. No SnowVillage, em Lainio, o gelo vem de um rio próximo. As paredes, o balcão e os copos são de gelo, e lá dentro faz cerca de −5 °C.",
+      "Os bares de gelo são construídos com neve e gelo no começo do inverno. No SnowVillage, em Lainio, o gelo vem de um rio próximo. As paredes, o balcão e os copos são de gelo, e lá dentro faz cerca de −5 °C.",
       "As esculturas são diferentes a cada inverno. Na primavera o bar derrete. Se quiser visitar um bar de gelo em outra época, vá a Kemi, onde há um em ambiente fechado o ano todo."
     ],
     "bookCta": "Ver datas e reservar",
@@ -502,7 +502,7 @@
       "items": [
         {
           "title": "Temperatura",
-          "body": "Lá dentro faz cerca de −5 °C. Vista casaco de inverno, gorro, luvas e calçados quentes. Pergunte se o local empresta capas."
+          "body": "Lá dentro faz cerca de −5 °C. Vista casaco de inverno, gorro, luvas e calçados quentes. Pergunte se o local empresta capas."
         },
         {
           "title": "Duração",
@@ -520,13 +520,13 @@
     },
     "venues": {
       "SnowVillage IceBar": {
-        "description": "Vila de neve em Lainio, entre Levi e Ylläs. É reconstruída a cada inverno, e neste inverno o tema das esculturas é Ice Age (A Era do Gelo). Aberta de 25 de dezembro de 2026 a 4 de abril de 2027, das 10:00 às 22:00. Um ônibus sai de Levi e de Ylläs três vezes por dia. Você também pode passar a noite em um quarto de neve."
+        "description": "Vila de neve em Lainio, entre Levi e Ylläs. É reconstruída a cada inverno, e neste inverno o tema das esculturas é Ice Age (A Era do Gelo). Um ônibus sai de Levi e de Ylläs três vezes por dia. Você também pode passar a noite em um quarto de neve."
       },
       "Arctic SnowHotel IceBar": {
-        "description": "Bar do hotel de neve, à beira do lago Lehtojärvi, a cerca de meia hora de carro de Rovaniemi. Você precisa do ingresso do hotel de neve. Ele custa € 35 para adultos e € 17 para crianças. O bar abre das 11:00 às 22:00."
+        "description": "Bar do hotel de neve, à beira do lago Lehtojärvi, a cerca de meia hora de carro de Rovaniemi. Você precisa do ingresso do hotel de neve."
       },
       "Snowman World Ice Bar": {
-        "description": "Bar de gelo na Vila do Papai Noel. Também serve para crianças, porque o mesmo ingresso inclui os escorregadores e a pista de patinação. O ingresso custa € 35, e menores de 2 anos entram de graça. Aberto de 6 de dezembro de 2026 a 17 de março de 2027, se o tempo permitir."
+        "description": "Bar de gelo na Vila do Papai Noel. Também serve para crianças, porque o mesmo ingresso inclui os escorregadores e a pista de patinação. Menores de 2 anos entram de graça. O tempo pode mudar os dias de abertura."
       }
     },
     "verifiedNote": "Os preços e os horários foram consultados nos sites dos locais em 25 de dezembro de 2026. Eles podem mudar."
@@ -757,7 +757,7 @@
       {
         "name": "Lapland Brewery",
         "location": "Rovaniemi",
-        "description": "A cervejaria de Rovaniemi, na Teollisuustie. O pub fica ao lado dos tanques e abre de terça a sábado. As visitas são às terças e sextas, às 17:00 e às 18:30, e custam € 25."
+        "description": "A cervejaria de Rovaniemi, na Teollisuustie. O pub fica ao lado dos tanques e abre de terça a sábado. As visitas são às terças e sextas, às 17:00 e às 18:30, e custam € 25."
       }
     ],
     "realBeers": {
@@ -767,19 +767,19 @@
         {
           "name": "Hippu Lapland Golden Pilsner",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "4,3 %",
+          "abv": "4,3 %",
           "desc": "Pilsen clara, 4,3%."
         },
         {
           "name": "Saana Lapland Pale Ale",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "5,5 %",
+          "abv": "5,5 %",
           "desc": "Pale ale com um pouco de zimbro, 5,5%."
         },
         {
           "name": "Hölmö IPA",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "5,4 %",
+          "abv": "5,4 %",
           "desc": "IPA com sabor de lúpulo, 5,4%."
         },
         {
@@ -791,13 +791,13 @@
         {
           "name": "Lapland Original Lager",
           "brewery": "Tornion Panimo · Tornio",
-          "abv": "5,2 %",
+          "abv": "5,2 %",
           "desc": "Lager clara, a cerveja mais conhecida da cervejaria, 5,2%."
         },
         {
           "name": "Routa Imperial Stout Bourbon Oaked",
           "brewery": "Tornion Panimo · Tornio",
-          "abv": "8,0 %",
+          "abv": "8,0 %",
           "desc": "Cerveja escura e forte, maturada em carvalho, 8,0%."
         }
       ]
@@ -921,7 +921,8 @@
       "otherCities": "Beber em outro lugar da Lapônia",
       "allBars": "Todos os bares →",
       "eatHere": "Onde comer em {{at}}",
-      "nightlifeHere": "Vida noturna em {{at}}"
+      "nightlifeHere": "Vida noturna em {{at}}",
+      "countShort": "{{count}} bares"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
@@ -933,8 +934,8 @@
       "intro": "A maioria dos bares fica no centro, em poucas ruas. O Café & Bar 21, na Rovakatu, serve coquetéis, e o Uitto Pub fica na Korkalonkatu. O Kauppayhtiö, na Valtakatu, tem comida e música. O Roy Club, na Maakuntakatu, abre todas as noites. Fora do centro ficam o pub da Lapland Brewery e o bar de gelo do Arctic SnowHotel.",
       "know": [
         "Para ir à Lapland Brewery, ao Pub Sarvi e ao bar de gelo, você precisa de táxi ou carro.",
-        "O bar de gelo abre de 15 de dezembro a 31 de março, das 11:00 às 22:00. Você precisa do ingresso do hotel de neve, que custa € 35.",
-        "As visitas à cervejaria são às terças e sextas, às 17:00 e às 18:30. Custam € 25."
+        "O bar de gelo abre de 15 de dezembro a 31 de março, das 11:00 às 22:00. Você precisa do ingresso do hotel de neve, que custa € 35.",
+        "As visitas à cervejaria são às terças e sextas, às 17:00 e às 18:30. Custam € 25."
       ],
       "barsCta": "Ver bares em Rovaniemi",
       "hotelCta": "Buscar hotel em Rovaniemi"

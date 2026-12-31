@@ -915,18 +915,18 @@ export default function CookieContent({
   const p = purposeStrings[lang] ?? purposeStrings.en;
 
   const durStrings: Record<Lang, { oneYear: string; oneDay: string; cjDur: string; gygDur: string; popupDur: string; gaDur: string; untilCleared: string }> = {
-    en: { oneYear: '1 year', oneDay: '1 day', cjDur: 'Varies (30 days – 3 years)', gygDur: 'Session–400 days', popupDur: '7 days (dismissed) / persistent (subscribed)', gaDur: '2 years', untilCleared: 'Until you clear it or change your choice' },
-    fi: { oneYear: '1 vuosi', oneDay: '1 päivä', cjDur: 'Vaihtelee (30 päivää – 3 vuotta)', gygDur: 'Istunto–400 päivää', popupDur: '7 päivää (suljettu) / pysyvä (tilattu)', gaDur: '2 vuotta', untilCleared: 'Kunnes tyhjennät sen tai muutat valintaasi' },
-    de: { oneYear: '1 Jahr', oneDay: '1 Tag', cjDur: 'Variabel (30 Tage – 3 Jahre)', gygDur: 'Sitzung–400 Tage', popupDur: '7 Tage (geschlossen) / dauerhaft (abonniert)', gaDur: '2 Jahre', untilCleared: 'Bis Sie den Eintrag löschen oder Ihre Auswahl ändern' },
-    ja: { oneYear: '1年', oneDay: '1日', cjDur: '変動（30日〜3年）', gygDur: 'セッション〜400日', popupDur: '7日（閉じた場合）/永続（登録した場合）', gaDur: '2年', untilCleared: '削除するか選択を変更するまで' },
-    es: { oneYear: '1 año', oneDay: '1 día', cjDur: 'Variable (30 días – 3 años)', gygDur: 'Sesión–400 días', popupDur: '7 días (cerrado) / persistente (suscrito)', gaDur: '2 años', untilCleared: 'Hasta que la borre o cambie su elección' },
-    'pt-BR': { oneYear: '1 ano', oneDay: '1 dia', cjDur: 'Variável (30 dias – 3 anos)', gygDur: 'Sessão–400 dias', popupDur: '7 dias (fechado) / persistente (inscrito)', gaDur: '2 anos', untilCleared: 'Até você limpá-la ou mudar sua escolha' },
-    'zh-CN': { oneYear: '1年', oneDay: '1天', cjDur: '不等（30天至3年）', gygDur: '会话期间至400天', popupDur: '7天（关闭后）/永久（订阅后）', gaDur: '2年', untilCleared: '直到您将其清除或更改选择' },
-    ko: { oneYear: '1년', oneDay: '1일', cjDur: '변동(30일~3년)', gygDur: '세션~400일', popupDur: '7일(닫힘)/영구(구독)', gaDur: '2년', untilCleared: '삭제하시거나 선택을 변경하실 때까지' },
-    fr: { oneYear: '1 an', oneDay: '1 jour', cjDur: 'Variable (30 jours – 3 ans)', gygDur: 'Session–400 jours', popupDur: '7 jours (fermé) / persistant (abonné)', gaDur: '2 ans', untilCleared: "Jusqu'à ce que vous l'effaciez ou modifiiez votre choix" },
-    it: { oneYear: '1 anno', oneDay: '1 giorno', cjDur: 'Variabile (30 giorni – 3 anni)', gygDur: 'Sessione–400 giorni', popupDur: '7 giorni (chiuso) / persistente (iscritto)', gaDur: '2 anni', untilCleared: 'Finché non la cancella o non modifica la Sua scelta' },
-    nl: { oneYear: '1 jaar', oneDay: '1 dag', cjDur: 'Variabel (30 dagen – 3 jaar)', gygDur: 'Sessie–400 dagen', popupDur: '7 dagen (gesloten) / blijvend (geabonneerd)', gaDur: '2 jaar', untilCleared: 'Totdat u deze wist of uw keuze wijzigt' },
-    sv: { oneYear: '1 år', oneDay: '1 dag', cjDur: 'Varierar (30 dagar – 3 år)', gygDur: 'Session–400 dagar', popupDur: '7 dagar (stängd) / bestående (prenumererad)', gaDur: '2 år', untilCleared: 'Tills du rensar posten eller ändrar ditt val' },
+    en: { oneYear: '1 year', oneDay: '1 day', cjDur: 'Varies (30 days – 3 years)', gygDur: 'Session–400 days', popupDur: '30 days (dismissed) / persistent (subscribed)', gaDur: '2 years', untilCleared: 'Until you clear it or change your choice' },
+    fi: { oneYear: '1 vuosi', oneDay: '1 päivä', cjDur: 'Vaihtelee (30 päivää – 3 vuotta)', gygDur: 'Istunto–400 päivää', popupDur: '30 päivää (suljettu) / pysyvä (tilattu)', gaDur: '2 vuotta', untilCleared: 'Kunnes tyhjennät sen tai muutat valintaasi' },
+    de: { oneYear: '1 Jahr', oneDay: '1 Tag', cjDur: 'Variabel (30 Tage – 3 Jahre)', gygDur: 'Sitzung–400 Tage', popupDur: '30 Tage (geschlossen) / dauerhaft (abonniert)', gaDur: '2 Jahre', untilCleared: 'Bis Sie den Eintrag löschen oder Ihre Auswahl ändern' },
+    ja: { oneYear: '1年', oneDay: '1日', cjDur: '変動（30日〜3年）', gygDur: 'セッション〜400日', popupDur: '30日（閉じた場合）/永続（登録した場合）', gaDur: '2年', untilCleared: '削除するか選択を変更するまで' },
+    es: { oneYear: '1 año', oneDay: '1 día', cjDur: 'Variable (30 días – 3 años)', gygDur: 'Sesión–400 días', popupDur: '30 días (cerrado) / persistente (suscrito)', gaDur: '2 años', untilCleared: 'Hasta que la borre o cambie su elección' },
+    'pt-BR': { oneYear: '1 ano', oneDay: '1 dia', cjDur: 'Variável (30 dias – 3 anos)', gygDur: 'Sessão–400 dias', popupDur: '30 dias (fechado) / persistente (inscrito)', gaDur: '2 anos', untilCleared: 'Até você limpá-la ou mudar sua escolha' },
+    'zh-CN': { oneYear: '1年', oneDay: '1天', cjDur: '不等（30天至3年）', gygDur: '会话期间至400天', popupDur: '30天（关闭后）/永久（订阅后）', gaDur: '2年', untilCleared: '直到您将其清除或更改选择' },
+    ko: { oneYear: '1년', oneDay: '1일', cjDur: '변동(30일~3년)', gygDur: '세션~400일', popupDur: '30일(닫힘)/영구(구독)', gaDur: '2년', untilCleared: '삭제하시거나 선택을 변경하실 때까지' },
+    fr: { oneYear: '1 an', oneDay: '1 jour', cjDur: 'Variable (30 jours – 3 ans)', gygDur: 'Session–400 jours', popupDur: '30 jours (fermé) / persistant (abonné)', gaDur: '2 ans', untilCleared: "Jusqu'à ce que vous l'effaciez ou modifiiez votre choix" },
+    it: { oneYear: '1 anno', oneDay: '1 giorno', cjDur: 'Variabile (30 giorni – 3 anni)', gygDur: 'Sessione–400 giorni', popupDur: '30 giorni (chiuso) / persistente (iscritto)', gaDur: '2 anni', untilCleared: 'Finché non la cancella o non modifica la Sua scelta' },
+    nl: { oneYear: '1 jaar', oneDay: '1 dag', cjDur: 'Variabel (30 dagen – 3 jaar)', gygDur: 'Sessie–400 dagen', popupDur: '30 dagen (gesloten) / blijvend (geabonneerd)', gaDur: '2 jaar', untilCleared: 'Totdat u deze wist of uw keuze wijzigt' },
+    sv: { oneYear: '1 år', oneDay: '1 dag', cjDur: 'Varierar (30 dagar – 3 år)', gygDur: 'Session–400 dagar', popupDur: '30 dagar (stängd) / bestående (prenumererad)', gaDur: '2 år', untilCleared: 'Tills du rensar posten eller ändrar ditt val' },
   };
   const d = durStrings[lang] ?? durStrings.en;
 

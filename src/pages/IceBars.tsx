@@ -58,14 +58,14 @@ export default function IceBars() {
                         {x.asteet && <div><dt>{t('ui.temperature')}</dt><dd><b>{`−${Math.abs(x.asteet)}\u00a0°C`}</b></dd></div>}
                       </dl>
                       <div className="lb-linkit">
-                        <AffiliateCTA partner="hotels" sid={b.staySid} destination={b.stayQuery}>{t('iceBars.stayCta')}<Nuoli suunta="ulos" /></AffiliateCTA>
-                        {menu && <a href={withReferral(menu.url, 'bars_menu_ice_bars')} target="_blank" rel="nofollow noopener">{menu.kind === 'pdf' ? t('bars.venueMenuPdf') : t('bars.venueMenu')}<Nuoli suunta="ulos" /></a>}
                         {b.visitGygProductPath && (
                           <a className="ev-nappi ev-nappi--teko" href={gygDeepLink(b.visitGygProductPath, b.visitSid, locale)} target="_blank" rel="sponsored nofollow noopener">{t('iceBars.bookCta')}<Nuoli suunta="ulos" /></a>
                         )}
                         {b.website && (
                           <a className="ev-nappi ev-nappi--toinen" href={withReferral(b.website, 'bars_ice_bars')} target="_blank" rel="nofollow noopener">{t('iceBars.venueWebsite')}<Nuoli suunta="ulos" /></a>
                         )}
+                        <AffiliateCTA partner="hotels" sid={b.staySid} destination={b.stayQuery}>{t('iceBars.stayCta')}<Nuoli suunta="ulos" /></AffiliateCTA>
+                        {menu && <a href={withReferral(menu.url, 'bars_menu_ice_bars')} target="_blank" rel="nofollow noopener">{t('bars.venueMenu')}<Nuoli suunta="ulos" /></a>}
                       </div>
                     </div>
                   </div>

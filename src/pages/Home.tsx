@@ -109,7 +109,7 @@ export default function Home() {
                   <div className="ev-kortti-kuva"><PaikanKuva city={k.city} sizes="(min-width: 1024px) 470px, 33vw" etusivu /></div>
                   <div className="ev-kortti-sisus">
                     <h3>{t(`cities.${k.slug}.name`)}</h3>
-                    <p>{t('cities.shared.countLabel', { count: barsForCity(k.city).length, at: t(`cities.${k.slug}.at`) })}</p>
+                    <p>{t('cities.shared.countShort', { count: barsForCity(k.city).length })}</p>
                     <p className="lb-vain-iso">{t(`cities.${k.slug}.tagline`)}</p>
                   </div>
                 </Link>

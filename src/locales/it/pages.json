@@ -23,7 +23,7 @@
       "cards": [
         {
           "title": "Ice bar",
-          "desc": "Il bar, le sedie e i bicchieri sono di ghiaccio. All’interno ci sono circa −5 °C, quindi si vesta pesante."
+          "desc": "Il bar, le sedie e i bicchieri sono di ghiaccio. All’interno ci sono circa −5 °C, quindi si vesta pesante."
         },
         {
           "title": "Après-ski",
@@ -53,7 +53,7 @@
       "items": [
         {
           "q": "Che cos'è un ice bar in Lapponia?",
-          "a": "Un bar di ghiaccio è fatto di ghiaccio e neve. Anche i bicchieri sono di ghiaccio. All’interno ci sono circa −5 °C, quindi si vesta pesante. La maggior parte viene ricostruita ogni inverno ed è aperta da dicembre alla primavera. A Kemi c’è un bar di ghiaccio al chiuso tutto l’anno."
+          "a": "Un bar di ghiaccio è fatto di ghiaccio e neve. Anche i bicchieri sono di ghiaccio. All’interno ci sono circa −5 °C, quindi si vesta pesante. La maggior parte viene ricostruita ogni inverno ed è aperta da dicembre alla primavera. A Kemi c’è un bar di ghiaccio al chiuso tutto l’anno."
         },
         {
           "q": "Dove si fa après-ski a Levi e a Ylläs?",
@@ -139,7 +139,7 @@
       },
       "Ice Bar @ Arctic SnowHotel": {
         "type": "Bar di ghiaccio",
-        "description": "Il bar è fatto di ghiaccio e neve, e le bevande sono servite in bicchieri di ghiaccio. Si trova a Lehtojärvi, a circa mezz’ora di auto da Rovaniemi. Serve il biglietto dell’hotel di neve, che costa 35 € per gli adulti e 17 € per i bambini. Gli ospiti dell’hotel non hanno bisogno del biglietto. Si vesta pesante.",
+        "description": "Il bar è fatto di ghiaccio e neve, e le bevande sono servite in bicchieri di ghiaccio. Si trova a Lehtojärvi, a circa mezz’ora di auto da Rovaniemi. Serve il biglietto dell’hotel di neve, che costa 35 € per gli adulti e 17 € per i bambini. Gli ospiti dell’hotel non hanno bisogno del biglietto. Si vesta pesante.",
         "tour": {}
       },
       "Hullu Poro Areena": {
@@ -176,7 +176,7 @@
       },
       "Lapland Brewery": {
         "type": "Birrificio e pub",
-        "description": "Il birrificio di Rovaniemi è in Teollisuustie, a un breve tragitto in auto dal centro. Può bere la birra nel pub accanto ai serbatoi. Le visite aperte sono il martedì e il venerdì alle 17:00 e alle 18:30. Costano 25 €, degustazione inclusa.",
+        "description": "Il birrificio di Rovaniemi è in Teollisuustie, a un breve tragitto in auto dal centro. Può bere la birra nel pub accanto ai serbatoi. Le visite aperte sono il martedì e il venerdì alle 17:00 e alle 18:30. Costano 25 €, degustazione inclusa.",
         "tour": {
           "directLabel": "Prenotare sul sito del birrificio"
         }
@@ -363,7 +363,7 @@
       },
       "Local Pub Panimo Saariselkä": {
         "type": "Pub",
-        "description": "Pub nel centro di Saariselkä. Ci sono karaoke, bingo, quiz e musica dal vivo. La cucina è aperta dalle 14:00 alle 20:30. Il pub ha anche due saune, accessibili dalle 16:00 alle 20:00. La sauna costa 10 €."
+        "description": "Pub nel centro di Saariselkä. Ci sono karaoke, bingo, quiz e musica dal vivo. La cucina è aperta dalle 14:00 alle 20:30. Il pub ha anche due saune, accessibili dalle 16:00 alle 20:00. La sauna costa 10 €."
       },
       "Kaunis Jorma Saariselkä": {
         "type": "Pub",
@@ -485,7 +485,7 @@
       "sub": "Il bar, le sedie e i bicchieri sono di ghiaccio. La maggior parte di questi bar è aperta da dicembre alla primavera."
     },
     "intro": [
-      "I bar di ghiaccio si costruiscono a inizio inverno con neve e ghiaccio. Allo SnowVillage di Lainio il ghiaccio viene da un fiume vicino. Pareti, bancone e bicchieri sono di ghiaccio, e all’interno ci sono circa −5 °C.",
+      "I bar di ghiaccio si costruiscono a inizio inverno con neve e ghiaccio. Allo SnowVillage di Lainio il ghiaccio viene da un fiume vicino. Pareti, bancone e bicchieri sono di ghiaccio, e all’interno ci sono circa −5 °C.",
       "Le sculture sono diverse ogni inverno. In primavera il bar si scioglie. Se vuole visitare un bar di ghiaccio in un altro periodo, vada a Kemi, dove ce n’è uno al chiuso tutto l’anno."
     ],
     "bookCta": "Date e prenotazione",
@@ -502,7 +502,7 @@
       "items": [
         {
           "title": "Temperatura",
-          "body": "All’interno ci sono circa −5 °C. Indossi un cappotto invernale, un berretto, guanti e scarpe calde. Chieda se sul posto si può avere in prestito una mantella."
+          "body": "All’interno ci sono circa −5 °C. Indossi un cappotto invernale, un berretto, guanti e scarpe calde. Chieda se sul posto si può avere in prestito una mantella."
         },
         {
           "title": "Durata",
@@ -520,13 +520,13 @@
     },
     "venues": {
       "SnowVillage IceBar": {
-        "description": "Villaggio di neve a Lainio, tra Levi e Ylläs. Viene ricostruito ogni inverno, e quest’inverno il tema delle sculture è Ice Age. Aperto dal 25 dicembre 2026 al 4 aprile 2027, dalle 10:00 alle 22:00. Da Levi e da Ylläs c’è un autobus tre volte al giorno. Può anche passare la notte in una camera di neve."
+        "description": "Villaggio di neve a Lainio, tra Levi e Ylläs. Viene ricostruito ogni inverno, e quest’inverno il tema delle sculture è Ice Age. Da Levi e da Ylläs c’è un autobus tre volte al giorno. Può anche passare la notte in una camera di neve."
       },
       "Arctic SnowHotel IceBar": {
-        "description": "Bar dell’hotel di neve sulla riva del lago Lehtojärvi, a circa mezz’ora di auto da Rovaniemi. Serve il biglietto dell’hotel di neve. Costa 35 € per gli adulti e 17 € per i bambini. Il bar è aperto dalle 11:00 alle 22:00."
+        "description": "Bar dell’hotel di neve sulla riva del lago Lehtojärvi, a circa mezz’ora di auto da Rovaniemi. Serve il biglietto dell’hotel di neve."
       },
       "Snowman World Ice Bar": {
-        "description": "Bar di ghiaccio nel Villaggio di Babbo Natale. È adatto anche ai bambini, perché con lo stesso biglietto si può andare sugli scivoli e pattinare. Il biglietto costa 35 €, e i bambini sotto i 2 anni entrano gratis. Aperto dal 6 dicembre 2026 al 17 marzo 2027, tempo permettendo."
+        "description": "Bar di ghiaccio nel Villaggio di Babbo Natale. È adatto anche ai bambini, perché con lo stesso biglietto si può andare sugli scivoli e pattinare. I bambini sotto i 2 anni entrano gratis. Il tempo può cambiare i giorni di apertura."
       }
     },
     "verifiedNote": "Prezzi e orari sono stati letti sui siti dei locali il 25 dicembre 2026. Possono cambiare."
@@ -757,7 +757,7 @@
       {
         "name": "Lapland Brewery",
         "location": "Rovaniemi",
-        "description": "Il birrificio di Rovaniemi, in Teollisuustie. Il pub è accanto ai serbatoi ed è aperto dal martedì al sabato. Le visite sono il martedì e il venerdì alle 17:00 e alle 18:30 e costano 25 €."
+        "description": "Il birrificio di Rovaniemi, in Teollisuustie. Il pub è accanto ai serbatoi ed è aperto dal martedì al sabato. Le visite sono il martedì e il venerdì alle 17:00 e alle 18:30 e costano 25 €."
       }
     ],
     "realBeers": {
@@ -767,19 +767,19 @@
         {
           "name": "Hippu Lapland Golden Pilsner",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "4,3 %",
+          "abv": "4,3 %",
           "desc": "Pils chiara, 4,3%."
         },
         {
           "name": "Saana Lapland Pale Ale",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "5,5 %",
+          "abv": "5,5 %",
           "desc": "Pale ale con un po’ di ginepro, 5,5%."
         },
         {
           "name": "Hölmö IPA",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "5,4 %",
+          "abv": "5,4 %",
           "desc": "IPA in cui si sente il luppolo, 5,4%."
         },
         {
@@ -791,13 +791,13 @@
         {
           "name": "Lapland Original Lager",
           "brewery": "Tornion Panimo · Tornio",
-          "abv": "5,2 %",
+          "abv": "5,2 %",
           "desc": "Lager chiara, la birra più nota del birrificio, 5,2%."
         },
         {
           "name": "Routa Imperial Stout Bourbon Oaked",
           "brewery": "Tornion Panimo · Tornio",
-          "abv": "8,0 %",
+          "abv": "8,0 %",
           "desc": "Birra scura e forte, maturata in rovere, 8,0%."
         }
       ]
@@ -921,7 +921,8 @@
       "otherCities": "Bere altrove in Lapponia",
       "allBars": "Tutti i bar →",
       "eatHere": "Dove mangiare a {{at}}",
-      "nightlifeHere": "Vita notturna a {{at}}"
+      "nightlifeHere": "Vita notturna a {{at}}",
+      "countShort": "{{count}} bar"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
@@ -933,8 +934,8 @@
       "intro": "La maggior parte dei bar è in centro, nel giro di poche strade. I cocktail si bevono al Café & Bar 21, in Rovakatu, e l’Uitto Pub è in Korkalonkatu. Kauppayhtiö, in Valtakatu, offre cibo e musica. Il Roy Club, in Maakuntakatu, è aperto tutte le notti. Fuori dal centro ci sono il pub della Lapland Brewery e il bar di ghiaccio dell’Arctic SnowHotel.",
       "know": [
         "Per andare alla Lapland Brewery, al Pub Sarvi e al bar di ghiaccio serve un taxi o un’auto.",
-        "Il bar di ghiaccio è aperto dal 15 dicembre al 31 marzo, dalle 11:00 alle 22:00. Serve il biglietto dell’hotel di neve, che costa 35 €.",
-        "Le visite al birrificio sono il martedì e il venerdì alle 17:00 e alle 18:30. Costano 25 €."
+        "Il bar di ghiaccio è aperto dal 15 dicembre al 31 marzo, dalle 11:00 alle 22:00. Serve il biglietto dell’hotel di neve, che costa 35 €.",
+        "Le visite al birrificio sono il martedì e il venerdì alle 17:00 e alle 18:30. Costano 25 €."
       ],
       "barsCta": "Vedi i bar di Rovaniemi",
       "hotelCta": "Trova un hotel a Rovaniemi"

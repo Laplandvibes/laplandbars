@@ -23,7 +23,7 @@
       "cards": [
         {
           "title": "Jääbaarit",
-          "desc": "Baari, tuolit ja lasit ovat jäätä. Sisällä on noin −5 °C, joten pue lämpimästi."
+          "desc": "Baari, tuolit ja lasit ovat jäätä. Sisällä on noin −5 °C, joten pue lämpimästi."
         },
         {
           "title": "After ski",
@@ -53,7 +53,7 @@
       "items": [
         {
           "q": "Mikä on jääbaari Lapissa?",
-          "a": "Jääbaari on tehty jäästä ja lumesta. Myös lasit ovat jäätä. Sisällä on noin −5 °C, joten pue lämpimästi. Useimmat rakennetaan joka talvi uudelleen, ja ne ovat auki joulukuusta kevääseen. Kemissä on sisällä jääbaari ympäri vuoden."
+          "a": "Jääbaari on tehty jäästä ja lumesta. Myös lasit ovat jäätä. Sisällä on noin −5 °C, joten pue lämpimästi. Useimmat rakennetaan joka talvi uudelleen, ja ne ovat auki joulukuusta kevääseen. Kemissä on sisällä jääbaari ympäri vuoden."
         },
         {
           "q": "Missä Levillä ja Ylläksellä on after ski?",
@@ -65,7 +65,7 @@
         },
         {
           "q": "Milloin baarit ovat auki?",
-          "a": "Moni pubi avaa iltapäivällä. Anniskelu päättyy klo 1.30, mutta osa paikoista saa jatkaa klo 4.00 asti. Hiihtokeskuksissa baarit ovat auki pisimpään talvella. Syksyllä ja keväällä moni on kiinni, joten tarkista aukiolo ennen lähtöä."
+          "a": "Moni pubi avaa iltapäivällä. Anniskelu päättyy klo 1.30, mutta osa paikoista saa jatkaa klo 4.00 asti. Hiihtokeskuksissa baarit ovat auki pisimpään talvella. Syksyllä ja keväällä moni on kiinni, joten tarkista aukiolo ennen lähtöä."
         },
         {
           "q": "Mitä paikallista juomaa voi maistaa?",
@@ -73,7 +73,7 @@
         },
         {
           "q": "Mistä alkoholia saa ostaa?",
-          "a": "Ruokakaupasta saa olutta, siideriä ja viiniä, joissa on enintään 8 prosenttia alkoholia. Kauppa myy niitä klo 9.00–21.00. Vahvempaa saa vain Alkosta. Alko sulkee aikaisin, ja moni myymälä on sunnuntaina kiinni. Pienestä kylästä voi olla pitkä matka lähimpään Alkoon."
+          "a": "Ruokakaupasta saa olutta, siideriä ja viiniä, joissa on enintään 8 prosenttia alkoholia. Kauppa myy niitä klo 9.00⁠–⁠21.00. Vahvempaa saa vain Alkosta. Alko sulkee aikaisin, ja moni myymälä on sunnuntaina kiinni. Pienestä kylästä voi olla pitkä matka lähimpään Alkoon."
         }
       ]
     },
@@ -139,7 +139,7 @@
       },
       "Ice Bar @ Arctic SnowHotel": {
         "type": "Jääbaari",
-        "description": "Baari on tehty jäästä ja lumesta, ja juomat saa jäälaseissa. Se on Lehtojärvellä, noin puolen tunnin ajomatkan päässä Rovaniemeltä. Tarvitset lumihotellin lipun, joka maksaa 35 € aikuiselta ja 17 € lapselta. Hotellin vieraat eivät tarvitse lippua. Pue lämpimästi.",
+        "description": "Baari on tehty jäästä ja lumesta, ja juomat saa jäälaseissa. Se on Lehtojärvellä, noin puolen tunnin ajomatkan päässä Rovaniemeltä. Tarvitset lumihotellin lipun, joka maksaa 35 € aikuiselta ja 17 € lapselta. Hotellin vieraat eivät tarvitse lippua. Pue lämpimästi.",
         "tour": {}
       },
       "Hullu Poro Areena": {
@@ -176,7 +176,7 @@
       },
       "Lapland Brewery": {
         "type": "Panimo ja pubi",
-        "description": "Rovaniemen oma panimo Teollisuustiellä, lyhyen ajomatkan päässä keskustasta. Oluen voi juoda pubissa tankkien vieressä. Avoin panimokierros on tiistaina ja perjantaina klo 17.00 ja 18.30. Se maksaa 25 €, ja maistelu kuuluu hintaan.",
+        "description": "Rovaniemen oma panimo Teollisuustiellä, lyhyen ajomatkan päässä keskustasta. Oluen voi juoda pubissa tankkien vieressä. Avoin panimokierros on tiistaina ja perjantaina klo 17.00 ja 18.30. Se maksaa 25 €, ja maistelu kuuluu hintaan.",
         "tour": {
           "directLabel": "Varaa panimon sivulla"
         }
@@ -219,7 +219,7 @@
       },
       "Teerenpesä": {
         "type": "Ravintola, pubi ja yökerho",
-        "description": "Ravintola, pubi ja yökerho samassa talossa Saariselän keskustassa. Pubissa on biljardia, tikkaa ja urheilua ruuduilta. Talvella disko on auki joka ilta klo 21.00–1.30."
+        "description": "Ravintola, pubi ja yökerho samassa talossa Saariselän keskustassa. Pubissa on biljardia, tikkaa ja urheilua ruuduilta. Talvella disko on auki joka ilta klo 21.00⁠–⁠1.30."
       },
       "Bar Ihku Ruka": {
         "type": "Karaokebaari ja yökerho",
@@ -227,7 +227,7 @@
       },
       "Ravintola Zone": {
         "type": "Yökerho ja livemusiikkiravintola",
-        "description": "Ravintola Rukan kylässä. Päivällä saat aamiaista, lounasta ja grilliruokaa. Illalla on keikkoja ja tanssia, ja karaoke alkaa klo 21.00."
+        "description": "Ravintola Rukan kylässä. Päivällä saat aamiaista, lounasta ja grilliruokaa. Illalla on keikkoja ja tanssia, ja karaoke alkaa klo 21.00."
       },
       "Rinneravintola Piste": {
         "type": "Rinnebaari",
@@ -239,7 +239,7 @@
       },
       "Lobby Bar Scandic Rukahovi": {
         "type": "Hotellin aulabaari",
-        "description": "Hotellin aulabaari Rukan kylän keskellä. Kahvia saa aamulla klo 7.00 alkaen, ja urheilu näkyy isolta ruudulta."
+        "description": "Hotellin aulabaari Rukan kylän keskellä. Kahvia saa aamulla klo 7.00 alkaen, ja urheilu näkyy isolta ruudulta."
       },
       "Restaurant Colorado Ruka": {
         "type": "Grillibaari",
@@ -295,7 +295,7 @@
       },
       "Hanki Baari Pyhä": {
         "type": "Rinnebaari (talvikausi)",
-        "description": "Baari Pyhän pohjoisrinteiden juurella, auki talvella. Tarjolla on olutta, viiniä, kahvia ja ruokaa. Usein viikonloppuna on keikka. Klo 21.00 jälkeen ikäraja on 18, ellei vanhempi ole mukana."
+        "description": "Baari Pyhän pohjoisrinteiden juurella, auki talvella. Tarjolla on olutta, viiniä, kahvia ja ruokaa. Usein viikonloppuna on keikka. Klo 21.00 jälkeen ikäraja on 18, ellei vanhempi ole mukana."
       },
       "Mesta": {
         "type": "Rinnebaari",
@@ -327,7 +327,7 @@
       },
       "Ravintola Sallan Maja": {
         "type": "Karaokepubi",
-        "description": "Ravintola ja pubi Sallan kylässä. Päivällä on lounasta. Viikonloppuna pubissa lauletaan karaokea ja pelataan lautapelejä. Klo 22.00 jälkeen ikäraja on 18."
+        "description": "Ravintola ja pubi Sallan kylässä. Päivällä on lounasta. Viikonloppuna pubissa lauletaan karaokea ja pelataan lautapelejä. Klo 22.00 jälkeen ikäraja on 18."
       },
       "Evakko Pub": {
         "type": "Kylän karaokepubi",
@@ -363,11 +363,11 @@
       },
       "Local Pub Panimo Saariselkä": {
         "type": "Pubi",
-        "description": "Pubi Saariselän keskustassa. Siellä on karaokea, bingoa, visailuja ja livemusiikkia. Keittiö on auki klo 14.00–20.30. Pubissa on myös kaksi saunaa, johon pääsee klo 16.00–20.00. Sauna maksaa 10 €."
+        "description": "Pubi Saariselän keskustassa. Siellä on karaokea, bingoa, visailuja ja livemusiikkia. Keittiö on auki klo 14.00⁠–⁠20.30. Pubissa on myös kaksi saunaa, johon pääsee klo 16.00⁠–⁠20.00. Sauna maksaa 10 €."
       },
       "Kaunis Jorma Saariselkä": {
         "type": "Pubi",
-        "description": "Pieni pubi Saariselän keskustassa, auki ympäri vuoden. Siellä on takka, terassi ja karaokea. Torstaina klo 19.00 pelataan ilmaista bingoa."
+        "description": "Pieni pubi Saariselän keskustassa, auki ympäri vuoden. Siellä on takka, terassi ja karaokea. Torstaina klo 19.00 pelataan ilmaista bingoa."
       },
       "Kieppi Kitchen & Bar": {
         "type": "Ravintola ja baari",
@@ -485,7 +485,7 @@
       "sub": "Baari, tuolit ja lasit ovat jäätä. Useimmat ovat auki joulukuusta kevääseen."
     },
     "intro": [
-      "Jääbaarit rakennetaan alkutalvesta lumesta ja jäästä. Lainion SnowVillagessa jää otetaan läheisestä joesta. Seinät, tiski ja lasit ovat jäätä, ja sisällä on noin −5 °C.",
+      "Jääbaarit rakennetaan alkutalvesta lumesta ja jäästä. Lainion SnowVillagessa jää otetaan läheisestä joesta. Seinät, tiski ja lasit ovat jäätä, ja sisällä on noin −5 °C.",
       "Joka talvi veistokset ovat erilaiset. Keväällä baari sulaa. Jos haluat käydä jääbaarissa muulloin, mene Kemiin, jossa sellainen on sisällä ympäri vuoden."
     ],
     "bookCta": "Katso päivät ja varaa",
@@ -493,7 +493,7 @@
     "venueWebsite": "Paikan oma sivu",
     "band": {
       "title": "Voit myös nukkua lumihuoneessa",
-      "body": "Arctic SnowHotelissa ja SnowVillagessa on lumihuoneita. Nukut lämpimässä makuupussissa, vaikka huoneessa on pakkasta. Ota mukaan pipo ja villasukat. SnowHotelissa saat huoneen käyttöösi klo 21.00.",
+      "body": "Arctic SnowHotelissa ja SnowVillagessa on lumihuoneita. Nukut lämpimässä makuupussissa, vaikka huoneessa on pakkasta. Ota mukaan pipo ja villasukat. SnowHotelissa saat huoneen käyttöösi klo 21.00.",
       "ctaArctic": "Arctic SnowHotelin huoneet",
       "ctaLainio": "Lainio Snow Village"
     },
@@ -502,7 +502,7 @@
       "items": [
         {
           "title": "Lämpötila",
-          "body": "Sisällä on noin −5 °C. Pue talvitakki, pipo, käsineet ja lämpimät kengät. Kysy, saako paikalta lainata viittaa."
+          "body": "Sisällä on noin −5 °C. Pue talvitakki, pipo, käsineet ja lämpimät kengät. Kysy, saako paikalta lainata viittaa."
         },
         {
           "title": "Kesto",
@@ -514,19 +514,19 @@
         },
         {
           "title": "Kausi",
-          "body": "Arctic SnowHotelin jääbaari on auki 15.12.–31.3. ja SnowVillage 25.12.2026–4.4.2027. Kemissä on sisällä jääbaari ympäri vuoden."
+          "body": "Arctic SnowHotelin jääbaari on auki 15.12.⁠–⁠31.3. ja SnowVillage 25.12.2026⁠–⁠4.4.2027. Kemissä on sisällä jääbaari ympäri vuoden."
         }
       ]
     },
     "venues": {
       "SnowVillage IceBar": {
-        "description": "Lumikylä Lainiossa Levin ja Ylläksen välissä. Se rakennetaan joka talvi uudelleen, ja tänä talvena veistosten aiheena on Ice Age. Auki 25.12.2026–4.4.2027 klo 10.00–22.00. Bussi kulkee Leviltä ja Ylläkseltä kolme kertaa päivässä. Voit myös yöpyä lumihuoneessa."
+        "description": "Lumikylä Lainiossa Levin ja Ylläksen välissä. Se rakennetaan joka talvi uudelleen, ja tänä talvena veistosten aiheena on Ice Age. Bussi kulkee Leviltä ja Ylläkseltä kolme kertaa päivässä. Voit myös yöpyä lumihuoneessa."
       },
       "Arctic SnowHotel IceBar": {
-        "description": "Lumihotellin baari Lehtojärven rannalla, noin puolen tunnin ajomatkan päässä Rovaniemeltä. Tarvitset lumihotellin lipun. Se maksaa 35 € aikuiselta ja 17 € lapselta. Baari on auki klo 11.00–22.00."
+        "description": "Lumihotellin baari Lehtojärven rannalla, noin puolen tunnin ajomatkan päässä Rovaniemeltä. Tarvitset lumihotellin lipun."
       },
       "Snowman World Ice Bar": {
-        "description": "Jääbaari Joulupukin pajakylässä. Se sopii myös lapsille, sillä samalla lipulla pääsee mäkeen ja luistelemaan. Lippu maksaa 35 €, ja alle 2-vuotias pääsee ilmaiseksi. Auki 6.12.2026–17.3.2027, jos sää sallii."
+        "description": "Jääbaari Joulupukin pajakylässä. Se sopii myös lapsille, sillä samalla lipulla pääsee mäkeen ja luistelemaan. Alle 2-vuotias pääsee ilmaiseksi. Sää voi muuttaa aukioloa."
       }
     },
     "verifiedNote": "Hinnat ja ajat on luettu paikkojen omilta sivuilta 25.12.2026. Ne voivat muuttua."
@@ -757,7 +757,7 @@
       {
         "name": "Lapland Brewery",
         "location": "Rovaniemi",
-        "description": "Rovaniemen oma panimo Teollisuustiellä. Pubi on tankkien vieressä ja auki tiistaista lauantaihin. Panimokierros on tiistaina ja perjantaina klo 17.00 ja 18.30, ja se maksaa 25 €."
+        "description": "Rovaniemen oma panimo Teollisuustiellä. Pubi on tankkien vieressä ja auki tiistaista lauantaihin. Panimokierros on tiistaina ja perjantaina klo 17.00 ja 18.30, ja se maksaa 25 €."
       }
     ],
     "realBeers": {
@@ -767,20 +767,20 @@
         {
           "name": "Hippu Lapland Golden Pilsner",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "4,3 %",
-          "desc": "Vaalea pils, 4,3 %."
+          "abv": "4,3 %",
+          "desc": "Vaalea pils, 4,3 %."
         },
         {
           "name": "Saana Lapland Pale Ale",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "5,5 %",
-          "desc": "Pale ale, jossa on vähän katajaa, 5,5 %."
+          "abv": "5,5 %",
+          "desc": "Pale ale, jossa on vähän katajaa, 5,5 %."
         },
         {
           "name": "Hölmö IPA",
           "brewery": "Lapland Brewery · Rovaniemi",
-          "abv": "5,4 %",
-          "desc": "IPA, jossa humala maistuu, 5,4 %."
+          "abv": "5,4 %",
+          "desc": "IPA, jossa humala maistuu, 5,4 %."
         },
         {
           "name": "Loimu Savulager",
@@ -791,14 +791,14 @@
         {
           "name": "Lapland Original Lager",
           "brewery": "Tornion Panimo · Tornio",
-          "abv": "5,2 %",
-          "desc": "Vaalea lager, panimon tunnetuin olut, 5,2 %."
+          "abv": "5,2 %",
+          "desc": "Vaalea lager, panimon tunnetuin olut, 5,2 %."
         },
         {
           "name": "Routa Imperial Stout Bourbon Oaked",
           "brewery": "Tornion Panimo · Tornio",
-          "abv": "8,0 %",
-          "desc": "Tumma ja vahva olut, joka on kypsynyt tammessa, 8,0 %."
+          "abv": "8,0 %",
+          "desc": "Tumma ja vahva olut, joka on kypsynyt tammessa, 8,0 %."
         }
       ]
     }
@@ -815,7 +815,7 @@
       "Lapissa ilta alkaa usein saunasta tai laskupäivän jälkeen. Voit hyvin tilata alkoholittoman juoman. Niitä on lähes joka baarissa."
     ],
     "lapinKulta": {
-      "title": "Lapin Kulta, kultaa arktiselta",
+      "title": "Lapin Kulta tuli Torniosta",
       "body": [
         "Lapin Kulta on lager, jonka panimo perustettiin Tornioon vuonna 1873. Tornion tehdas suljettiin vuonna 2010, ja olut tehdään nyt Lahdessa.",
         "Se on vaalea ja mieto peruslager. Jos haluat olutta, joka tehdään Lapissa, kysy Rovaniemen tai Tornion panimon oluita.",
@@ -825,7 +825,7 @@
       "other": "Karhu on vähän maltaisempi. Sandels on nimetty Suomen sodan kenraalin mukaan. Olvi tulee Iisalmesta. Koff on vanha helsinkiläinen merkki."
     },
     "lonkero": {
-      "title": "Lonkero, syntyi olympialaisia varten",
+      "title": "Lonkero syntyi olympialaisia varten",
       "body": [
         "Helsingissä pidettiin kesäolympialaiset vuonna 1952. Vieraita tuli niin paljon, että tarvittiin valmis juoma, jota oli helppo myydä.",
         "Juoma tehtiin ginistä ja greipistä. Siinä on 5,5 prosenttia alkoholia. Se oli tarkoitettu vain kisoihin, mutta myynti jatkui.",
@@ -852,7 +852,7 @@
       "book": "Aiheesta on myös kirja. Miska Rantasen Kalsarikänni ilmestyi vuonna 2018, ja englanniksi sen nimi on Pantsdrunk."
     },
     "sauna": {
-      "title": "Sauna ja sisu, koko kuva",
+      "title": "Sauna ja sisu",
       "body": [
         "Moni suomalainen juo saunan jälkeen oluen tai limonadin. Juo ensin vettä, sillä saunassa hikoilee paljon.",
         "Jos aiot uida järvessä tai avannossa, jätä alkoholi myöhemmäksi. Älä mene veteen yksin.",
@@ -921,7 +921,8 @@
       "otherCities": "Baarit muualla Lapissa",
       "allBars": "Kaikki baarit →",
       "eatHere": "Ravintolat {{at}}",
-      "nightlifeHere": "Yöelämä {{at}}"
+      "nightlifeHere": "Yöelämä {{at}}",
+      "countShort": "{{count}} baaria"
     },
     "rovaniemi": {
       "name": "Rovaniemi",
@@ -933,8 +934,8 @@
       "intro": "Useimmat baarit ovat keskustassa muutaman kadun alueella. Cocktaileja saa Café & Bar 21:stä Rovakadulta, ja Uitto Pub on Korkalonkadulla. Kauppayhtiössä Valtakadulla on ruokaa ja musiikkia. Roy Club Maakuntakadulla on auki joka yö. Keskustan ulkopuolella ovat Lapland Breweryn panimopubi ja Arctic SnowHotelin jääbaari.",
       "know": [
         "Lapland Breweryyn, Pub Sarveen ja jääbaariin tarvitset taksin tai auton.",
-        "Jääbaari on auki 15.12.–31.3. klo 11.00–22.00. Tarvitset lumihotellin lipun, joka maksaa 35 €.",
-        "Panimokierros on tiistaina ja perjantaina klo 17.00 ja 18.30. Se maksaa 25 €."
+        "Jääbaari on auki 15.12.⁠–⁠31.3. klo 11.00⁠–⁠22.00. Tarvitset lumihotellin lipun, joka maksaa 35 €.",
+        "Panimokierros on tiistaina ja perjantaina klo 17.00 ja 18.30. Se maksaa 25 €."
       ],
       "barsCta": "Katso Rovaniemen baarit",
       "hotelCta": "Etsi hotelli Rovaniemeltä"
@@ -978,7 +979,7 @@
       "description": "Missä juoda Saariselällä. Kylän keskustan pubit, gastropub, tanssiravintola ja revontulilounge Kaunispään huipulla.",
       "h1": "Saariselän baarit",
       "tagline": "Useimpiin baareihin pääset kylässä kävellen.",
-      "intro": "Kylässä ovat Gastropub Giitu, Teerenpesä, Local Pub Panimo ja Kaunis Jorma. Teerenpesässä on pubi ja yökerho, ja talvella disko on auki joka ilta klo 1.30 asti. Panimo on perjantaina ja lauantaina auki klo 3.00 asti. Kaunispäällä ovat Star Arctic Hotelin baari ja huipun ravintola. Mettäbaari on metsässä ladun varrella.",
+      "intro": "Kylässä ovat Gastropub Giitu, Teerenpesä, Local Pub Panimo ja Kaunis Jorma. Teerenpesässä on pubi ja yökerho, ja talvella disko on auki joka ilta klo 1.30 asti. Panimo on perjantaina ja lauantaina auki klo 3.00 asti. Kaunispäällä ovat Star Arctic Hotelin baari ja huipun ravintola. Mettäbaari on metsässä ladun varrella.",
       "know": [
         "Mettäbaari on kahden kilometrin päässä kylästä. Sinne pääset kävellen tai suksilla.",
         "Kaunispään huipulla voi katsella revontulia talvella keskiviikko- ja lauantai-iltana. Tarvitset lipun.",
@@ -1027,7 +1028,7 @@
       "tagline": "Kuusi baaria, joista yksi on tunturin huipulla.",
       "intro": "Rinteiden juurella ovat Huttuhippu ja Hanki Baari, ja Mesta on rinteiden keskellä. Sport Bar Pyhä on ostoskeskuksessa ja auki ympäri vuoden. CAMP Kitchen & Bar on Hotel Pyhätunturin vieressä. Viinibaari Pyhä Dreams on tunturin huipulla, ja sinne pääsee maisemahissillä.",
       "know": [
-        "Hanki Baarissa ikäraja on 18 klo 21.00 jälkeen, ellei vanhempi ole mukana. Keikoilla ikäraja on aina 18.",
+        "Hanki Baarissa ikäraja on 18 klo 21.00 jälkeen, ellei vanhempi ole mukana. Keikoilla ikäraja on aina 18.",
         "Varaa viinimaistelu etukäteen. Hissilippu pitää ostaa erikseen."
       ],
       "barsCta": "Katso Pyhän baarit",
@@ -1078,7 +1079,7 @@
     "temperature": "Sisällä",
     "closeMenu": "Sulje valikko",
     "hoursRead": "Aukioloajat on luettu baarien omilta sivuilta {{date}}. Pyhinä ne voivat olla erilaiset, joten tarkista ne ennen lähtöä.",
-    "serving": "Anniskelu päättyy Suomessa tavallisesti klo 1.30 ja jatkoajalla viimeistään klo 4.",
+    "serving": "Anniskelu päättyy Suomessa tavallisesti klo 1.30 ja jatkoajalla viimeistään klo 4.",
     "ratingsRead": "Arviot ovat Googlesta, luettu {{date}}.",
     "holiday": "Juhlapyhä, tarkista aukiolo"
   }
