@@ -1,22 +1,27 @@
 import type { Bar } from '../data/bars';
-import type { ArvioRivi } from './arviot';
 import maps from '../data/generated/venues-from-maps.json';
+import googleRivit from '../data/generated/venue-ratings.json';
 import { venuePhoto } from './venueImage';
 
 /**
  * Schema.org `BarOrPub` yhdelle baarille, ItemListiin /bars- ja /city/-sivuille.
  *
- * Kaikki kentät tulevat datasta: osoite bars.ts:stä, arvio ja arviomäärä
- * samoista riveistä kuin kortissa (arviot.ts), koordinaatti venues-from-maps
- * .jsonista (verify-venues.mjs). Jos jotain ei ole, kenttä jää pois — mitään
- * ei täydennetä arvaamalla. Sama periaate kuin laplanddiningin ItemListissä.
+ * Kaikki kentät tulevat datasta: osoite bars.ts:stä, karttalinkki
+ * venue-ratings.jsonista, koordinaatti venues-from-maps.jsonista
+ * (verify-venues.mjs). Jos jotain ei ole, kenttä jää pois, mitään ei
+ * täydennetä arvaamalla. Sama periaate kuin laplanddiningin ItemListissä.
+ *
+ * Arvosanoja EI merkitä (Hero 1.1.2027). Luvut ovat Googlesta, ja Googlen
+ * ohje kieltää merkitsemästä toisten sivustojen arvosanoja omiksi. Seuraus
+ * voi olla käsin annettu rangaistus. barSchema.test.mjs vahtii tätä.
  */
 type MapsFile = { venues: Record<string, { location?: { latitude: number; longitude: number }; address?: string }> };
 
 const VENUES = (maps as MapsFile).venues;
+const KARTAT = new Map((googleRivit as { name: string; matched: boolean; mapsUri?: string | null }[]).filter((r) => r.matched && r.mapsUri).map((r) => [r.name, r.mapsUri as string]));
 
-export function barSchema(bar: Bar, arviot: ArvioRivi[], origin = 'https://laplandbars.com') {
-  const rating = arviot.find((r) => r.name === bar.name && r.matched && typeof r.rating === 'number');
+export function barSchema(bar: Bar, origin = 'https://laplandbars.com') {
+  const kartta = KARTAT.get(bar.name);
   const loc = VENUES[bar.name]?.location;
   // Tyhjä osoite = kohde ei julkaise omaa katuosoitetta ⇒ streetAddress jää pois.
   const [street, postal] = bar.address ? splitAddress(bar.address) : [null, null];
@@ -36,23 +41,13 @@ export function barSchema(bar: Bar, arviot: ArvioRivi[], origin = 'https://lapla
       addressCountry: 'FI',
     },
     ...(loc ? { geo: { '@type': 'GeoCoordinates', latitude: loc.latitude, longitude: loc.longitude } } : {}),
-    ...(rating
-      ? {
-          aggregateRating: {
-            '@type': 'AggregateRating',
-            ratingValue: rating.rating,
-            reviewCount: rating.reviewCount,
-            bestRating: 5,
-          },
-        }
-      : {}),
-    ...(rating?.mapsUri ? { hasMap: rating.mapsUri } : {}),
+    ...(kartta ? { hasMap: kartta } : {}),
     // Sivu, jolla tämä kortti on — ei kohteen oma sivu.
     subjectOf: { '@type': 'WebPage', url: `${origin}/bars/` },
   };
 }
 
-export function barItemList(name: string, list: Bar[], arviot: ArvioRivi[], origin = 'https://laplandbars.com') {
+export function barItemList(name: string, list: Bar[], origin = 'https://laplandbars.com') {
   return {
     '@type': 'ItemList',
     name,
@@ -60,7 +55,7 @@ export function barItemList(name: string, list: Bar[], arviot: ArvioRivi[], orig
     itemListElement: list.map((b, i) => ({
       '@type': 'ListItem',
       position: i + 1,
-      item: barSchema(b, arviot, origin),
+      item: barSchema(b, origin),
     })),
   };
 }

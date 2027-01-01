@@ -2,8 +2,8 @@ import { useEffect, useSyncExternalStore } from 'react';
 import tiedosto from '../data/generated/venue-ratings.json';
 
 /**
- * Googlen arvosanat yhdestä paikasta koko sivustolle: kortit, lukupäivä ja hakukoneen tiedot (barSchema) lukevat samat rivit, joten luvut eivät
- * voi erota toisistaan.
+ * Googlen arvosanat yhdestä paikasta koko sivustolle: kortit ja lukupäivä lukevat samat rivit, joten luvut eivät voi erota toisistaan.
+ * Hakukoneen tietoihin arvosanoja ei merkitä (ks. barSchema.ts).
  *
  * Ensin näkyy tiedoston luku, jonka scripts/paivita-arviot.mjs päivittää jokaisessa rakennuksessa sovelluksen viikkotiedoista. Kun sivu on auki,
  * /api/arviot-nyt antaa saman lähteen uusimman version. Luku vaihtuu vain, jos viikkotieto on uudistunut rakennuksen jälkeen.

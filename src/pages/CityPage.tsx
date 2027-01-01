@@ -73,7 +73,7 @@ export default function CityPage() {
             { '@type': 'ListItem', position: 2, name: 'Bars', item: `${ORIGIN}/bars/` },
             { '@type': 'ListItem', position: 3, name: city.name, item: `${ORIGIN}${path}/` },
           ] },
-          barItemList(t(`${avain}.h1`), lista, arviot),
+          barItemList(t(`${avain}.h1`), lista),
         ]}
       />
       <div className="lb-sivu">

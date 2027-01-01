@@ -3,7 +3,6 @@ import { useTranslation } from 'react-i18next';
 import { bars, cities } from '../data/bars';
 import { regionFor, slugForCity } from '../data/barCities';
 import { LUETTU, pitkaPaiva } from '../data/aukiolot';
-import { useArviot } from '../lib/arviot';
 import { barItemList } from '../lib/barSchema';
 import { useLocale } from '../i18n/useLocale';
 import PageSeo, { articleSchema, pillarBreadcrumb } from '../components/PageSeo';
@@ -32,7 +31,6 @@ const ankkuri = (city: string) => city.toLowerCase().replace(/[^a-z]/g, '');
 export default function Bars() {
   const { t } = useTranslation('pages');
   const { locale, to } = useLocale();
-  const arviot = useArviot();
   const paikat = cities.map((city) => {
     const slug = slugForCity(city);
     return { city, slug, nimi: slug ? t(`cities.${slug}.name`) : city, lista: bars.filter((b) => b.city === city) };
@@ -47,7 +45,7 @@ export default function Bars() {
         jsonLd={[
           pillarBreadcrumb('Bars', '/bars'),
           articleSchema(t('bars.hero.title'), t('bars.description'), '/bars'),
-          barItemList(t('bars.hero.title'), bars, arviot),
+          barItemList(t('bars.hero.title'), bars),
         ]}
       />
       <div className="lb-sivu">
