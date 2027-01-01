@@ -33,7 +33,7 @@ const YLAKUVAT: Record<KylaSlug, { kuva: KuvaNimi; kohta?: string; isoKohta?: st
   yllas: { kuva: 'yllas', kohta: '60% 60%', isoKohta: '50% 62%', leveys: '122%' },
   saariselka: { kuva: 'saariselka', kohta: '62% 40%', isoKohta: '50% 40%', leveys: '136%' },
   ruka: { kuva: 'ruka', kohta: '40% 50%', isoKohta: '50% 48%' },
-  pyha: { kuva: 'pyha', kohta: '40% 20%', isoKohta: '50% 16%' },
+  pyha: { kuva: 'pyha', kohta: '58% 40%', isoKohta: '50% 44%' },
   luosto: { kuva: 'luosto', kohta: '45% 50%', isoKohta: '50% 60%', leveys: '112%' },
   salla: { kuva: 'salla', kohta: '55% 70%', isoKohta: '50% 74%', leveys: '122%' },
   'iso-syote': { kuva: 'iso-syote', kohta: '26% 100%', isoKohta: '50% 100%' },
