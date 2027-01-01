@@ -1,24 +1,10 @@
 import type { Locale as Lang } from '../i18n/config';
-import ratings from '../data/generated/venue-ratings.json';
+import type { ArvioRivi } from '../lib/arviot';
 
 /**
- * Googlen arviot paikkakortille. Data tulee tiedostosta src/data/generated/venue-ratings.json (Places API, lukupäivä rivin fetchedAt), ei käsin.
- * Paikat, jotka ovat myös laplanddiningissa, luetaan sen viikkotiedoista (/api/ravintolat-nyt), jotta samalla paikalla on sama luku (Hero 31.12.2026).
+ * Googlen arviot paikkakortille. Rivit tulevat sovelluksen viikkotiedoista (src/lib/arviot.ts, useArviot), ei käsin.
  * Baari, jota haku ei löytänyt varmasti, jää ilman tähtiä: väärä arvio olisi keksitty väite nimetystä yrityksestä.
  */
-type Row = {
-  name: string;
-  citySlug?: string;
-  matched: boolean;
-  rating?: number;
-  reviewCount?: number;
-  mapsUri?: string | null;
-  businessStatus?: string | null;
-  fetchedAt?: string;
-};
-
-const ROWS = ratings as Row[];
-
 /** Lang → BCP-47, jotta luvut muotoutuvat lukijan tavalla (2 394 / 2.394 / 2,394). */
 const TAG: Record<Lang, string> = {
   en: 'en-GB', fi: 'fi-FI', de: 'de-DE', ja: 'ja-JP', es: 'es-ES', 'pt-BR': 'pt-BR',
@@ -26,8 +12,8 @@ const TAG: Record<Lang, string> = {
 };
 
 /** Milloin arviot on luettu: yksi päivä tai väli, jos paikat on luettu eri päivinä. */
-export function arviotLuettu(lang: Lang): string {
-  const paivat = ROWS.flatMap((r) => r.matched && r.fetchedAt ? [r.fetchedAt] : []).sort();
+export function arviotLuettu(rivit: ArvioRivi[], lang: Lang): string {
+  const paivat = rivit.flatMap((r) => r.matched && r.fetchedAt ? [r.fetchedAt] : []).sort();
   const paiva = (s: string) => new Date(`${s}T12:00:00Z`);
   return new Intl.DateTimeFormat(TAG[lang], { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' })
     .formatRange(paiva(paivat[0]), paiva(paivat[paivat.length - 1]));
@@ -65,15 +51,15 @@ const MAARA: Record<Lang, (n: string) => string> = {
   sv: (n) => `${n} Google-recensioner`,
 };
 
-export function findRating(name: string, citySlug?: string) {
-  const row = ROWS.find(
+export function findRating(rivit: ArvioRivi[], name: string, citySlug?: string) {
+  const row = rivit.find(
     (r) => r.name === name && (!citySlug || !r.citySlug || r.citySlug === citySlug)
   );
   return row?.matched && typeof row.rating === 'number' ? row : null;
 }
 
 /** Arvio ja määrä lukijan kielen numeroin sekä koko lause ruudunlukijalle. */
-export function arvioTeksti(row: Row, lang: Lang) {
+export function arvioTeksti(row: ArvioRivi, lang: Lang) {
   const tag = TAG[lang];
   const arvio = row.rating!.toLocaleString(tag, { minimumFractionDigits: 1, maximumFractionDigits: 1 });
   const maara = (row.reviewCount ?? 0).toLocaleString(tag);

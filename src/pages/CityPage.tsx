@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import { BAR_CITIES, SISTER_CITY_URLS, barsForCity, cityBySlug, regionFor } from '../data/barCities';
 import { LUETTU, pitkaPaiva } from '../data/aukiolot';
+import { useArviot } from '../lib/arviot';
 import { arviotLuettu } from '../components/VenueRating';
 import type { KuvaNimi } from '../data/kuvat';
 import { localePrefix } from '../i18n/config';
@@ -31,6 +32,7 @@ const KOHTA: Record<string, string> = { rovaniemi: '50% 45%', levi: '50% 45%', y
  */
 export default function CityPage() {
   const { t } = useTranslation('pages');
+  const arviot = useArviot();
   const { locale, to } = useLocale();
   const { slug } = useParams<{ slug: string }>();
   const city = cityBySlug(slug);
@@ -71,7 +73,7 @@ export default function CityPage() {
             { '@type': 'ListItem', position: 2, name: 'Bars', item: `${ORIGIN}/bars/` },
             { '@type': 'ListItem', position: 3, name: city.name, item: `${ORIGIN}${path}/` },
           ] },
-          barItemList(t(`${avain}.h1`), lista),
+          barItemList(t(`${avain}.h1`), lista, arviot),
         ]}
       />
       <div className="lb-sivu">
@@ -128,7 +130,7 @@ export default function CityPage() {
         </section>
 
         <RelatedSites links={sisaret} />
-        <KuvienTekijat kumppanit lisa={[t('ui.hoursRead', { date: pitkaPaiva(LUETTU, locale) }), t('ui.ratingsRead', { date: arviotLuettu(locale) }), t('cities.shared.hoursNote')]} />
+        <KuvienTekijat kumppanit lisa={[t('ui.hoursRead', { date: pitkaPaiva(LUETTU, locale) }), t('ui.ratingsRead', { date: arviotLuettu(arviot, locale) }), t('cities.shared.hoursNote')]} />
       </div>
       <Newsletter />
     </>

@@ -10,6 +10,7 @@ import KuvienTekijat from '../components/KuvienTekijat';
 import Newsletter from '../components/Newsletter';
 import PageHero from '../components/PageHero';
 import Panimoretket from '../components/Panimoretket';
+import { useArviot } from '../lib/arviot';
 import { findRating } from '../components/VenueRating';
 import { Nuoli, OsionOtsikko } from '../components/evOsat';
 
@@ -25,6 +26,7 @@ const paikka = (s: string) => s.replace(/\s*·\s*/g, ', ');
 
 export default function CraftBeer() {
   const { t } = useTranslation('pages');
+  const arviot = useArviot();
   const panimot = (t('craftBeer.breweries', { returnObjects: true }) as Panimo[]) || [];
   const oluet = (t('craftBeer.realBeers.items', { returnObjects: true }) as Olut[]) || [];
   return (
@@ -38,7 +40,7 @@ export default function CraftBeer() {
             {panimot.map((p) => {
               const bar = bars.find((b) => b.name === p.name);
               const sivu = bar?.website ?? LISA[p.name]?.sivu;
-              const kartta = findRating(p.name)?.mapsUri ?? LISA[p.name]?.kartta;
+              const kartta = findRating(arviot, p.name)?.mapsUri ?? LISA[p.name]?.kartta;
               const kierros = bar?.tour?.directBookingUrl;
               return (
                 <article key={p.name} className="ev-kortti lb-paikka">

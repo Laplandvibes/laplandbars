@@ -38,7 +38,7 @@
     "address": "Korkalonkatu 25, 96200 Rovaniemi, Finland",
     "mapsUri": "https://maps.google.com/?cid=7582572395343403226&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
+    "fetchedAt": "2026-12-28",
     "verifiedBy": null
   },
   {
@@ -47,12 +47,12 @@
     "matched": true,
     "placeId": "ChIJO3C6E_NLK0QR1KZ2EN03NPE",
     "googleName": "Nook Lounge",
-    "rating": 4,
-    "reviewCount": 124,
+    "rating": 3.9,
+    "reviewCount": 126,
     "address": "Koskikatu 14, 96200 Rovaniemi, Finland",
     "mapsUri": "https://maps.google.com/?cid=17380578284533098196&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
+    "fetchedAt": "2026-12-28",
     "verifiedBy": null
   },
   {
@@ -62,11 +62,11 @@
     "placeId": "ChIJ3cxu4PJLK0QROaotWz5_abk",
     "googleName": "Bull Bar and Grill",
     "rating": 4.4,
-    "reviewCount": 788,
+    "reviewCount": 828,
     "address": "Maakuntakatu 25, 96200 Rovaniemi, Finland",
     "mapsUri": "https://maps.google.com/?cid=13360349675365706297&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
+    "fetchedAt": "2026-12-28",
     "verifiedBy": null
   },
   {
@@ -104,11 +104,11 @@
     "placeId": "ChIJ_d4WzlFN0kUR4_VYlHYpmrU",
     "googleName": "Bar Levi Ihku",
     "rating": 4,
-    "reviewCount": 1204,
+    "reviewCount": 1216,
     "address": "Keskuskuja 3 A, 99130 Sirkka, Finland",
     "mapsUri": "https://maps.google.com/?cid=13085817256550135267&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
+    "fetchedAt": "2026-12-28",
     "verifiedBy": null
   },
   {
@@ -118,11 +118,11 @@
     "placeId": "ChIJXXrzQFBN0kUR687ppfsuqOs",
     "googleName": "Pub Hölmölä",
     "rating": 4.2,
-    "reviewCount": 778,
+    "reviewCount": 790,
     "address": "Hiihtäjänkuja 10, 99130 Sirkka, Finland",
     "mapsUri": "https://maps.google.com/?cid=16980874053355687659&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
+    "fetchedAt": "2026-12-28",
     "verifiedBy": null
   },
   {
@@ -160,11 +160,11 @@
     "placeId": "ChIJFyzmNFBN0kURnpI-Jk4nL9c",
     "googleName": "Pub OLD MATES Levi",
     "rating": 4.3,
-    "reviewCount": 1118,
+    "reviewCount": 1144,
     "address": "Keskuskuja, 99130 Sirkka, Finland",
     "mapsUri": "https://maps.google.com/?cid=15505655258662474398&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
+    "fetchedAt": "2026-12-28",
     "verifiedBy": null
   },
   {
@@ -174,11 +174,11 @@
     "placeId": "ChIJpRcpyci400URV3SrFEQy2jE",
     "googleName": "Public House Selvä Pyy",
     "rating": 4.5,
-    "reviewCount": 949,
+    "reviewCount": 958,
     "address": "Tunturintie 16, 95970 Äkäslompolo, Finland",
     "mapsUri": "https://maps.google.com/?cid=3592238920767337559&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
+    "fetchedAt": "2026-12-28",
     "verifiedBy": null
   },
   {
@@ -216,11 +216,11 @@
     "placeId": "ChIJCdPjdfNLK0QRKbdHxwh366k",
     "googleName": "Kauppayhtiö",
     "rating": 4.5,
-    "reviewCount": 1321,
+    "reviewCount": 1349,
     "address": "Valtakatu 24, 96200 Rovaniemi, Finland",
     "mapsUri": "https://maps.google.com/?cid=12244010891523634985&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
+    "fetchedAt": "2026-12-28",
     "verifiedBy": null
   },
   {
@@ -230,11 +230,11 @@
     "placeId": "ChIJ4dcYOvNLK0QRosVrO2HOCQQ",
     "googleName": "Rovaniemen Oluthuone",
     "rating": 4.1,
-    "reviewCount": 495,
+    "reviewCount": 499,
     "address": "Koskikatu 20, 96200 Rovaniemi, Finland",
     "mapsUri": "https://maps.google.com/?cid=290990567946175906&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
+    "fetchedAt": "2026-12-28",
     "verifiedBy": null
   },
   {
@@ -272,11 +272,11 @@
     "placeId": "ChIJyxQ6HPNLK0QRfxvNKBdWrL4",
     "googleName": "Roy Club",
     "rating": 3.8,
-    "reviewCount": 101,
+    "reviewCount": 106,
     "address": "Maakuntakatu 24, 96200 Rovaniemi, Finland",
     "mapsUri": "https://maps.google.com/?cid=13739451220669307775&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
+    "fetchedAt": "2026-12-28",
     "verifiedBy": null
   },
   {
@@ -314,11 +314,11 @@
     "placeId": "ChIJX47UZRFDzUUR-El7ASj9HN4",
     "googleName": "Ravintola Pub Teerenpesä",
     "rating": 4.4,
-    "reviewCount": 1240,
+    "reviewCount": 1259,
     "address": "Saariseläntie 5, 99830 Saariselkä, Finland",
     "mapsUri": "https://maps.google.com/?cid=16004945524033276408&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
     "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
+    "fetchedAt": "2026-12-28",
     "verifiedBy": null
   }
 ]

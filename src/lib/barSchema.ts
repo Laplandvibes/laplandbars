@@ -1,5 +1,5 @@
 import type { Bar } from '../data/bars';
-import ratings from '../data/generated/venue-ratings.json';
+import type { ArvioRivi } from './arviot';
 import maps from '../data/generated/venues-from-maps.json';
 import { venuePhoto } from './venueImage';
 
@@ -7,18 +7,16 @@ import { venuePhoto } from './venueImage';
  * Schema.org `BarOrPub` yhdelle baarille, ItemListiin /bars- ja /city/-sivuille.
  *
  * Kaikki kentät tulevat datasta: osoite bars.ts:stä, arvio ja arviomäärä
- * Googlen synkatusta venue-ratings.jsonista, koordinaatti venues-from-maps
+ * samoista riveistä kuin kortissa (arviot.ts), koordinaatti venues-from-maps
  * .jsonista (verify-venues.mjs). Jos jotain ei ole, kenttä jää pois — mitään
  * ei täydennetä arvaamalla. Sama periaate kuin laplanddiningin ItemListissä.
  */
-type RatingRow = { name: string; matched: boolean; rating?: number; reviewCount?: number; mapsUri?: string | null; address?: string };
 type MapsFile = { venues: Record<string, { location?: { latitude: number; longitude: number }; address?: string }> };
 
-const ROWS = ratings as RatingRow[];
 const VENUES = (maps as MapsFile).venues;
 
-export function barSchema(bar: Bar, origin = 'https://laplandbars.com') {
-  const rating = ROWS.find((r) => r.name === bar.name && r.matched && typeof r.rating === 'number');
+export function barSchema(bar: Bar, arviot: ArvioRivi[], origin = 'https://laplandbars.com') {
+  const rating = arviot.find((r) => r.name === bar.name && r.matched && typeof r.rating === 'number');
   const loc = VENUES[bar.name]?.location;
   // Tyhjä osoite = kohde ei julkaise omaa katuosoitetta ⇒ streetAddress jää pois.
   const [street, postal] = bar.address ? splitAddress(bar.address) : [null, null];
@@ -54,7 +52,7 @@ export function barSchema(bar: Bar, origin = 'https://laplandbars.com') {
   };
 }
 
-export function barItemList(name: string, list: Bar[], origin = 'https://laplandbars.com') {
+export function barItemList(name: string, list: Bar[], arviot: ArvioRivi[], origin = 'https://laplandbars.com') {
   return {
     '@type': 'ItemList',
     name,
@@ -62,7 +60,7 @@ export function barItemList(name: string, list: Bar[], origin = 'https://lapland
     itemListElement: list.map((b, i) => ({
       '@type': 'ListItem',
       position: i + 1,
-      item: barSchema(b, origin),
+      item: barSchema(b, arviot, origin),
     })),
   };
 }

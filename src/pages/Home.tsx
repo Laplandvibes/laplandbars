@@ -3,6 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { getFeaturedBars } from '../data/bars';
 import { barsForCity } from '../data/barCities';
 import { LUETTU, pitkaPaiva } from '../data/aukiolot';
+import { useArviot } from '../lib/arviot';
 import { arviotLuettu } from '../components/VenueRating';
 import { AD_SLOTS } from '../data/adSlots';
 import type { KuvaNimi } from '../data/kuvat';
@@ -49,6 +50,7 @@ const PAAKUMPPANI = AD_SLOTS.mainPartner ?? AD_SLOTS.sponsors?.[0] ?? null;
 
 export default function Home() {
   const { t } = useTranslation('pages');
+  const arviot = useArviot();
   const { t: tNav } = useTranslation('nav');
   const { to, locale } = useLocale();
   const tavat = (t('home.categories.cards', { returnObjects: true }) as Kortti[]) || [];
@@ -162,7 +164,7 @@ export default function Home() {
       <KuvienTekijat
         etusivu
         kumppanit
-        lisa={[t('ui.serving'), t('ui.hoursRead', { date: pitkaPaiva(LUETTU, locale) }), t('ui.ratingsRead', { date: arviotLuettu(locale) })]}
+        lisa={[t('ui.serving'), t('ui.hoursRead', { date: pitkaPaiva(LUETTU, locale) }), t('ui.ratingsRead', { date: arviotLuettu(arviot, locale) })]}
       />
       <Newsletter />
     </>

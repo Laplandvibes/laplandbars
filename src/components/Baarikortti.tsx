@@ -5,6 +5,7 @@ import { aukiolo, tanaan } from '../data/aukiolot';
 import { onJuhlapyha } from '../lib/juhlapyhat';
 import { useLocale } from '../i18n/useLocale';
 import { gygDeepLink } from '../lib/gyg';
+import { useArviot } from '../lib/arviot';
 import { venuePhoto } from '../lib/venueImage';
 import { withReferral } from '../lib/withReferral';
 import { BaarinKuva } from './Kuva';
@@ -54,7 +55,7 @@ export function Ajat({ nimi }: { nimi: string }): ReactNode {
 /** Googlen tähdet ja arvostelujen määrä, linkkinä Googlen karttaan. Lukupäivä on sivun lopussa (ui.ratingsRead). */
 function Tahdet({ nimi }: { nimi: string }) {
   const { locale } = useLocale();
-  const r = findRating(nimi);
+  const r = findRating(useArviot(), nimi);
   if (!r) return null;
   const x = arvioTeksti(r, locale);
   return <Arvosana arvo={x.arvio} maara={x.maara} href={r.mapsUri} rel="noopener" nimi={x.teksti} title={x.teksti} />;
@@ -64,8 +65,9 @@ function Tahdet({ nimi }: { nimi: string }) {
 function Linkit({ bar, campaign, tiivis = false }: { bar: Bar; campaign: string; tiivis?: boolean }) {
   const { t } = useTranslation('pages');
   const { locale } = useLocale();
+  const arviot = useArviot();
   const menu = tiivis ? null : menuFor(bar);
-  const kartta = findRating(bar.name)?.mapsUri
+  const kartta = findRating(arviot, bar.name)?.mapsUri
     ?? (bar.address ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${bar.name}, ${bar.address}`)}` : null);
   const kierros = bar.tour?.gygProductPath
     ? { href: gygDeepLink(bar.tour.gygProductPath, bar.tour.sid, locale), rel: 'sponsored nofollow noopener', teksti: t('bars.checkBook') }
