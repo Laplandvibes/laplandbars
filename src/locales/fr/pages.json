@@ -11,7 +11,7 @@
       "listLabel": "Villes et stations",
       "noWeather": "Météo indisponible pour le moment.",
       "read": "Institut météorologique finlandais et NOAA, mise à jour à {{d}}",
-      "disclosure": "Ceci est un lien partenaire. Nous touchons une petite commission sur la réservation, et vous payez le même prix."
+      "disclosure": "Lien publicitaire."
     },
     "featured": {
       "title": "À l'affiche",
@@ -875,7 +875,7 @@
       "Les informations viennent des sites des bars et de Google. Le guide couvre Rovaniemi, six stations de ski de Laponie, ainsi que Ruka et Iso-Syöte. Dites-nous si quelque chose est faux.",
       "LaplandBars fait partie du réseau <1>LaplandVibes</1>, dont les sites parlent de la Laponie finlandaise.",
       "Le site est géré par LaPeso Oy. Questions et corrections à l’adresse <1>info@laplandvibes.com</1>",
-      "Certains liens sont des liens partenaires. Quand vous réservez un hôtel ou une excursion, nous touchons une petite commission, et vous payez le même prix. Les bars ne paient pas pour figurer dans la liste.",
+      "Certains liens sont des liens publicitaires. Les bars ne paient pas pour figurer dans la liste.",
       "Vous ne pouvez pas réserver de table ici. Allez sur le site du bar et vérifiez jusqu’à quelle heure il est ouvert aujourd’hui."
     ]
   },

@@ -11,7 +11,7 @@
       "listLabel": "Paikkakunnat",
       "noWeather": "Säätietoja ei saatu juuri nyt.",
       "read": "Ilmatieteen laitos ja NOAA, luettu klo {{d}}",
-      "disclosure": "Tämä on kumppanilinkki. Saamme varauksesta pienen palkkion, ja sinä maksat saman hinnan."
+      "disclosure": "Mainoslinkki."
     },
     "featured": {
       "title": "Toimituksen poiminta",
@@ -875,7 +875,7 @@
       "Tiedot tulevat baarien omilta sivuilta ja Googlesta. Mukana on Rovaniemi, kuusi Lapin hiihtokeskusta sekä Ruka ja Iso-Syöte. Kerro meille, jos jokin on väärin.",
       "LaplandBars kuuluu <1>LaplandVibes</1>-verkostoon, jonka sivustot kertovat Suomen Lapista.",
       "Sivustoa ylläpitää LaPeso Oy. Kysymykset ja korjaukset osoitteeseen <1>info@laplandvibes.com</1>",
-      "Osa linkeistä on kumppanilinkkejä. Kun varaat hotellin tai retken, saamme pienen palkkion, ja sinä maksat saman hinnan. Baarit eivät maksa paikastaan listalla.",
+      "Osa linkeistä on mainoslinkkejä. Baarit eivät maksa paikastaan listalla.",
       "Täällä ei voi varata pöytää. Mene baarin omalle sivulle ja tarkista, mihin asti se on tänään auki."
     ]
   },

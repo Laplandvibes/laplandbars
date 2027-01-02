@@ -11,7 +11,7 @@
       "listLabel": "Orter",
       "noWeather": "Vädret kunde inte hämtas just nu.",
       "read": "Finlands meteorologiska institut och NOAA, hämtat kl. {{d}}",
-      "disclosure": "Det här är en partnerlänk. Vi får en liten provision på bokningen, och du betalar samma pris."
+      "disclosure": "Annonslänk."
     },
     "featured": {
       "title": "Utvalda ställen",
@@ -875,7 +875,7 @@
       "Uppgifterna kommer från barernas egna webbplatser och från Google. Guiden omfattar Rovaniemi, sex skidorter i Lappland samt Ruka och Iso-Syöte. Hör av dig till oss om något är fel.",
       "LaplandBars ingår i nätverket <1>LaplandVibes</1>, vars webbplatser handlar om finska Lappland.",
       "Webbplatsen drivs av LaPeso Oy. Skicka frågor och rättelser till <1>info@laplandvibes.com</1>",
-      "En del av länkarna är partnerlänkar. När du bokar ett hotell eller en tur får vi en liten provision, och du betalar samma pris. Barerna betalar inte för att vara med på listan.",
+      "En del av länkarna är annonslänkar. Barerna betalar inte för att vara med på listan.",
       "Här kan du inte boka bord. Gå till barens egen webbplats och kolla hur länge den har öppet i dag."
     ]
   },
