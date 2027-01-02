@@ -86,32 +86,6 @@
   "score": 11
  },
  {
-  "slug": "ice-bar-arctic-snowhotel",
-  "name": "Ice Bar @ Arctic SnowHotel",
-  "city": "Rovaniemi",
-  "site": "https://arcticsnowhotel.fi/en/eat-drink/ice-bar/",
-  "verdict": "strong",
-  "kind": "page",
-  "title": "Dinner at Kota Restaurant | Rovaniemi | Visiting Package",
-  "evidence": 3,
-  "url": "https://arcticsnowhotel.fi/en/visit/visiting-packages/winter/food-by-the-fire-at-kota-restaurant/",
-  "score": 3,
-  "sharedDomain": "arcticsnowhotel.fi"
- },
- {
-  "slug": "arctic-snowhotel-icebar",
-  "name": "Arctic SnowHotel IceBar",
-  "city": "",
-  "site": "https://arcticsnowhotel.fi",
-  "verdict": "titled",
-  "kind": "page",
-  "title": "Arctic Snowhotelin esittely ja lounas Jääravintolassa | Vierailupaketti",
-  "evidence": 2,
-  "url": "https://arcticsnowhotel.fi/vieraile/vierailupaketit/talvi/arctic-snowhotel-vierailu-ja-lounas-jaaravintolassa/",
-  "score": 5,
-  "sharedDomain": "arcticsnowhotel.fi"
- },
- {
   "slug": "nook-lounge",
   "name": "Nook Lounge",
   "city": "Rovaniemi",

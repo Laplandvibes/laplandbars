@@ -70,20 +70,6 @@
     "verifiedBy": null
   },
   {
-    "name": "Ice Bar @ Arctic SnowHotel",
-    "city": "Rovaniemi",
-    "matched": true,
-    "placeId": "ChIJDy3lcwCx1EURbmpjjpEjDa8",
-    "googleName": "Ice Bar",
-    "rating": 4.7,
-    "reviewCount": 10,
-    "address": "Lehtoahontie 27, 97220 Rovaniemi, Finland",
-    "mapsUri": "https://maps.google.com/?cid=12613777239400737390&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
-    "businessStatus": "OPERATIONAL",
-    "fetchedAt": "2026-09-09",
-    "verifiedBy": null
-  },
-  {
     "name": "Hullu Poro Areena",
     "city": "Levi",
     "matched": true,

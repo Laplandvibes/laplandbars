@@ -137,11 +137,6 @@
         "type": "Grillibaari",
         "description": "Amerikkalaistyylinen grilli Arctic City Hotelin talossa. Tarjolla on hampurilaisia, ja urheilu näkyy ruuduilta."
       },
-      "Ice Bar @ Arctic SnowHotel": {
-        "type": "Jääbaari",
-        "description": "Baari on tehty jäästä ja lumesta, ja juomat saa jäälaseissa. Se on Lehtojärvellä, noin puolen tunnin ajomatkan päässä Rovaniemeltä. Tarvitset lumihotellin lipun, joka maksaa 35 € aikuiselta ja 17 € lapselta. Hotellin vieraat eivät tarvitse lippua. Pue lämpimästi.",
-        "tour": {}
-      },
       "Hullu Poro Areena": {
         "type": "Yökerho ja keikkapaikka",
         "description": "Yökerho ja keikkapaikka Levin kylässä. Sinne mahtuu 1 700 ihmistä, ja siellä on kymmenen baaria. Auki keikkailtoina, joten katso ohjelma etukäteen."
@@ -479,7 +474,7 @@
   },
   "iceBars": {
     "title": "Jääbaarit Lapissa. Rovaniemi, SnowVillage ja Pajakylä",
-    "description": "Jääbaareja Lapissa. SnowVillage Lainiossa, Arctic SnowHotel Rovaniemen kupeessa ja Snowman World Joulupukin Pajakylässä. Kaudet, hinnat ja pukeutuminen.",
+    "description": "Jääbaareja Lapissa. SnowVillage Lainiossa, Snowman World Joulupukin Pajakylässä ja Kemin sisäjääbaari. Kaudet, hinnat ja pukeutuminen.",
     "hero": {
       "title": "Jääbaarit Lapissa",
       "sub": "Baari, tuolit ja lasit ovat jäätä. Useimmat ovat auki joulukuusta kevääseen."
@@ -493,8 +488,7 @@
     "venueWebsite": "Paikan oma sivu",
     "band": {
       "title": "Voit myös nukkua lumihuoneessa",
-      "body": "Arctic SnowHotelissa ja SnowVillagessa on lumihuoneita. Nukut lämpimässä makuupussissa, vaikka huoneessa on pakkasta. Ota mukaan pipo ja villasukat. SnowHotelissa saat huoneen käyttöösi klo 21.00.",
-      "ctaArctic": "Arctic SnowHotelin huoneet",
+      "body": "Lainion SnowVillagessa on yksi lumisviitti kahdelle. Nukut lämpimässä makuupussissa, vaikka huoneessa on pakkasta. Ota mukaan pipo ja villasukat. Sviitti varataan suoraan SnowVillagesta.",
       "ctaLainio": "Lainio Snow Village"
     },
     "expect": {
@@ -514,7 +508,7 @@
         },
         {
           "title": "Kausi",
-          "body": "Arctic SnowHotelin jääbaari on auki 15.12.⁠–⁠31.3. ja SnowVillage 25.12.2026⁠–⁠4.4.2027. Kemissä on sisällä jääbaari ympäri vuoden."
+          "body": "SnowVillage on auki 25.12.2026–4.4.2027 ja Snowman World 6.12.2026–17.3.2027. Kemissä on sisällä jääbaari ympäri vuoden."
         }
       ]
     },
@@ -522,11 +516,11 @@
       "SnowVillage IceBar": {
         "description": "Lumikylä Lainiossa Levin ja Ylläksen välissä. Se rakennetaan joka talvi uudelleen, ja tänä talvena veistosten aiheena on Ice Age. Bussi kulkee Leviltä ja Ylläkseltä kolme kertaa päivässä. Voit myös yöpyä lumihuoneessa."
       },
-      "Arctic SnowHotel IceBar": {
-        "description": "Lumihotellin baari Lehtojärven rannalla, noin puolen tunnin ajomatkan päässä Rovaniemeltä. Tarvitset lumihotellin lipun."
-      },
       "Snowman World Ice Bar": {
         "description": "Jääbaari Joulupukin pajakylässä. Se sopii myös lapsille, sillä samalla lipulla pääsee mäkeen ja luistelemaan. Alle 2-vuotias pääsee ilmaiseksi. Sää voi muuttaa aukioloa."
+      },
+      "SnowCastle Ice Bar": {
+        "description": "Jääbaari ja jääpöytiä SnowExperience-hallissa, joka on sisätiloissa. Siellä on aina −5 °C, joten pue lämpimästi. Juoman ostat kahvilasta ja viet mukanasi."
       }
     },
     "verifiedNote": "Hinnat ja ajat on luettu paikkojen omilta sivuilta 25.12.2026. Ne voivat muuttua."
@@ -928,13 +922,13 @@
       "name": "Rovaniemi",
       "at": "Rovaniemellä",
       "title": "Rovaniemen baarit. Pubit, cocktailit ja jääbaari",
-      "description": "Missä juoda Rovaniemellä. Keskustan pubit ja cocktailbaarit, panimon taproom ja jääbaari 30 minuutin päässä. Google-arviot, aukioloajat ja hinnat.",
+      "description": "Missä juoda Rovaniemellä. Keskustan pubit ja cocktailbaarit, panimon taproom ja jääbaari Joulupukin Pajakylässä. Google-arviot, aukioloajat ja hinnat.",
       "h1": "Rovaniemen baarit",
       "tagline": "Keskustassa pääset baarista toiseen kävellen.",
-      "intro": "Useimmat baarit ovat keskustassa muutaman kadun alueella. Cocktaileja saa Café & Bar 21:stä Rovakadulta, ja Uitto Pub on Korkalonkadulla. Kauppayhtiössä Valtakadulla on ruokaa ja musiikkia. Roy Club Maakuntakadulla on auki joka yö. Keskustan ulkopuolella ovat Lapland Breweryn panimopubi ja Arctic SnowHotelin jääbaari.",
+      "intro": "Useimmat baarit ovat keskustassa muutaman kadun alueella. Cocktaileja saa Café & Bar 21:stä Rovakadulta, ja Uitto Pub on Korkalonkadulla. Kauppayhtiössä Valtakadulla on ruokaa ja musiikkia. Roy Club Maakuntakadulla on auki joka yö. Keskustan ulkopuolella ovat Lapland Breweryn panimopubi ja Snowman Worldin jääbaari.",
       "know": [
-        "Lapland Breweryyn, Pub Sarveen ja jääbaariin tarvitset taksin tai auton.",
-        "Jääbaari on auki 15.12.⁠–⁠31.3. klo 11.00⁠–⁠22.00. Tarvitset lumihotellin lipun, joka maksaa 35 €.",
+        "Lapland Breweryyn ja Pub Sarveen tarvitset taksin tai auton. Pajakylän jääbaarille pääset bussilla 8.",
+        "Jääbaari on auki 6.12.2026–17.3.2027. Tarvitset Snowman Worldin lipun, joka maksaa 35 €.",
         "Panimokierros on tiistaina ja perjantaina klo 17.00 ja 18.30. Se maksaa 25 €."
       ],
       "barsCta": "Katso Rovaniemen baarit",
@@ -1081,6 +1075,7 @@
     "hoursRead": "Aukioloajat on luettu baarien omilta sivuilta {{date}}. Pyhinä ne voivat olla erilaiset, joten tarkista ne ennen lähtöä.",
     "serving": "Anniskelu päättyy Suomessa tavallisesti klo 1.30 ja jatkoajalla viimeistään klo 4.",
     "ratingsRead": "Arviot ovat Googlesta, luettu {{date}}.",
-    "holiday": "Juhlapyhä, tarkista aukiolo"
+    "holiday": "Juhlapyhä, tarkista aukiolo",
+    "allYear": "Ympäri vuoden"
   }
 }

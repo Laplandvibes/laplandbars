@@ -19,7 +19,6 @@ export const AUKIOLOT: Record<string, Aukiolo> = {
   'Lapland Brewery': { jaksot: [{ ajat: viikko(null, '12:00-21:00', '12:00-21:00', '12:00-21:00', '12:00-21:00', '13:00-21:00', null) }], kiinni: [['2026-12-25', '2026-12-27'], ['2026-12-31', '2027-01-03'], ['2027-01-06', '2027-01-06']], lahde: 'https://lapinpanimo.fi/en/' },
   'Café & Bar 21': { jaksot: [{ ajat: viikko('08:00-22:00', '08:00-22:00', '08:00-22:00', '08:00-22:00', '08:00-23:00', '08:00-23:00', '08:00-22:00') }], lahde: 'https://www.cafebar21.fi/en/home' },
   'Bull Bar & Grill': { jaksot: [{ alku: '2026-12-01', loppu: '2027-01-06', ajat: viikko('14:00-00:00', '14:00-00:00', '14:00-00:00', '14:00-00:00', '14:00-01:00', '14:00-01:00', '14:00-00:00') }], lahde: 'https://bullbar.fi/' },
-  'Ice Bar @ Arctic SnowHotel': { jaksot: [{ alku: '2026-12-15', loppu: '2027-03-31', ajat: joka('11:00-22:00') }], lahde: 'https://arcticsnowhotel.fi/en/eat-drink/ice-bar/' },
   'Bar Ihku': { jaksot: [{ ajat: joka('21:00-04:00') }], lahde: 'https://barihku.fi/levi' },
   'Pub Hölmölä': { jaksot: [{ alku: '2026-11-30', loppu: '2027-05-01', ajat: joka('12:00-02:00') }], lahde: 'https://www.hulluporo.fi/en/restaurants/pub-holmola/' },
   'Public House Sohva': { jaksot: [{ ajat: joka('12:00-02:00') }], lahde: 'https://pubsohva.fi/' },
@@ -55,11 +54,12 @@ export const AUKIOLOT: Record<string, Aukiolo> = {
 };
 
 /** Jääbaarien kausi, aika, lippu ja lämpötila paikkojen omilta sivuilta 25.12.2026. */
-export interface JaabaarinTiedot { alku: string; loppu: string; aika?: string; lippu?: number; lapsi?: number; asteet?: number; lahde: string }
+/** Ilman alku- ja loppupäivää baari on auki ympäri vuoden. */
+export interface JaabaarinTiedot { alku?: string; loppu?: string; aika?: string; lippu?: number; lapsi?: number; asteet?: number; lahde: string }
 export const JAABAARIT: Record<string, JaabaarinTiedot> = {
   'SnowVillage IceBar': { alku: '2026-12-25', loppu: '2027-04-04', aika: '10:00-22:00', asteet: -5, lahde: 'https://www.snowvillage.fi/' },
-  'Arctic SnowHotel IceBar': { alku: '2026-12-15', loppu: '2027-03-31', aika: '11:00-22:00', lippu: 35, lapsi: 17, asteet: -5, lahde: 'https://arcticsnowhotel.fi/vieraile/' },
   'Snowman World Ice Bar': { alku: '2026-12-06', loppu: '2027-03-17', lippu: 35, lahde: 'https://snowmanworld.fi/' },
+  'SnowCastle Ice Bar': { asteet: -5, lahde: 'https://visitkemi.fi/kohde/snowexperience/' },
 };
 
 /* ── Näyttö lukijan kielellä ── */

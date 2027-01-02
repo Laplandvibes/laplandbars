@@ -230,7 +230,7 @@ export function gygProductPath(path: string, lang?: string): string {
 // §2, FINDINGS-zhCN cn-passi 31.8.): ja katakana, ko hangul, zh-CN the
 // established Chinese names (罗瓦涅米, 莱维, 萨利色尔卡, 于拉斯). Latin place
 // names inside a zh sentence were rewritten network-wide as a defect, so they
-// are not used here either. Brand names (Snowman World, Arctic SnowHotel,
+// are not used here either. Brand names (Snowman World,
 // Pyhäpiilo) stay Latin in every locale.
 // ─────────────────────────────────────────────────────────────────────────────
 
@@ -1103,31 +1103,29 @@ export const NATURE_PICKS: GygPick[] = [
 /** laplandchristmas */
 export const CHRISTMAS_PICKS: GygPick[] = [
   {
-    path: "rovaniemi-l2653/rovaniemi-arctic-snowhotel-tour-t302863",
-    price: "37 €",
-    title: "Arctic SnowHotel",
-    // Brändinimi pysyy latinaksi; CJK-kielillä selite perään, jotta lukija
-    // tietää mikä se on (hotellin nimi ei yksin kerro sitä kiinaksi).
+    path: "rovaniemi-l2653/rovaniemi-arktikum-science-centre-and-museum-entry-ticket-t833435",
+    price: "22 €",
+    priceAsOf: "2026-08-02",
+    title: "Arktikum Science Centre and Museum Entry Ticket",
     titles: {
-      fi: "Arctic SnowHotel",
-      sv: "Arctic SnowHotel",
-      de: "Arctic SnowHotel",
-      es: "Arctic SnowHotel",
-      fr: "Arctic SnowHotel",
-      it: "Arctic SnowHotel",
-      nl: "Arctic SnowHotel",
-      "pt-BR": "Arctic SnowHotel",
-      ja: "Arctic SnowHotel（雪のホテル）",
-      ko: "Arctic SnowHotel(스노호텔)",
-      "zh-CN": "Arctic SnowHotel 冰雪酒店",
+      fi: "Arktikum, lippu tiedekeskukseen ja museoon",
+      sv: "Arktikum, biljett till vetenskapscentret och museet",
+      de: "Arktikum, Eintritt für Wissenschaftszentrum und Museum",
+      es: "Arktikum, entrada al centro de ciencia y al museo",
+      fr: "Arktikum, billet pour le centre scientifique et le musée",
+      it: "Arktikum, biglietto per il centro scientifico e il museo",
+      nl: "Arktikum, ticket voor het wetenschapscentrum en het museum",
+      "pt-BR": "Arktikum, ingresso para o centro de ciência e o museu",
+      ja: "アルクティクム（科学センターと博物館）の入場券",
+      ko: "아르크티쿰 과학 센터와 박물관 입장권",
+      "zh-CN": "Arktikum 科学中心与博物馆门票",
     },
     place: "Rovaniemi",
-    duration: "3,5 h",
-    sid: "christmas_home_pick_arctic_snowhotel",
+    sid: "christmas_home_pick_arktikum",
   },
   {
     // Vaihdettu 2026-07-31 (Vesa: "kaksi samantyylistä vierekkäin ei hyvä" —
-    // rivi 2 oli toinen SnowHotel-variantti, jonka duration-kenttä oli lisäksi
+    // rivi 2 oli toinen samanlainen lumihotelliretki, jonka duration-kenttä oli lisäksi
     // roskaa "2 minutes - 4 hours"). t434430 EI ole katalogissa (löytyi GYG-hausta,
     // title-verifioitu selaimessa 2026-07-31). Hinta+kesto luettu tuotesivun
     // omasta HTML:stä suomalaisella IP:llä 2026-08-01 (startPrice €150,

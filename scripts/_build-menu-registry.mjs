@@ -27,11 +27,6 @@ const OVERRIDE = {
 };
 
 const REJECT = {
-  // Molemmat Arctic SnowHotelin ehdokkaat olivat VARAUSPAKETTEJA, eivat
-  // juomalistoja: "Dinner at Kota Restaurant | Visiting Package" ja
-  // "Arctic Snowhotelin esittely ja lounas Jaaravintolassa | Vierailupaketti".
-  'ice-bar-arctic-snowhotel': 'sivuston ainoat ehdokkaat ovat varauspaketteja, ei juomalistaa',
-  'arctic-snowhotel-icebar': 'sivuston ainoat ehdokkaat ovat varauspaketteja, ei juomalistaa',
 };
 
 const REASONS = {

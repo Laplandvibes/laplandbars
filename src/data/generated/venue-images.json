@@ -76,21 +76,6 @@
     "approved": true,
     "note": "og:image on härkä-brändikuva; pöytäfutis ja juoma sisätilassa"
   },
-  "ice-bar-arctic-snowhotel": {
-    "name": "Ice Bar @ Arctic SnowHotel",
-    "website": "https://arcticsnowhotel.fi/en/eat-drink/ice-bar/",
-    "fetchedAt": "2026-09-12",
-    "src": "/images/venues/ice-bar-arctic-snowhotel.webp",
-    "kind": "partner",
-    "status": "fetched",
-    "via": "og:image",
-    "credit": "arcticsnowhotel.fi",
-    "sourceUrl": "https://arcticsnowhotel.fi/en/eat-drink/ice-bar/",
-    "imageUrl": "https://arcticsnowhotel.fi/wp-content/uploads/2024/11/Ice-Bar-Party-venue-Rovaniemi-Lapland-Arctic-Snowhotel-Glass-igloos-1600x960.jpg",
-    "width": 800,
-    "height": 500,
-    "approved": true
-  },
   "hullu-poro-areena": {
     "name": "Hullu Poro Areena",
     "website": "https://www.hulluporo.fi/en/restaurants/hullu-poro-areena/",
@@ -350,21 +335,6 @@
     "status": "rejected",
     "reason": "snowvillage.fi on Vercelin bottisuojan takana (429 / tyhjä DOM)",
     "approved": false
-  },
-  "arctic-snowhotel-icebar": {
-    "name": "Arctic SnowHotel IceBar",
-    "website": "https://arcticsnowhotel.fi",
-    "fetchedAt": "2026-09-12",
-    "src": "/images/venues/arctic-snowhotel-icebar.webp",
-    "kind": "partner",
-    "status": "fetched",
-    "via": "og:image",
-    "credit": "arcticsnowhotel.fi",
-    "sourceUrl": "https://arcticsnowhotel.fi/",
-    "imageUrl": "https://arcticsnowhotel.fi/wp-content/uploads/2024/12/Revontulet-Lumi-ja-jaahotelli-Sisaankaynti-Rovaniemi-Arctic-Snowhotel-Glass-igloos-1600x960.jpg",
-    "width": 800,
-    "height": 500,
-    "approved": true
   },
   "snowman-world-ice-bar": {
     "name": "Snowman World Ice Bar",

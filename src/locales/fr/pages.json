@@ -137,11 +137,6 @@
         "type": "Bar & grill",
         "description": "Grill à l’américaine dans le bâtiment de l’Arctic City Hotel. On y sert des hamburgers, et le sport passe sur les écrans."
       },
-      "Ice Bar @ Arctic SnowHotel": {
-        "type": "Bar de glace",
-        "description": "Le bar est fait de glace et de neige, et les boissons sont servies dans des verres en glace. Il se trouve à Lehtojärvi, à environ une demi-heure de route de Rovaniemi. Il vous faut un billet pour l’hôtel de neige, qui coûte 35 € pour un adulte et 17 € pour un enfant. Les clients de l’hôtel n’ont pas besoin de billet. Habillez-vous chaudement.",
-        "tour": {}
-      },
       "Hullu Poro Areena": {
         "type": "Discothèque et salle de concert",
         "description": "Discothèque et salle de concert dans le village de Levi. Elle peut accueillir 1 700 personnes et compte dix bars. Elle ouvre les soirs de concert, consultez donc le programme à l’avance."
@@ -479,7 +474,7 @@
   },
   "iceBars": {
     "title": "Bars de glace en Laponie. Rovaniemi et SnowVillage",
-    "description": "Bars de glace en Laponie. SnowVillage à Lainio, Arctic SnowHotel près de Rovaniemi et Snowman World au Santa Claus Village. Saisons, prix et tenue.",
+    "description": "Bars de glace en Laponie. SnowVillage à Lainio, Snowman World au Santa Claus Village et le bar de glace en intérieur de Kemi. Saisons, prix et tenue.",
     "hero": {
       "title": "Bars de glace en Laponie",
       "sub": "Le bar, les sièges et les verres sont en glace. La plupart de ces bars sont ouverts de décembre au printemps."
@@ -493,8 +488,7 @@
     "venueWebsite": "Site de l’établissement",
     "band": {
       "title": "Vous pouvez aussi dormir dans une chambre de neige",
-      "body": "L’Arctic SnowHotel et le SnowVillage ont des chambres de neige. Vous dormez dans un sac de couchage chaud, même s’il gèle dans la chambre. Apportez un bonnet et des chaussettes en laine. Au SnowHotel, la chambre est à votre disposition à partir de 21 h.",
-      "ctaArctic": "Chambres Arctic SnowHotel",
+      "body": "Le SnowVillage de Lainio a une seule suite de neige, pour deux personnes. Vous dormez dans un sac de couchage chaud, même s’il gèle dans la chambre. Apportez un bonnet et des chaussettes en laine. La suite se réserve directement auprès du SnowVillage.",
       "ctaLainio": "Lainio Snow Village"
     },
     "expect": {
@@ -514,7 +508,7 @@
         },
         {
           "title": "Saison",
-          "body": "Le bar de glace de l’Arctic SnowHotel est ouvert du 15 décembre au 31 mars et SnowVillage du 25 décembre 2026 au 4 avril 2027. À Kemi, un bar de glace en intérieur est ouvert toute l’année."
+          "body": "SnowVillage est ouvert du 25 décembre 2026 au 4 avril 2027 et Snowman World du 6 décembre 2026 au 17 mars 2027. À Kemi, un bar de glace en intérieur est ouvert toute l’année."
         }
       ]
     },
@@ -522,11 +516,11 @@
       "SnowVillage IceBar": {
         "description": "Village de neige à Lainio, entre Levi et Ylläs. Il est reconstruit chaque hiver, et cet hiver les sculptures ont pour thème Ice Age. Un bus circule trois fois par jour depuis Levi et Ylläs. Vous pouvez aussi passer la nuit dans une chambre de neige."
       },
-      "Arctic SnowHotel IceBar": {
-        "description": "Bar de l’hôtel de neige au bord du lac Lehtojärvi, à environ une demi-heure de route de Rovaniemi. Il vous faut un billet pour l’hôtel de neige."
-      },
       "Snowman World Ice Bar": {
         "description": "Bar de glace au Village du Père Noël. Il convient aussi aux enfants, car le même billet donne accès aux glissades et à la patinoire. L’entrée est gratuite pour les moins de 2 ans. La météo peut modifier les jours d’ouverture."
+      },
+      "SnowCastle Ice Bar": {
+        "description": "Bar de glace et tables de glace dans SnowExperience, une salle couverte de neige et de glace. Il y fait toujours −5 °C, habillez-vous donc chaudement. Vous achetez la boisson au café et vous l’emportez à l’intérieur."
       }
     },
     "verifiedNote": "Les prix et les horaires ont été relevés sur les sites des établissements le 25 décembre 2026. Ils peuvent changer."
@@ -928,13 +922,13 @@
       "name": "Rovaniemi",
       "at": "Rovaniemi",
       "title": "Bars à Rovaniemi. Pubs, cocktails et bar de glace",
-      "description": "Où boire un verre à Rovaniemi. Pubs et bars à cocktails du centre, une brasserie avec taproom et un bar de glace à 30 minutes. Notes, horaires, prix.",
+      "description": "Où boire un verre à Rovaniemi. Pubs et bars à cocktails du centre, une brasserie avec taproom et un bar de glace au Santa Claus Village. Notes, horaires, prix.",
       "h1": "Bars à Rovaniemi",
       "tagline": "Dans le centre, on va d’un bar à l’autre à pied.",
-      "intro": "La plupart des bars sont dans le centre, dans un périmètre de quelques rues. On sert des cocktails au Café & Bar 21, sur Rovakatu, et Uitto Pub est sur Korkalonkatu. Kauppayhtiö, sur Valtakatu, propose à manger et de la musique. Roy Club, sur Maakuntakatu, est ouvert toutes les nuits. En dehors du centre se trouvent le pub de la Lapland Brewery et le bar de glace de l’Arctic SnowHotel.",
+      "intro": "La plupart des bars sont dans le centre, dans un périmètre de quelques rues. On sert des cocktails au Café & Bar 21, sur Rovakatu, et Uitto Pub est sur Korkalonkatu. Kauppayhtiö, sur Valtakatu, propose à manger et de la musique. Roy Club, sur Maakuntakatu, est ouvert toutes les nuits. En dehors du centre se trouvent le pub de la Lapland Brewery et le bar de glace de Snowman World.",
       "know": [
-        "Pour aller à la Lapland Brewery, au Pub Sarvi et au bar de glace, il faut un taxi ou une voiture.",
-        "Le bar de glace est ouvert du 15 décembre au 31 mars, de 11 h à 22 h. Il faut un billet pour l’hôtel de neige, qui coûte 35 €.",
+        "Pour aller à la Lapland Brewery et au Pub Sarvi, il faut un taxi ou une voiture. Le bus 8 va au bar de glace du Santa Claus Village.",
+        "Le bar de glace est ouvert du 6 décembre 2026 au 17 mars 2027. Il faut un billet pour Snowman World, qui coûte 35 €.",
         "Les visites de la brasserie ont lieu le mardi et le vendredi à 17 h et 18 h 30. Elles coûtent 25 €."
       ],
       "barsCta": "Voir les bars à Rovaniemi",
@@ -1081,6 +1075,7 @@
     "hoursRead": "Les horaires ont été relevés sur les sites des bars le {{date}}. Ils peuvent être différents les jours fériés, vérifiez-les donc avant de partir.",
     "serving": "En Finlande, le service d’alcool s’arrête en général à 1 h 30 et, en horaire prolongé, à 4 h au plus tard.",
     "ratingsRead": "Les notes viennent de Google, relevées le {{date}}.",
-    "holiday": "Jour férié, vérifiez les horaires"
+    "holiday": "Jour férié, vérifiez les horaires",
+    "allYear": "Toute l’année"
   }
 }

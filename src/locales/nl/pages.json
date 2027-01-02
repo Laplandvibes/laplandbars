@@ -137,11 +137,6 @@
         "type": "Bar & grill",
         "description": "Grill in Amerikaanse stijl in het gebouw van Arctic City Hotel. Er zijn hamburgers, en op de schermen ziet u sport."
       },
-      "Ice Bar @ Arctic SnowHotel": {
-        "type": "IJsbar",
-        "description": "De bar is gemaakt van ijs en sneeuw, en de drankjes krijgt u in ijsglazen. De bar ligt in Lehtojärvi, ongeveer een half uur rijden van Rovaniemi. U hebt een kaartje voor het sneeuwhotel nodig, dat € 35 kost voor volwassenen en € 17 voor kinderen. Hotelgasten hebben geen kaartje nodig. Kleed u warm aan.",
-        "tour": {}
-      },
       "Hullu Poro Areena": {
         "type": "Nachtclub en concertzaal",
         "description": "Nachtclub en concertzaal in het dorp Levi. Er passen 1.700 mensen in, en er zijn tien bars. Open op concertavonden, dus bekijk het programma vooraf."
@@ -479,7 +474,7 @@
   },
   "iceBars": {
     "title": "IJsbars in Lapland. Rovaniemi en SnowVillage",
-    "description": "IJsbars in Lapland. SnowVillage in Lainio, Arctic SnowHotel bij Rovaniemi en Snowman World in Santa Claus Village. Seizoenen, prijzen en kleding.",
+    "description": "IJsbars in Lapland. SnowVillage in Lainio, Snowman World in Santa Claus Village en de overdekte ijsbar in Kemi. Seizoenen, prijzen en kleding.",
     "hero": {
       "title": "IJsbars in Lapland",
       "sub": "De bar, de stoelen en de glazen zijn van ijs. De meeste ijsbars zijn open van december tot in de lente."
@@ -493,8 +488,7 @@
     "venueWebsite": "Website van de locatie",
     "band": {
       "title": "U kunt ook in een sneeuwkamer slapen",
-      "body": "Arctic SnowHotel en SnowVillage hebben sneeuwkamers. U slaapt in een warme slaapzak, ook al vriest het in de kamer. Neem een muts en wollen sokken mee. In SnowHotel kunt u vanaf 21:00 uur in uw kamer terecht.",
-      "ctaArctic": "Kamers Arctic SnowHotel",
+      "body": "SnowVillage in Lainio heeft één sneeuwsuite voor twee personen. U slaapt in een warme slaapzak, ook al vriest het in de kamer. Neem een muts en wollen sokken mee. De suite boekt u rechtstreeks bij SnowVillage.",
       "ctaLainio": "Lainio Snow Village"
     },
     "expect": {
@@ -514,7 +508,7 @@
         },
         {
           "title": "Seizoen",
-          "body": "De ijsbar van het Arctic SnowHotel is open van 15 december tot en met 31 maart en SnowVillage van 25 december 2026 tot en met 4 april 2027. In Kemi is het hele jaar een ijsbar binnen."
+          "body": "SnowVillage is open van 25 december 2026 tot en met 4 april 2027 en Snowman World van 6 december 2026 tot en met 17 maart 2027. In Kemi is het hele jaar een ijsbar binnen."
         }
       ]
     },
@@ -522,11 +516,11 @@
       "SnowVillage IceBar": {
         "description": "Sneeuwdorp in Lainio, tussen Levi en Ylläs. Het wordt elke winter opnieuw gebouwd, en deze winter is Ice Age het thema van de sculpturen. Drie keer per dag rijdt er een bus vanuit Levi en Ylläs. U kunt ook in een sneeuwkamer overnachten."
       },
-      "Arctic SnowHotel IceBar": {
-        "description": "De bar van het sneeuwhotel aan het meer Lehtojärvi, ongeveer een half uur rijden van Rovaniemi. U hebt een kaartje voor het sneeuwhotel nodig."
-      },
       "Snowman World Ice Bar": {
         "description": "IJsbar in het Kerstmandorp. De bar is ook geschikt voor kinderen, want met hetzelfde kaartje mag u ook van de glijbanen en op de schaatsbaan. Kinderen onder de 2 jaar mogen gratis naar binnen. Het weer kan de openingsdagen veranderen."
+      },
+      "SnowCastle Ice Bar": {
+        "description": "IJsbar en ijstafels in SnowExperience, een overdekte hal met sneeuw en ijs. Het is er altijd −5 °C, dus kleed u warm aan. Uw drankje koopt u in het café en neemt u mee naar binnen."
       }
     },
     "verifiedNote": "De prijzen en tijden zijn op 25 december 2026 overgenomen van de eigen websites van de ijsbars. Ze kunnen veranderen."
@@ -928,13 +922,13 @@
       "name": "Rovaniemi",
       "at": "Rovaniemi",
       "title": "Bars in Rovaniemi. Pubs, cocktails en de ijsbar",
-      "description": "Waar u drinkt in Rovaniemi. Pubs en cocktailbars in het centrum, een brouwerij met taproom en een ijsbar op 30 minuten. Beoordelingen, tijden, prijzen.",
+      "description": "Waar u drinkt in Rovaniemi. Pubs en cocktailbars in het centrum, een brouwerij met taproom en een ijsbar in Santa Claus Village. Beoordelingen, tijden, prijzen.",
       "h1": "Bars in Rovaniemi",
       "tagline": "In het centrum kunt u van bar naar bar lopen.",
-      "intro": "De meeste bars liggen in het centrum, binnen een paar straten. Cocktails krijgt u bij Café & Bar 21 aan de Rovakatu, en Uitto Pub zit aan de Korkalonkatu. Kauppayhtiö aan de Valtakatu heeft eten en muziek. Roy Club aan de Maakuntakatu is elke nacht open. Buiten het centrum liggen de brouwerijpub van Lapland Brewery en de ijsbar van Arctic SnowHotel.",
+      "intro": "De meeste bars liggen in het centrum, binnen een paar straten. Cocktails krijgt u bij Café & Bar 21 aan de Rovakatu, en Uitto Pub zit aan de Korkalonkatu. Kauppayhtiö aan de Valtakatu heeft eten en muziek. Roy Club aan de Maakuntakatu is elke nacht open. Buiten het centrum liggen de brouwerijpub van Lapland Brewery en de ijsbar van Snowman World.",
       "know": [
-        "Voor Lapland Brewery, Pub Sarvi en de ijsbar hebt u een taxi of auto nodig.",
-        "De ijsbar is open van 15 december tot en met 31 maart, van 11:00 tot 22:00 uur. U hebt een kaartje voor het sneeuwhotel nodig, dat € 35 kost.",
+        "Voor Lapland Brewery en Pub Sarvi hebt u een taxi of auto nodig. Bus 8 rijdt naar de ijsbar in Santa Claus Village.",
+        "De ijsbar is open van 6 december 2026 tot en met 17 maart 2027. U hebt een kaartje voor Snowman World nodig, dat € 35 kost.",
         "Rondleidingen in de brouwerij zijn er op dinsdag en vrijdag om 17:00 en 18:30 uur. Ze kosten € 25."
       ],
       "barsCta": "Bekijk bars in Rovaniemi",
@@ -1081,6 +1075,7 @@
     "hoursRead": "De openingstijden zijn op {{date}} overgenomen van de eigen websites van de bars. Op feestdagen kunnen ze anders zijn, dus controleer ze voordat u gaat.",
     "serving": "In Finland wordt er meestal tot 01:30 uur alcohol geschonken, en met verlengde openingstijd uiterlijk tot 04:00 uur.",
     "ratingsRead": "De beoordelingen komen van Google, gelezen op {{date}}.",
-    "holiday": "Feestdag, controleer de openingstijden"
+    "holiday": "Feestdag, controleer de openingstijden",
+    "allYear": "Het hele jaar"
   }
 }

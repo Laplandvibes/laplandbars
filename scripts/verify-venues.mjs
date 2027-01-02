@@ -87,7 +87,7 @@ async function loadApiKey() {
  * rejection, so keep it to real place names.
  *
  * Several venues sit outside the resort their city field groups them under —
- * Arctic SnowHotel is in Sinettä/Lehtojärvi 30 km from Rovaniemi, SnowVillage
+ * SnowVillage
  * is in Lainio — which is why the postal town parsed out of our own `address`
  * field is appended to this list per venue.
  */
@@ -118,8 +118,6 @@ const QUERY_CITY = {
  * rating is exactly the fabrication this script exists to prevent.
  */
 const REJECT_NAMES = {
-  'Ice Bar @ Arctic SnowHotel': ['arctic snowhotel & glass igloos', 'glass igloos', 'arctic snowhotel resort'],
-  'Arctic SnowHotel IceBar': ['arctic snowhotel & glass igloos', 'glass igloos', 'arctic snowhotel resort'],
   'SnowVillage IceBar': ['lainio snow village hotel', 'snowvillage hotel'],
   'Snowman World Ice Bar': ['santa claus village', 'snowman world igloo hotel'],
   'Hullu Poro Areena': ['hotel hullu poro', 'hotelli hullu poro'],

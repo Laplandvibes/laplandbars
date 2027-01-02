@@ -137,11 +137,6 @@
         "type": "Bar & grill",
         "description": "Grill in stile americano nell’edificio dell’Arctic City Hotel. Serve hamburger, e lo sport si vede sugli schermi."
       },
-      "Ice Bar @ Arctic SnowHotel": {
-        "type": "Bar di ghiaccio",
-        "description": "Il bar è fatto di ghiaccio e neve, e le bevande sono servite in bicchieri di ghiaccio. Si trova a Lehtojärvi, a circa mezz’ora di auto da Rovaniemi. Serve il biglietto dell’hotel di neve, che costa 35 € per gli adulti e 17 € per i bambini. Gli ospiti dell’hotel non hanno bisogno del biglietto. Si vesta pesante.",
-        "tour": {}
-      },
       "Hullu Poro Areena": {
         "type": "Discoteca e sala concerti",
         "description": "Discoteca e sala concerti nel villaggio di Levi. Può accogliere 1.700 persone e ha dieci bar. Apre nelle sere di concerto, quindi controlli prima il programma."
@@ -479,7 +474,7 @@
   },
   "iceBars": {
     "title": "Bar di ghiaccio in Lapponia. Rovaniemi e SnowVillage",
-    "description": "Bar di ghiaccio in Lapponia. SnowVillage a Lainio, Arctic SnowHotel vicino a Rovaniemi e Snowman World al Santa Claus Village. Stagioni, prezzi e vestiti.",
+    "description": "Bar di ghiaccio in Lapponia. SnowVillage a Lainio, Snowman World al Santa Claus Village e il bar di ghiaccio al chiuso di Kemi. Stagioni, prezzi e vestiti.",
     "hero": {
       "title": "Bar di ghiaccio in Lapponia",
       "sub": "Il bar, le sedie e i bicchieri sono di ghiaccio. La maggior parte di questi bar è aperta da dicembre alla primavera."
@@ -493,8 +488,7 @@
     "venueWebsite": "Sito del locale",
     "band": {
       "title": "Può anche dormire in una camera di neve",
-      "body": "L’Arctic SnowHotel e lo SnowVillage hanno camere di neve. Si dorme in un sacco a pelo caldo, anche se nella camera si è sotto zero. Porti un berretto e calze di lana. Allo SnowHotel la camera è a Sua disposizione dalle 21:00.",
-      "ctaArctic": "Camere all'Arctic SnowHotel",
+      "body": "Lo SnowVillage di Lainio ha una suite di neve per due persone. Si dorme in un sacco a pelo caldo, anche se nella camera si è sotto zero. Porti un berretto e calze di lana. La suite si prenota direttamente presso lo SnowVillage.",
       "ctaLainio": "Lainio Snow Village"
     },
     "expect": {
@@ -514,7 +508,7 @@
         },
         {
           "title": "Stagione",
-          "body": "Il bar di ghiaccio dell’Arctic SnowHotel è aperto dal 15 dicembre al 31 marzo e SnowVillage dal 25 dicembre 2026 al 4 aprile 2027. A Kemi c’è un bar di ghiaccio al chiuso tutto l’anno."
+          "body": "SnowVillage è aperto dal 25 dicembre 2026 al 4 aprile 2027 e Snowman World dal 6 dicembre 2026 al 17 marzo 2027. A Kemi c’è un bar di ghiaccio al chiuso tutto l’anno."
         }
       ]
     },
@@ -522,11 +516,11 @@
       "SnowVillage IceBar": {
         "description": "Villaggio di neve a Lainio, tra Levi e Ylläs. Viene ricostruito ogni inverno, e quest’inverno il tema delle sculture è Ice Age. Da Levi e da Ylläs c’è un autobus tre volte al giorno. Può anche passare la notte in una camera di neve."
       },
-      "Arctic SnowHotel IceBar": {
-        "description": "Bar dell’hotel di neve sulla riva del lago Lehtojärvi, a circa mezz’ora di auto da Rovaniemi. Serve il biglietto dell’hotel di neve."
-      },
       "Snowman World Ice Bar": {
         "description": "Bar di ghiaccio nel Villaggio di Babbo Natale. È adatto anche ai bambini, perché con lo stesso biglietto si può andare sugli scivoli e pattinare. I bambini sotto i 2 anni entrano gratis. Il tempo può cambiare i giorni di apertura."
+      },
+      "SnowCastle Ice Bar": {
+        "description": "Bar di ghiaccio e tavoli di ghiaccio in SnowExperience, una sala al coperto con neve e ghiaccio. Ci sono sempre −5 °C, quindi si copra bene. La bevanda si compra al caffè e si porta dentro."
       }
     },
     "verifiedNote": "Prezzi e orari sono stati letti sui siti dei locali il 25 dicembre 2026. Possono cambiare."
@@ -928,13 +922,13 @@
       "name": "Rovaniemi",
       "at": "Rovaniemi",
       "title": "Bar a Rovaniemi. Pub, cocktail e l’ice bar",
-      "description": "Dove bere a Rovaniemi. Pub e cocktail bar del centro, una taproom di birrificio e un ice bar a 30 minuti. Valutazioni, orari e prezzi.",
+      "description": "Dove bere a Rovaniemi. Pub e cocktail bar del centro, una taproom di birrificio e un ice bar al Santa Claus Village. Valutazioni, orari e prezzi.",
       "h1": "Bar a Rovaniemi",
       "tagline": "In centro si va da un bar all’altro a piedi.",
-      "intro": "La maggior parte dei bar è in centro, nel giro di poche strade. I cocktail si bevono al Café & Bar 21, in Rovakatu, e l’Uitto Pub è in Korkalonkatu. Kauppayhtiö, in Valtakatu, offre cibo e musica. Il Roy Club, in Maakuntakatu, è aperto tutte le notti. Fuori dal centro ci sono il pub della Lapland Brewery e il bar di ghiaccio dell’Arctic SnowHotel.",
+      "intro": "La maggior parte dei bar è in centro, nel giro di poche strade. I cocktail si bevono al Café & Bar 21, in Rovakatu, e l’Uitto Pub è in Korkalonkatu. Kauppayhtiö, in Valtakatu, offre cibo e musica. Il Roy Club, in Maakuntakatu, è aperto tutte le notti. Fuori dal centro ci sono il pub della Lapland Brewery e il bar di ghiaccio di Snowman World.",
       "know": [
-        "Per andare alla Lapland Brewery, al Pub Sarvi e al bar di ghiaccio serve un taxi o un’auto.",
-        "Il bar di ghiaccio è aperto dal 15 dicembre al 31 marzo, dalle 11:00 alle 22:00. Serve il biglietto dell’hotel di neve, che costa 35 €.",
+        "Per andare alla Lapland Brewery e al Pub Sarvi serve un taxi o un’auto. L’autobus 8 va al bar di ghiaccio del Santa Claus Village.",
+        "Il bar di ghiaccio è aperto dal 6 dicembre 2026 al 17 marzo 2027. Serve il biglietto di Snowman World, che costa 35 €.",
         "Le visite al birrificio sono il martedì e il venerdì alle 17:00 e alle 18:30. Costano 25 €."
       ],
       "barsCta": "Vedi i bar di Rovaniemi",
@@ -1081,6 +1075,7 @@
     "hoursRead": "Gli orari sono stati letti sui siti dei bar il {{date}}. Nei giorni festivi possono essere diversi, quindi li controlli prima di partire.",
     "serving": "In Finlandia il servizio di alcolici termina di solito all’1:30 e, con l’orario prolungato, al più tardi alle 4.",
     "ratingsRead": "Le valutazioni vengono da Google, lette il {{date}}.",
-    "holiday": "Giorno festivo, verifichi gli orari"
+    "holiday": "Giorno festivo, verifichi gli orari",
+    "allYear": "Tutto l’anno"
   }
 }

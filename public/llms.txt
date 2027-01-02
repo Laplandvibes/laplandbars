@@ -6,7 +6,7 @@
 
 - [Home](https://laplandbars.com/): choose a town and see its bars, the temperature now and the chance of northern lights tonight
 - [All bars and pubs](https://laplandbars.com/bars/): the full list by town
-- [Ice bars](https://laplandbars.com/ice-bars/): SnowVillage, Arctic SnowHotel and Snowman World, with season dates and ticket prices
+- [Ice bars](https://laplandbars.com/ice-bars/): SnowVillage, Snowman World and the indoor ice bar in Kemi, with season dates and ticket prices
 - [Après-ski](https://laplandbars.com/apres-ski/): bars near the slopes in eight ski resorts
 - [Cocktails](https://laplandbars.com/cocktails/): drinks made with cloudberry and lingonberry, and the local ingredients
 - [Breweries](https://laplandbars.com/craft-beer/): the breweries in Rovaniemi and Tornio, their beers and tours

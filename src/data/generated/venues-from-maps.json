@@ -289,20 +289,6 @@
   ],
   "unmatched": [
     {
-      "key": "Ice Bar @ Arctic SnowHotel",
-      "name": "Ice Bar @ Arctic SnowHotel",
-      "city": "Rovaniemi",
-      "address": "Lehtoahontie 27, 97220 Sinettä",
-      "website": "https://arcticsnowhotel.fi/en/eat-drink/ice-bar/",
-      "candidates": [
-        "Arctic SnowHotel & Glass Igloos @ Lehtoahontie 27, 97220 Sinettä",
-        "Skybar @ Lehtoahontie 31, 97220 Sinettä",
-        "Ice Bar @ Lehtoahontie 27, 97220 Rovaniemi",
-        "Ice Restaurant of Arctic Snowhotel @ Lehtoahontie 27, 97220 Sinettä"
-      ],
-      "reason": "\"Arctic SnowHotel & Glass Igloos\" name mismatch (dice 0.67) | \"Skybar\" name mismatch (dice 0.17) | \"Ice Bar\" is missing the identifying word \"snowhotel\": likely a sibling property of the same chain | \"Ice Restaurant of Arctic Snowhotel\" name mismatch (dice 0.70)"
-    },
-    {
       "key": "Bar Ihku",
       "name": "Bar Ihku",
       "city": "Levi",
@@ -335,18 +321,6 @@
         "Glass and Ice Restaurants LH SnowVillage @ Lainiotie 566, 99120 Kittilä"
       ],
       "reason": "\"Ice Bar Snow Village\" name mismatch (dice 0.94 but chain sibling, adds \"village\") | \"Glass and Ice Restaurants LH SnowVillage\" name mismatch (dice 0.50)"
-    },
-    {
-      "key": "Arctic SnowHotel IceBar",
-      "name": "Arctic SnowHotel IceBar",
-      "city": "Rovaniemi (30min)",
-      "address": null,
-      "website": "https://arcticsnowhotel.fi",
-      "candidates": [
-        "Arctic SnowHotel & Glass Igloos @ Lehtoahontie 27, 97220 Sinettä",
-        "Ice Restaurant of Arctic Snowhotel @ Lehtoahontie 27, 97220 Sinettä"
-      ],
-      "reason": "\"Arctic SnowHotel & Glass Igloos\" name mismatch (dice 0.67) | \"Ice Restaurant of Arctic Snowhotel\" name mismatch (dice 0.65)"
     },
     {
       "key": "Snowman World Ice Bar",

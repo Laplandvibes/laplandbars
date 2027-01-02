@@ -34,13 +34,6 @@
     "width": 800,
     "height": 500
   },
-  "ice-bar-arctic-snowhotel": {
-    "src": "/images/venues/ice-bar-arctic-snowhotel.webp",
-    "credit": "arcticsnowhotel.fi",
-    "sourceUrl": "https://arcticsnowhotel.fi/en/eat-drink/ice-bar/",
-    "width": 800,
-    "height": 500
-  },
   "hullu-poro-areena": {
     "src": "/images/venues/hullu-poro-areena.webp",
     "credit": "hulluporo.fi",
@@ -136,13 +129,6 @@
     "src": "/images/venues/teerenpesa.webp",
     "credit": "teerenpesa.fi",
     "sourceUrl": "https://teerenpesa.fi/en/",
-    "width": 800,
-    "height": 500
-  },
-  "arctic-snowhotel-icebar": {
-    "src": "/images/venues/arctic-snowhotel-icebar.webp",
-    "credit": "arcticsnowhotel.fi",
-    "sourceUrl": "https://arcticsnowhotel.fi/",
     "width": 800,
     "height": 500
   },

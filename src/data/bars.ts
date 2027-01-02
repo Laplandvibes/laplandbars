@@ -89,36 +89,6 @@ export const bars: Bar[] = [
     address: 'Maakuntakatu 25, 96200 Rovaniemi',
     website: 'https://bullbar.fi/',
   },
-  {
-    name: 'Ice Bar @ Arctic SnowHotel',
-    city: 'Rovaniemi',
-    // Verified from arcticsnowhotel.fi/en/eat-drink/ice-bar/ 2026-07-10:
-    // hours 11–22; access requires a Snowhotel entrance ticket (overnight
-    // guests free) — no standalone ~€15 bar fee.
-    address: 'Lehtoahontie 27, 97220 Sinettä',
-    website: 'https://arcticsnowhotel.fi/en/eat-drink/ice-bar/',
-    featured: true,
-    tour: {
-      sid: 'bar_ice_bar_arctic_snowhotel',
-      // 🟢 11.9.2026: tuote on taas myynnissä — mitattu selaimella (Playwright,
-      // selain-UA): URL pysyy tuotesivulla, otsikko "Arctic SnowHotel Visit
-      // with Ice Bar - 2026", "From €170", "Check availability", ei
-      // unavailable-tekstiä. Ilman tätä kortti lupasi "Live-hinta
-      // GetYourGuidessa" ilman yhtään linkkiä (Vesa 11.9.). Jos tuote katoaa
-      // uudelleen, poista rivi JA vaihda priceFrom — älä jätä lupausta.
-      gygProductPath: 'rovaniemi-l2653/rovaniemi-arctic-snowhotel-visit-with-ice-bar-t1130814',
-      // (historia) gygProductPath removed 2026-07-30: the product
-      // `rovaniemi-arctic-snowhotel-visit-with-ice-bar-t1130814` has been
-      // delisted. It does not 404 — GetYourGuide redirects it to the generic
-      // Rovaniemi listing, so the card named this exact ice bar while the link
-      // dropped the visitor into a city-wide list.
-      //
-      // No replacement exists: `nightlife-bars-tc109` has TWO products in the
-      // whole of Lapland, so pointing at another bar product would be inventing
-      // relevance. The card falls back to `directBookingUrl` (Bars.tsx already
-      // branches on that), which is the honest outcome.
-    },
-  },
 
   // LEVI
   {
@@ -1166,23 +1136,6 @@ export const iceBars: IceBar[] = [
     visitSid: 'icebar_visit_snowvillage',
   },
   {
-    name: 'Arctic SnowHotel IceBar',
-    location: 'Lehtojärvi, Rovaniemi',
-    // Verified from arcticsnowhotel.fi/en/eat-drink/ice-bar/ 2026-07-10:
-    // hours 11–22, season Dec 15 – Mar 31; no standalone bar fee — a Snowhotel
-    // entrance ticket is required (overnight guests enter free).
-    website: 'https://arcticsnowhotel.fi',
-    // lodging partner listing name, verified EXACT_MATCH (hotelId 12689601,
-    // Lehtoahontie 27) via Expedia typeahead 2026-07-10. The old
-    // "Arctic SnowHotel, Rovaniemi, Finland" string geocoded to nothing
-    // → the search page showed zero properties.
-    stayQuery: 'Rovaniemi, Finland',
-    staySid: 'icebar_arctic_snowhotel',
-    // 🔴 Delisted, removed 2026-07-30. Same product as the Arctic SnowHotel bar
-    // row above: it redirects to the Rovaniemi listing rather than 404ing.
-    visitSid: 'icebar_visit_arctic_snowhotel',
-  },
-  {
     name: 'Snowman World Ice Bar',
     location: 'Santa Claus Village, Rovaniemi',
     // Verified from snowmanworld.fi 2026-07-10: entry €35/person (under-2s
@@ -1194,6 +1147,16 @@ export const iceBars: IceBar[] = [
     // GYG product (verified 2026-05-02): Snowman World Entry Ticket
     visitGygProductPath: 'rovaniemi-l2653/entrance-ticket-to-snowman-world-in-santa-claus-village-t404948',
     visitSid: 'icebar_visit_snowman_world',
+  },
+  {
+    name: 'SnowCastle Ice Bar',
+    location: 'Kemi',
+    // Sisäjääbaari SnowExperience-hallissa, auki ympäri vuoden (visitkemi.fi/kohde/snowexperience, luettu 2.1.2027).
+    // Päivittäisistä ajoista lähteet ovat eri mieltä, joten niitä ei näytetä.
+    website: 'https://visitkemi.fi/kohde/snowexperience/',
+    stayQuery: 'Kemi, Finland',
+    staySid: 'icebar_kemi',
+    visitSid: 'icebar_visit_kemi',
   },
 ];
 

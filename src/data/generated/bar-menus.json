@@ -1,9 +1,4 @@
 {
-  "arctic-snowhotel-icebar": {
-    "status": "none",
-    "reason": "sivuston ainoat ehdokkaat ovat varauspaketteja, ei juomalistaa",
-    "checkedAt": "2026-08-10"
-  },
   "bar-alakerta": {
     "status": "none",
     "reason": "verkkosivu ei vastaa",
@@ -44,11 +39,6 @@
     "kind": "page",
     "title": "Street Food Grill - Levi Center Hullu Poro",
     "evidence": 16,
-    "checkedAt": "2026-08-10"
-  },
-  "ice-bar-arctic-snowhotel": {
-    "status": "none",
-    "reason": "sivuston ainoat ehdokkaat ovat varauspaketteja, ei juomalistaa",
     "checkedAt": "2026-08-10"
   },
   "kauppayhtio": {

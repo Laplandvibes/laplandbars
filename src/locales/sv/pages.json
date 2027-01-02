@@ -137,11 +137,6 @@
         "type": "Bar och grill",
         "description": "Grill i amerikansk stil i samma hus som Arctic City Hotel. Här finns hamburgare, och sport visas på skärmar."
       },
-      "Ice Bar @ Arctic SnowHotel": {
-        "type": "Isbar",
-        "description": "Baren är gjord av is och snö, och dryckerna serveras i isglas. Den ligger i Lehtojärvi, ungefär en halvtimmes bilresa från Rovaniemi. Du behöver en biljett till snöhotellet, som kostar 35 € för vuxna och 17 € för barn. Hotellets gäster behöver ingen biljett. Klä dig varmt.",
-        "tour": {}
-      },
       "Hullu Poro Areena": {
         "type": "Nattklubb och konsertlokal",
         "description": "Nattklubb och konsertlokal i byn Levi. Den tar 1 700 personer och har tio barer. Öppet på konsertkvällar, så kolla programmet i förväg."
@@ -479,7 +474,7 @@
   },
   "iceBars": {
     "title": "Isbarer i finska Lappland. Rovaniemi och SnowVillage",
-    "description": "Isbarer i Lappland. SnowVillage i Lainio, Arctic SnowHotel nära Rovaniemi och Snowman World i Santa Claus Village. Säsonger, priser och klädsel.",
+    "description": "Isbarer i Lappland. SnowVillage i Lainio, Snowman World i Santa Claus Village och isbaren inomhus i Kemi. Säsonger, priser och klädsel.",
     "hero": {
       "title": "Isbarer i finska Lappland",
       "sub": "Baren, stolarna och glasen är av is. De flesta har öppet från december till våren."
@@ -493,8 +488,7 @@
     "venueWebsite": "Ställets egen webbplats",
     "band": {
       "title": "Du kan också sova i ett snörum",
-      "body": "Arctic SnowHotel och SnowVillage har snörum. Du sover i en varm sovsäck, fast det är minusgrader i rummet. Ta med mössa och yllesockor. På SnowHotel får du tillgång till rummet klockan 21:00.",
-      "ctaArctic": "Rum på Arctic SnowHotel",
+      "body": "SnowVillage i Lainio har en snösvit för två. Du sover i en varm sovsäck, fast det är minusgrader i rummet. Ta med mössa och yllesockor. Sviten bokar du direkt hos SnowVillage.",
       "ctaLainio": "Lainio Snow Village"
     },
     "expect": {
@@ -514,7 +508,7 @@
         },
         {
           "title": "Säsong",
-          "body": "Isbaren på Arctic SnowHotel har öppet 15.12⁠–⁠31.3 och SnowVillage 25.12.2026⁠–⁠4.4.2027. I Kemi finns en isbar inomhus året runt."
+          "body": "SnowVillage har öppet 25.12.2026–4.4.2027 och Snowman World 6.12.2026–17.3.2027. I Kemi finns en isbar inomhus året runt."
         }
       ]
     },
@@ -522,11 +516,11 @@
       "SnowVillage IceBar": {
         "description": "Snöby i Lainio mellan Levi och Ylläs. Den byggs upp på nytt varje vinter, och den här vintern är Ice Age temat för skulpturerna. En buss går från Levi och Ylläs tre gånger om dagen. Du kan också övernatta i ett snörum."
       },
-      "Arctic SnowHotel IceBar": {
-        "description": "Snöhotellets bar vid sjön Lehtojärvi, ungefär en halvtimmes bilresa från Rovaniemi. Du behöver en biljett till snöhotellet."
-      },
       "Snowman World Ice Bar": {
         "description": "Isbar i Santa Claus Village. Den passar också för barn, för samma biljett gäller i pulkabacken och på skridskobanan. Barn under 2 år går in gratis. Vädret kan påverka öppettiderna."
+      },
+      "SnowCastle Ice Bar": {
+        "description": "Isbar och isbord i SnowExperience, en hall med snö och is inomhus. Där är det alltid −5 °C, så klä dig varmt. Drycken köper du i kaféet och tar med dig in."
       }
     },
     "verifiedNote": "Priser och tider är hämtade från ställenas egna webbplatser 25.12.2026. De kan ändras."
@@ -928,13 +922,13 @@
       "name": "Rovaniemi",
       "at": "Rovaniemi",
       "title": "Barer i Rovaniemi. Pubar, cocktails och isbaren",
-      "description": "Var man dricker i Rovaniemi. Pubar och cocktailbarer i centrum, ett bryggeri med taproom och en isbar 30 minuter bort. Betyg, öppettider och priser.",
+      "description": "Var man dricker i Rovaniemi. Pubar och cocktailbarer i centrum, ett bryggeri med taproom och en isbar i Santa Claus Village. Betyg, öppettider och priser.",
       "h1": "Barer i Rovaniemi",
       "tagline": "I centrum kan du gå till fots från bar till bar.",
-      "intro": "De flesta barerna ligger i centrum, inom några få gator. Cocktails får du på Café & Bar 21 på Rovakatu, och Uitto Pub ligger på Korkalonkatu. Kauppayhtiö på Valtakatu har mat och musik. Roy Club på Maakuntakatu har öppet varje natt. Utanför centrum ligger Lapland Brewerys bryggeripub och isbaren på Arctic SnowHotel.",
+      "intro": "De flesta barerna ligger i centrum, inom några få gator. Cocktails får du på Café & Bar 21 på Rovakatu, och Uitto Pub ligger på Korkalonkatu. Kauppayhtiö på Valtakatu har mat och musik. Roy Club på Maakuntakatu har öppet varje natt. Utanför centrum ligger Lapland Brewerys bryggeripub och isbaren i Snowman World.",
       "know": [
-        "Till Lapland Brewery, Pub Sarvi och isbaren behöver du taxi eller bil.",
-        "Isbaren har öppet 15.12⁠–⁠31.3 klockan 11:00⁠–⁠22:00. Du behöver en biljett till snöhotellet, som kostar 35 €.",
+        "Till Lapland Brewery och Pub Sarvi behöver du taxi eller bil. Buss 8 går till isbaren i Santa Claus Village.",
+        "Isbaren har öppet 6.12.2026–17.3.2027. Du behöver en biljett till Snowman World, som kostar 35 €.",
         "Bryggerivisningar hålls på tisdagar och fredagar klockan 17:00 och 18:30. De kostar 25 €."
       ],
       "barsCta": "Se barer i Rovaniemi",
@@ -1081,6 +1075,7 @@
     "hoursRead": "Öppettiderna är hämtade från barernas egna webbplatser {{date}}. På helgdagar kan de vara annorlunda, så kolla dem innan du åker.",
     "serving": "I Finland slutar alkoholserveringen vanligtvis klockan 01:30, och med förlängd serveringstid senast klockan 04:00.",
     "ratingsRead": "Betygen kommer från Google, hämtade {{date}}.",
-    "holiday": "Helgdag, kontrollera öppettiderna"
+    "holiday": "Helgdag, kontrollera öppettiderna",
+    "allYear": "Året runt"
   }
 }

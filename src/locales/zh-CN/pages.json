@@ -137,11 +137,6 @@
         "type": "酒吧与扒房",
         "description": "Arctic City Hotel 楼里的美式烧烤餐厅。供应汉堡，屏幕上播放体育比赛。"
       },
-      "Ice Bar @ Arctic SnowHotel": {
-        "type": "冰吧",
-        "description": "酒吧用冰和雪建成，饮品装在冰杯里。它位于 Lehtojärvi，从罗瓦涅米开车约半小时。需要购买冰雪酒店的门票，成人 35 欧元，儿童 17 欧元。酒店住客不需要门票。请穿暖和。",
-        "tour": {}
-      },
       "Hullu Poro Areena": {
         "type": "夜店和演出场地",
         "description": "莱维村里的夜店和演出场地。可容纳 1700 人，里面有十个吧台。有演出的晚上才营业，请提前查看节目安排。"
@@ -479,7 +474,7 @@
   },
   "iceBars": {
     "title": "拉普兰冰吧，罗瓦涅米与SnowVillage",
-    "description": "拉普兰的冰吧，包括Lainio的SnowVillage、罗瓦涅米附近的Arctic SnowHotel和圣诞老人村的Snowman World。开放季节、价格与穿着。",
+    "description": "拉普兰的冰吧，包括Lainio的SnowVillage、圣诞老人村的Snowman World和凯米的室内冰吧。开放季节、价格与穿着。",
     "hero": {
       "title": "拉普兰冰吧",
       "sub": "吧台、座椅和酒杯都是冰做的。大多数从 12 月营业到春天。"
@@ -493,8 +488,7 @@
     "venueWebsite": "官方网站",
     "band": {
       "title": "也可以睡在雪屋客房里",
-      "body": "Arctic SnowHotel 和 SnowVillage 都有雪屋客房。房间里在零度以下，但您睡在温暖的睡袋里。请带上毛线帽和羊毛袜。在 SnowHotel，客房 21:00 起可以使用。",
-      "ctaArctic": "Arctic SnowHotel 客房",
+      "body": "Lainio 的 SnowVillage 有一间双人雪屋套房。房间里在零度以下，但您睡在温暖的睡袋里。请带上毛线帽和羊毛袜。套房需直接向 SnowVillage 预订。",
       "ctaLainio": "Lainio 雪村"
     },
     "expect": {
@@ -514,7 +508,7 @@
         },
         {
           "title": "季节",
-          "body": "Arctic SnowHotel 的冰吧 12 月 15 日至 3 月 31 日开放，SnowVillage 2026 年 12 月 25 日至 2027 年 4 月 4 日开放。凯米有一家全年开放的室内冰吧。"
+          "body": "SnowVillage 2026 年 12 月 25 日至 2027 年 4 月 4 日开放，Snowman World 2026 年 12 月 6 日至 2027 年 3 月 17 日开放。凯米有一家全年开放的室内冰吧。"
         }
       ]
     },
@@ -522,11 +516,11 @@
       "SnowVillage IceBar": {
         "description": "莱维和于拉斯之间 Lainio 的雪村。每年冬天重建，今年冬天冰雪雕塑的主题是 Ice Age。从莱维和于拉斯出发的巴士每天三班。也可以在雪屋客房过夜。"
       },
-      "Arctic SnowHotel IceBar": {
-        "description": "Lehtojärvi 湖边冰雪酒店里的酒吧，从罗瓦涅米开车约半小时。需要购买冰雪酒店的门票。"
-      },
       "Snowman World Ice Bar": {
         "description": "圣诞老人村里的冰吧。也适合孩子，因为同一张门票还包括雪滑道和溜冰场。未满 2 岁免费。开放日期可能因天气改变。"
+      },
+      "SnowCastle Ice Bar": {
+        "description": "室内冰雪展厅 SnowExperience 里的冰吧，还有冰桌。里面始终是 −5 °C，请穿暖和些。饮料在咖啡馆买，然后带进去。"
       }
     },
     "verifiedNote": "价格和时间于 2026 年 12 月 25 日在各家官网查得，可能会有变动。"
@@ -928,13 +922,13 @@
       "name": "罗瓦涅米",
       "at": "罗瓦涅米",
       "title": "罗瓦涅米的酒吧，酒馆、鸡尾酒与冰吧",
-      "description": "在罗瓦涅米喝一杯。相隔几条街的市中心酒馆和鸡尾酒吧、城边的精酿酒厂直营酒馆，以及 30 分钟车程外的冰吧。Google 评分、营业时间和价格。",
+      "description": "在罗瓦涅米喝一杯。相隔几条街的市中心酒馆和鸡尾酒吧、城边的精酿酒厂直营酒馆，以及 圣诞老人村的冰吧。Google 评分、营业时间和价格。",
       "h1": "罗瓦涅米的酒吧",
       "tagline": "在市中心，酒吧之间步行可到。",
-      "intro": "大多数酒吧集中在市中心的几条街上。喝鸡尾酒可以去 Rovakatu 上的 Café & Bar 21，Uitto Pub 在 Korkalonkatu 上。Valtakatu 上的 Kauppayhtiö 有餐食和音乐。Maakuntakatu 上的 Roy Club 每晚营业。市中心以外有 Lapland Brewery 的酒馆和 Arctic SnowHotel 的冰吧。",
+      "intro": "大多数酒吧集中在市中心的几条街上。喝鸡尾酒可以去 Rovakatu 上的 Café & Bar 21，Uitto Pub 在 Korkalonkatu 上。Valtakatu 上的 Kauppayhtiö 有餐食和音乐。Maakuntakatu 上的 Roy Club 每晚营业。市中心以外有 Lapland Brewery 的酒馆和 Snowman World 的冰吧。",
       "know": [
-        "去 Lapland Brewery、Pub Sarvi 和冰吧需要坐出租车或开车。",
-        "冰吧 12 月 15 日至 3 月 31 日开放，时间为 11:00⁠–⁠22:00。需要购买冰雪酒店的门票，票价 35 欧元。",
+        "去 Lapland Brewery 和 Pub Sarvi 需要坐出租车或开车。8 路公交车可到圣诞老人村的冰吧。",
+        "冰吧 2026 年 12 月 6 日至 2027 年 3 月 17 日开放。需要购买 Snowman World 的门票，票价 35 欧元。",
         "啤酒厂参观在周二和周五的 17:00 和 18:30，票价 25 欧元。"
       ],
       "barsCta": "查看罗瓦涅米的酒吧",
@@ -1081,6 +1075,7 @@
     "hoursRead": "营业时间于{{date}}在各酒吧官网查得。节假日可能不同，出发前请再确认。",
     "serving": "在芬兰，酒水供应通常到凌晨 1:30 为止，延长供应时最晚到凌晨 4:00。",
     "ratingsRead": "评分来自 Google，读取于{{date}}。",
-    "holiday": "节假日，请确认营业时间"
+    "holiday": "节假日，请确认营业时间",
+    "allYear": "全年"
   }
 }
