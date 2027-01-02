@@ -32,7 +32,7 @@ export default function IceBars() {
     <>
       <PageSeo titleKey="iceBars.title" descriptionKey="iceBars.description" path="/ice-bars" jsonLd={[pillarBreadcrumb('Ice Bars', '/ice-bars'), articleSchema(t('iceBars.hero.title'), t('iceBars.description'), '/ice-bars')]} />
       <div className="lb-sivu">
-        <PageHero kuva="jaabaari" kohta="62% 50%" otsikko={t('iceBars.hero.title')} johdanto={t('iceBars.hero.sub')}>
+        <PageHero kuva="jaabaari" kohta="50% 60%" otsikko={t('iceBars.hero.title')} johdanto={t('iceBars.hero.sub')}>
           <ul className="lb-ankkurit" translate="no">
             {iceBars.map((b) => <li key={b.name}><a href={`#${ankkuri(b.name)}`}>{paikka(b.name)}</a></li>)}
           </ul>
