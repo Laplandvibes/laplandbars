@@ -1,4 +1,5 @@
 import UutiskirjeKortti from '../shared/uutiskirje/UutiskirjeKortti';
+import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../lib/supabase';
 import { useLocale } from '../i18n/useLocale';
 import { trackNewsletterSignup } from '../lib/analytics';
 
@@ -22,8 +23,6 @@ const JOHDANTO = {
   sv: 'Isbarer, afterskiställen och pubar i fjällbyarna. Jag berättar var du ska börja kvällen i Lappland och vilka barer som stannar kvar i minnet.',
 };
 
-const SUPABASE_URL = import.meta.env.VITE_SUPABASE_URL as string;
-const SUPABASE_ANON_KEY = import.meta.env.VITE_SUPABASE_PUBLISHABLE_KEY as string;
 
 export default function Newsletter() {
   const { locale: lang } = useLocale();
