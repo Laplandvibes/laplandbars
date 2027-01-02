@@ -520,6 +520,8 @@
         "description": "Jääbaari Joulupukin pajakylässä. Se sopii myös lapsille, sillä samalla lipulla pääsee mäkeen ja luistelemaan. Alle 2-vuotias pääsee ilmaiseksi. Sää voi muuttaa aukioloa."
       },
       "SnowCastle Ice Bar": {
+        "name": "LumiLinnan jääbaari",
+        "short": "LumiLinna",
         "description": "Jääbaari ja jääpöytiä SnowExperience-hallissa, joka on sisätiloissa. Siellä on aina −5 °C, joten pue lämpimästi. Juoman ostat kahvilasta ja viet mukanasi."
       }
     },

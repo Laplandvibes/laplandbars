@@ -520,6 +520,8 @@
         "description": "Bar di ghiaccio nel Villaggio di Babbo Natale. È adatto anche ai bambini, perché con lo stesso biglietto si può andare sugli scivoli e pattinare. I bambini sotto i 2 anni entrano gratis. Il tempo può cambiare i giorni di apertura."
       },
       "SnowCastle Ice Bar": {
+        "name": "Bar di ghiaccio SnowCastle",
+        "short": "SnowCastle",
         "description": "Bar di ghiaccio e tavoli di ghiaccio in SnowExperience, una sala al coperto con neve e ghiaccio. Ci sono sempre −5 °C, quindi si copra bene. La bevanda si compra al caffè e si porta dentro."
       }
     },

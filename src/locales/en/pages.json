@@ -520,6 +520,8 @@
         "description": "An ice bar at Santa Claus Village. It suits children too, because the same ticket includes the slides and the ice rink. Children under 2 get in free. The weather can change the opening days."
       },
       "SnowCastle Ice Bar": {
+        "name": "SnowCastle Ice Bar",
+        "short": "SnowCastle",
         "description": "An ice bar and ice tables inside SnowExperience, an indoor hall of snow and ice. It is always −5 °C, so dress warmly. You buy the drink in the café and take it in."
       }
     },

@@ -520,6 +520,8 @@
         "description": "Bar de glace au Village du Père Noël. Il convient aussi aux enfants, car le même billet donne accès aux glissades et à la patinoire. L’entrée est gratuite pour les moins de 2 ans. La météo peut modifier les jours d’ouverture."
       },
       "SnowCastle Ice Bar": {
+        "name": "Bar de glace SnowCastle",
+        "short": "SnowCastle",
         "description": "Bar de glace et tables de glace dans SnowExperience, une salle couverte de neige et de glace. Il y fait toujours −5 °C, habillez-vous donc chaudement. Vous achetez la boisson au café et vous l’emportez à l’intérieur."
       }
     },

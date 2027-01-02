@@ -520,6 +520,8 @@
         "description": "Isbar i Santa Claus Village. Den passar också för barn, för samma biljett gäller i pulkabacken och på skridskobanan. Barn under 2 år går in gratis. Vädret kan påverka öppettiderna."
       },
       "SnowCastle Ice Bar": {
+        "name": "SnowCastle Ice Bar",
+        "short": "SnowCastle",
         "description": "Isbar och isbord i SnowExperience, en hall med snö och is inomhus. Där är det alltid −5 °C, så klä dig varmt. Drycken köper du i kaféet och tar med dig in."
       }
     },

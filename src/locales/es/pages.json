@@ -520,6 +520,8 @@
         "description": "Bar de hielo en la Aldea de Papá Noel. También es apto para niños, porque la misma entrada incluye los toboganes y la pista de patinaje. Los menores de 2 años entran gratis. El tiempo puede cambiar los días de apertura."
       },
       "SnowCastle Ice Bar": {
+        "name": "Bar de hielo del SnowCastle",
+        "short": "SnowCastle",
         "description": "Bar de hielo y mesas de hielo en SnowExperience, una sala cubierta de nieve y hielo. Siempre hay −5 °C, así que abríguese bien. La bebida se compra en la cafetería y se lleva dentro."
       }
     },

@@ -520,6 +520,8 @@
         "description": "Bar de gelo na Vila do Papai Noel. Também serve para crianças, porque o mesmo ingresso inclui os escorregadores e a pista de patinação. Menores de 2 anos entram de graça. O tempo pode mudar os dias de abertura."
       },
       "SnowCastle Ice Bar": {
+        "name": "Bar de gelo do SnowCastle",
+        "short": "SnowCastle",
         "description": "Bar de gelo e mesas de gelo no SnowExperience, um salão coberto de neve e gelo. Lá faz sempre −5 °C, então vista roupas quentes. Você compra a bebida no café e leva para dentro."
       }
     },

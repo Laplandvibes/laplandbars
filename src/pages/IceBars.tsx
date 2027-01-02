@@ -32,9 +32,9 @@ export default function IceBars() {
     <>
       <PageSeo titleKey="iceBars.title" descriptionKey="iceBars.description" path="/ice-bars" jsonLd={[pillarBreadcrumb('Ice Bars', '/ice-bars'), articleSchema(t('iceBars.hero.title'), t('iceBars.description'), '/ice-bars')]} />
       <div className="lb-sivu">
-        <PageHero kuva="jaabaari" kohta="50% 60%" otsikko={t('iceBars.hero.title')} johdanto={t('iceBars.hero.sub')}>
+        <PageHero kuva="jaabaari" kohta="50% 12%" otsikko={t('iceBars.hero.title')} johdanto={t('iceBars.hero.sub')}>
           <ul className="lb-ankkurit" translate="no">
-            {iceBars.map((b) => <li key={b.name}><a href={`#${ankkuri(b.name)}`}>{paikka(b.name)}</a></li>)}
+            {iceBars.map((b) => <li key={b.name}><a href={`#${ankkuri(b.name)}`}>{t(`iceBars.venues.${b.name}.short`, { defaultValue: paikka(b.name) })}</a></li>)}
           </ul>
         </PageHero>
 
@@ -52,7 +52,7 @@ export default function IceBars() {
                   <div className="ev-kortti-sisus">
                     <div className="lb-paikka-a">
                       <p className="lb-luokka" translate="no">{b.location}</p>
-                      <h3 translate="no">{b.name}</h3>
+                      <h3 translate="no">{t(`iceBars.venues.${b.name}.name`, { defaultValue: b.name })}</h3>
                       <p className="lb-kuvaus">{t(`iceBars.venues.${b.name}.description`)}</p>
                     </div>
                     <div className="lb-paikka-b">

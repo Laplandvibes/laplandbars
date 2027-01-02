@@ -520,6 +520,8 @@
         "description": "Eisbar im Weihnachtsmanndorf. Sie eignet sich auch für Kinder, denn das Ticket gilt auch für Rodelhang und Eisbahn. Kinder unter 2 Jahren haben freien Eintritt. Das Wetter kann die Öffnungszeiten ändern."
       },
       "SnowCastle Ice Bar": {
+        "name": "SnowCastle Eisbar",
+        "short": "SnowCastle",
         "description": "Eisbar und Eistische in SnowExperience, einer Halle mit Schnee und Eis. Dort sind immer −5 °C, ziehen Sie sich also warm an. Das Getränk kaufen Sie im Café und nehmen es mit hinein."
       }
     },

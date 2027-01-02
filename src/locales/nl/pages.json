@@ -520,6 +520,8 @@
         "description": "IJsbar in het Kerstmandorp. De bar is ook geschikt voor kinderen, want met hetzelfde kaartje mag u ook van de glijbanen en op de schaatsbaan. Kinderen onder de 2 jaar mogen gratis naar binnen. Het weer kan de openingsdagen veranderen."
       },
       "SnowCastle Ice Bar": {
+        "name": "IJsbar SnowCastle",
+        "short": "SnowCastle",
         "description": "IJsbar en ijstafels in SnowExperience, een overdekte hal met sneeuw en ijs. Het is er altijd −5 °C, dus kleed u warm aan. Uw drankje koopt u in het café en neemt u mee naar binnen."
       }
     },

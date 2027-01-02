@@ -520,6 +520,8 @@
         "description": "圣诞老人村里的冰吧。也适合孩子，因为同一张门票还包括雪滑道和溜冰场。未满 2 岁免费。开放日期可能因天气改变。"
       },
       "SnowCastle Ice Bar": {
+        "name": "SnowCastle 冰吧",
+        "short": "SnowCastle",
         "description": "室内冰雪展厅 SnowExperience 里的冰吧，还有冰桌。里面始终是 −5 °C，请穿暖和些。饮料在咖啡馆买，然后带进去。"
       }
     },
